@@ -1,0 +1,10 @@
+{
+  "name": "고려식 지명",
+  "id": "eu5_korea_name",
+  "version": "1.0",
+  "supported_game_version": "1.4.*",
+  "short_description": "고려 및 한국어권 국가의 영토에 고려식 동적 지명을 적용합니다. 일본, 만주, 연해주, 사할린, 대만 및 한반도의 역사적 지명과 가상 고려식 지명을 포함합니다.",
+  "tags": ["Translation"],
+  "relationships": [],
+  "game_custom_data": {}
+}

@@ -131,3 +131,15 @@ Windows에서 저장소를 복제한 뒤 저장소 폴더의 PowerShell에서 `.
 9개 언어/방언 및 문화 정의 50개, 고유 이름 풀 844개를 검토했다. 신규 623개, 기존 override 40개 유지, 바닐라 동일 133개, 추가 변경 없이 보호 48개. 말라가시·스와힐리·반투 공용·쇼나·응구니·소토·코에·크사·투우 이름 풀을 포함한다. 인명 3,764개(일반 2037, 동적 1526, 가문 201), 지명 661개 포함 전체 4,425개. 신규는 규칙 기반 창작 한자 음차이며 개별 역사적 고증과 실제 게임 적용은 미검증이다. 기존 파일의 키와 출력은 보존했다.
 
 [7차 보고서](docs/southern_africa_names_2026-12-12.md) · [전체 감사표](data/southern_africa_names_audit.tsv) · [추가 내역](data/southern_africa_names_revision.tsv) · [공유 키](data/southern_africa_shared_keys.tsv) · [세이브 대조표](data/southern_africa_save_coverage.tsv).
+
+## 2026-12-12 고려식 인명 8차 — 인도네시아·인도양
+
+34개 언어/방언 및 문화 정의 91개. 원본 생성 풀 1337개 + 풀 밖 역사 인물 개인명 48개 = 1385개 검토. 신규 1156개, 기존 override 21개 보존 및 2개 교정, 동일 128개, 보호 77개, 직접 키 부재 1개. 인명 4,920개(일반 3192, 동적 1526, 가문 202), 지명 661개 포함 전체 5,581개. 원사 기록형 세 인명과 불교 관용 음차를 제외한 신규 변환은 창작 음차 중심이다. 공용 몬·아슬리·참·싱할라 이름 풀에 따른 강역 외 적용 가능성을 기록했다. 기존 왕명 2개 외의 키와 출력 보존, 실제 게임 검증 미완료.
+
+[8차 보고서](docs/indonesia_indian_ocean_names_2026-12-12.md) · [전체 감사표](data/indonesia_indian_ocean_names_audit.tsv) · [추가 내역](data/indonesia_indian_ocean_names_revision.tsv) · [공유 키](data/indonesia_indian_ocean_shared_keys.tsv) · [세이브 대조](data/indonesia_indian_ocean_save_coverage.tsv).
+
+### 남은 개발 계획 (개정)
+
+- Phase 9: 중국 문화권(중국어족 12개 언어, 북/남 만다린 방언, 원본 생성 풀 353개 고유 키 및 역사 인물·가문 추가) 한자 독음 대조. 비한족 중국 문화권 별도 분류.
+- Phase 10: 아메리카·호주·시베리아 및 뉴기니 추가 인명 (실제 점유 지역 우선).
+- Phase 11: 전체 통합 및 기존 세이브·미래 인물 생성 검증.

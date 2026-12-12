@@ -1,0 +1,30 @@
+﻿culture	language	field	original_key	output_key	korean	status	references
+dhivehi_culture	sinhala_language	dynasty	anantapur	anantapur		geographic_or_unresolved_dynasty_deferred	1
+dhivehi_culture	sinhala_language	dynasty	maldives_province	maldives_province		geographic_or_unresolved_dynasty_deferred	3
+dhivehi_culture	sinhala_language	dynasty	rayadurga	rayadurga		geographic_or_unresolved_dynasty_deferred	2
+dhivehi_culture	sinhala_language	first_name	Ayasmantha	Ayasmantha	아야사만타	override	1
+dhivehi_culture	sinhala_language	first_name	Damati	Damati	다마제	override	1
+dhivehi_culture	sinhala_language	first_name	Jhita	Jhita	지희타	override	1
+dhivehi_culture	sinhala_language	first_name	Padita	Padita	파지타	override	1
+dhivehi_culture	sinhala_language	first_name	Paduma	Paduma	파도마	override	1
+dhivehi_culture	sinhala_language	first_name	Siriguta	Siriguta	시리구타	same	1
+dhivehi_culture	sinhala_language	first_name	Siripali	Siripali	시리파리	override	1
+dhivehi_culture	sinhala_language	last_name	Atapattu	Atapattu	아다파도	override	1
+javanese_culture	javanese_language	first_name	Jayakatwang	Jayakatwang	도야갈왕	override	1
+javanese_culture	javanese_language	first_name	Ratno	Ratno	나특노	override	1
+javanese_culture	javanese_language	first_name	Wiranto	Wiranto	위란도	override	1
+javanese_culture	javanese_language	last_name	Eko	Eko	이고	override	1
+javanese_culture	javanese_language	last_name	Kertanegara	Kertanegara	갈아타내가라	override	1
+javanese_culture	javanese_language	last_name	Suyono	Suyono	수요노	same	1
+sinhalese	sinhala_language	dynasty	Rohani	Rohani	나하니	override	11
+sinhalese	sinhala_language	first_name	Bhuvanekabahu	Bhuvanekabahu	부파내가파후	override	1
+sinhalese	sinhala_language	first_name	Jayabahu	Jayabahu	도야파후	override	1
+sinhalese	sinhala_language	first_name	Jhita	Jhita	지희타	override	1
+sinhalese	sinhala_language	first_name	Jhotisena	Jhotisena	조제세나	override	1
+sinhalese	sinhala_language	first_name	Nuga	Nuga	노가	override	1
+sinhalese	sinhala_language	first_name	Parakramabahu	Parakramabahu	파라갈라마파후	override	1
+sinhalese	sinhala_language	first_name	Rajhita	Rajhita	나지타	override	1
+sinhalese	sinhala_language	first_name	Savera	Savera	사배라	override	1
+sinhalese	sinhala_language	first_name	Sigaratissa	Sigaratissa	시가라제사	override	1
+sinhalese	sinhala_language	first_name	Sumanadevi	Sumanadevi	수마나제비	override	1
+sinhalese	sinhala_language	first_name	Surakita	Surakita	수라길타	override	1

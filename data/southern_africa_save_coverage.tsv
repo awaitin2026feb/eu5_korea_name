@@ -1,0 +1,56 @@
+﻿culture	language	field	original_key	output_key	korean	status	references
+betsimisaraka_culture	malagasy_language	dynasty	ankazobe	ankazobe		geographic_or_unresolved_dynasty_deferred	4
+betsimisaraka_culture	malagasy_language	first_name	Harena	Harena	하례나	override	1
+betsimisaraka_culture	malagasy_language	first_name	Laingo	Laingo	나이고	override	1
+betsimisaraka_culture	malagasy_language	first_name	Mamisoa	Mamisoa	마미소아	override	1
+betsimisaraka_culture	malagasy_language	first_name	Miahy	Miahy	미아희	override	1
+betsimisaraka_culture	malagasy_language	first_name	Narindra	Narindra	나림다라	override	1
+betsimisaraka_culture	malagasy_language	first_name	Tiavina	Tiavina	제아비나	override	1
+betsimisaraka_culture	malagasy_language	last_name	Andrianantenaina	Andrianantenaina	안지리아남제내나	override	1
+betsimisaraka_culture	malagasy_language	last_name	Rado	Rado	나도	override	1
+betsimisaraka_culture	malagasy_language	last_name	Rakotoarisoa	Rakotoarisoa	나고도아리소아	override	1
+swahili_culture	swahili_language	dynasty	ambositra	ambositra		geographic_or_unresolved_dynasty_deferred	1
+swahili_culture	swahili_language	dynasty	soalara	soalara		geographic_or_unresolved_dynasty_deferred	2
+swahili_culture	swahili_language	first_name	Kinsala	Kinsala	길인사라	override	1
+swahili_culture	swahili_language	first_name	Malukisa	Malukisa	마류길사	override	1
+swahili_culture	swahili_language	first_name	Mwinyi	Mwinyi	무이니	override	1
+tandroy_culture	malagasy_language	dynasty	andevoranto	andevoranto		geographic_or_unresolved_dynasty_deferred	2
+tandroy_culture	malagasy_language	dynasty	antalaha	antalaha		geographic_or_unresolved_dynasty_deferred	9
+tandroy_culture	malagasy_language	dynasty	mahaela	mahaela		geographic_or_unresolved_dynasty_deferred	4
+tandroy_culture	malagasy_language	dynasty	sandrakatsy	sandrakatsy		geographic_or_unresolved_dynasty_deferred	3
+tandroy_culture	malagasy_language	dynasty	vatomandry	vatomandry		geographic_or_unresolved_dynasty_deferred	9
+tandroy_culture	malagasy_language	dynasty	vohipeno	vohipeno		geographic_or_unresolved_dynasty_deferred	1
+tandroy_culture	malagasy_language	first_name	Baovola	Baovola	파오부라	override	1
+tandroy_culture	malagasy_language	first_name	Hamisoa	Hamisoa	하미소아	override	1
+tandroy_culture	malagasy_language	first_name	Hantsa	Hantsa	한찰	override	1
+tandroy_culture	malagasy_language	first_name	Hasiniaina	Hasiniaina	하시니아이나	override	1
+tandroy_culture	malagasy_language	first_name	Herimalala	Herimalala	혜리마라라	override	1
+tandroy_culture	malagasy_language	first_name	Herinantenaina	Herinantenaina	혜리남제내나	override	1
+tandroy_culture	malagasy_language	first_name	Herisoa	Herisoa	혜리소아	override	1
+tandroy_culture	malagasy_language	first_name	Heritanjona	Heritanjona	혜리단조나	override	1
+tandroy_culture	malagasy_language	first_name	Holisoa	Holisoa	홀리소아	override	1
+tandroy_culture	malagasy_language	first_name	Lalaina	Lalaina	나라이나	override	1
+tandroy_culture	malagasy_language	first_name	Landivola	Landivola	난지부라	override	1
+tandroy_culture	malagasy_language	first_name	Liantsoa	Liantsoa	이안초아	override	1
+tandroy_culture	malagasy_language	first_name	Lofo	Lofo	유부	override	1
+tandroy_culture	malagasy_language	first_name	Mamihaja	Mamihaja	마미하자	same	1
+tandroy_culture	malagasy_language	first_name	Mbolanirina	Mbolanirina	무패라니리나	override	1
+tandroy_culture	malagasy_language	first_name	Mbolasoa	Mbolasoa	무패라소아	override	1
+tandroy_culture	malagasy_language	first_name	Miadana	Miadana	미아다나	same	1
+tandroy_culture	malagasy_language	first_name	Miandrasoa	Miandrasoa	미안다라소아	override	1
+tandroy_culture	malagasy_language	first_name	Mihobisoa	Mihobisoa	미호비소아	override	1
+tandroy_culture	malagasy_language	first_name	Mirija	Mirija	미리자	same	1
+tandroy_culture	malagasy_language	first_name	Narindra	Narindra	나림다라	override	1
+tandroy_culture	malagasy_language	first_name	Olinirina	Olinirina	오리니리나	override	1
+tandroy_culture	malagasy_language	first_name	Ombana	Ombana	온파나	override	1
+tandroy_culture	malagasy_language	first_name	Takalo	Takalo	다가로	override	1
+tandroy_culture	malagasy_language	first_name	Tongasoa	Tongasoa	통가소아	override	1
+tandroy_culture	malagasy_language	first_name	Tsiory	Tsiory	치오리	override	1
+tandroy_culture	malagasy_language	first_name	Vakoka	Vakoka	파구가	override	1
+tandroy_culture	malagasy_language	first_name	Vimbina	Vimbina	비무비나	override	1
+zafiraminia_culture	malagasy_language	dynasty	ambovontany	ambovontany		geographic_or_unresolved_dynasty_deferred	1
+zafiraminia_culture	malagasy_language	dynasty	toamasina	toamasina		geographic_or_unresolved_dynasty_deferred	2
+zafiraminia_culture	malagasy_language	first_name	Lalaina	Lalaina	나라이나	override	1
+zafiraminia_culture	malagasy_language	first_name	Mamonjisoa	Mamonjisoa	마문지소아	override	1
+zafiraminia_culture	malagasy_language	first_name	Manjaka	Manjaka	만자가	override	1
+zafiraminia_culture	malagasy_language	last_name	Be	Be	배	override	1

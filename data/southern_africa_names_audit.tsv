@@ -1,0 +1,845 @@
+﻿key	languages	roles	vanilla	candidate	candidate_hanja	final	final_hanja	status	source	reason	other_languages	non_african_shared
+Ahitra	malagasy_language	female_names	아히트라	아희차	阿希車	아희차	阿希車	add	character_names_l_korean.yml	창작 규칙 음차		
+Aina	malagasy_language	lowborn	아이나	아이나		애나	愛奈	existing_protected	character_names_l_korean.yml	비대상/공용 인명 또는 종교·외래 표기 보호	japanese_language,kipchak_language,nigerian_language	japanese_language,kipchak_language
+Aintsoa	malagasy_language	female_names	아인추아	아인추아	阿仁秋阿	아인추아	阿仁秋阿	same	character_names_l_korean.yml	바닐라와 동일		
+Alawi	swahili_language	male_names	알라위	알라위		알라위		protect	character_names_l_korean.yml	비대상/공용 인명 또는 종교·외래 표기 보호	arabic_language,south_arabic_language	arabic_language,south_arabic_language
+Alongi	sintu_language	male_names	알롱기	아로은기	阿路恩其	아로은기	阿路恩其	add	character_names_l_korean.yml	창작 규칙 음차	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language,ubangian_language	
+Amboara	malagasy_language	female_names	암부아라	암부아라	岩夫阿羅	암부아라	岩夫阿羅	same	character_names_l_korean.yml	바닐라와 동일		
+Andria	malagasy_language	lowborn	안드리아	안지리아	安地利阿	안지리아	安地利阿	add	character_names_l_korean.yml	창작 규칙 음차		
+Andriamahatindriarivo	malagasy_language	dynasty_names	안드리아마하틴드리아리부	안지리아마하진지아리부	安地利阿麻河秦之阿利夫	안지리아마하진지아리부	安地利阿麻河秦之阿利夫	add	character_names_l_korean.yml	창작 규칙 음차		
+Andriamandisoarivo	malagasy_language	dynasty_names	안드리아만디수아리부	안지리아만지수아리부	安地利阿萬地須阿利夫	안지리아만지수아리부	安地利阿萬地須阿利夫	add	character_names_l_korean.yml	창작 규칙 음차		
+Andriamasindohafandrana	malagasy_language	dynasty_names	안드리아마신두하판드라나	안지리아마신두하파은자나	安地利阿麻申豆河波恩子那	안지리아마신두하파은자나	安地利阿麻申豆河波恩子那	add	character_names_l_korean.yml	창작 규칙 음차		
+Andriamasinoro	malagasy_language	lowborn	안드리아마시누루	안지리아마시루루	安地利阿麻施樓樓	안지리아마시루루	安地利阿麻施樓樓	add	character_names_l_korean.yml	창작 규칙 음차		
+Andriamihaja	malagasy_language	lowborn	안드리아미하자	안지리아미하자	安地利阿美河子	안지리아미하자	安地利阿美河子	add	character_names_l_korean.yml	창작 규칙 음차		
+Andriampandramanenitra	malagasy_language	dynasty_names	안드리암판드라마네니트라	안지리아음반자마내니차	安地利阿音班子麻乃尼車	안지리아음반자마내니차	安地利阿音班子麻乃尼車	add	character_names_l_korean.yml	창작 규칙 음차		
+Andrianaginarivo	malagasy_language	dynasty_names	안드리아나가니리부	안지리아나기나리부	安地利阿那其那利夫	안지리아나기나리부	安地利阿那其那利夫	add	character_names_l_korean.yml	창작 규칙 음차		
+Andrianahilitsy	malagasy_language	dynasty_names	안드리아나힐리치	안지리아나희리치	安地利阿那希利致	안지리아나희리치	安地利阿那希利致	add	character_names_l_korean.yml	창작 규칙 음차		
+Andrianamboniarivo	malagasy_language	dynasty_names	안드리아남부니아리부	안지리아나음부니아리부	安地利阿那音夫尼阿利夫	안지리아나음부니아리부	安地利阿那音夫尼阿利夫	add	character_names_l_korean.yml	창작 규칙 음차		
+Andrianamboniravina	malagasy_language	dynasty_names	안드리아남부니라비나	안지리아나음부니라비나	安地利阿那音夫尼羅比那	안지리아나음부니라비나	安地利阿那音夫尼羅比那	add	character_names_l_korean.yml	창작 규칙 음차		
+Andrianampandrandrandava	malagasy_language	dynasty_names	안드리아남판드란드라다바	안지리아나음반잔잔다파	安地利阿那音班盞盞多巴	안지리아나음반잔잔다파	安地利阿那音班盞盞多巴	add	character_names_l_korean.yml	창작 규칙 음차		
+Andrianamponga	malagasy_language	dynasty_names	안드리아남풍가	안지리아나음분가	安地利阿那音分加	안지리아나음분가	安地利阿那音分加	add	character_names_l_korean.yml	창작 규칙 음차		
+Andriananjavonana	malagasy_language	dynasty_names	안드리아난자부나나	안지리아나은자부나나	安地利阿那恩子夫那那	안지리아나은자부나나	安地利阿那恩子夫那那	add	character_names_l_korean.yml	창작 규칙 음차		
+Andrianantenaina	malagasy_language	lowborn	안드리아난테나이나	안지리아나은태나이나	安地利阿那恩太那伊那	안지리아남제내나	安地利阿南帝乃那	existing	character_names_l_korean.yml	창작 규칙 음차		
+Andrianarisoa	malagasy_language	lowborn	안드리아나리수아	안지리아나리수아	安地利阿那利須阿	안지리아나리수아	安地利阿那利須阿	add	character_names_l_korean.yml	창작 규칙 음차		
+Andrianasolo	malagasy_language	lowborn	안드리아나술루	안지리아나수루	安地利阿那須樓	안지리아나수루	安地利阿那須樓	add	character_names_l_korean.yml	창작 규칙 음차		
+Andriandranolava	malagasy_language	dynasty_names	안드리안드라눌라바	안지리아은자루라파	安地利阿恩子樓羅巴	안지리아은자루라파	安地利阿恩子樓羅巴	add	character_names_l_korean.yml	창작 규칙 음차		
+Andrianerinerina	malagasy_language	dynasty_names	안드리아네리네리나	안지리아내리내리나	安地利阿乃利乃利那	안지리아내리내리나	安地利阿乃利乃利那	add	character_names_l_korean.yml	창작 규칙 음차		
+Andrianihoatra	malagasy_language	dynasty_names	안드리아니후아트라	안지리아니후아차	安地利阿尼厚阿車	안지리아니후아차	安地利阿尼厚阿車	add	character_names_l_korean.yml	창작 규칙 음차		
+Andrianikeniarivo	malagasy_language	dynasty_names	안드리아니케니아리부	안지리아니개니아리부	安地利阿尼介尼阿利夫	안지리아니개니아리부	安地利阿尼介尼阿利夫	add	character_names_l_korean.yml	창작 규칙 음차		
+Andrianirina	malagasy_language	lowborn	안드리아니리나	안지리아니리나	安地利阿尼利那	안지리아니리나	安地利阿尼利那	add	character_names_l_korean.yml	창작 규칙 음차		
+Andrianiveniarivo	malagasy_language	dynasty_names	안드리아니베니아리부	안지리아니배니아리부	安地利阿尼倍尼阿利夫	안지리아니배니아리부	安地利阿尼倍尼阿利夫	add	character_names_l_korean.yml	창작 규칙 음차		
+Andriantsoa	malagasy_language	female_names	안드리안추아	안지리아은추아	安地利阿恩秋阿	안지리아은추아	安地利阿恩秋阿	add	character_names_l_korean.yml	창작 규칙 음차		
+Andry	malagasy_language	lowborn	안드리	안지	安之	안지	安之	add	character_names_l_korean.yml	창작 규칙 음차		
+Anjara	malagasy_language	female_names	안자라	안자라	安子羅	안자라	安子羅	same	character_names_l_korean.yml	바닐라와 동일		
+Anjarasoa	malagasy_language	female_names	안자라수아	안자라수아	安子羅須阿	안자라수아	安子羅須阿	same	character_names_l_korean.yml	바닐라와 동일		
+Antra	malagasy_language	female_names	안트라	안차	安車	안차	安車	add	character_names_l_korean.yml	창작 규칙 음차		
+Antsa	malagasy_language	female_names	안차	안차	安車	안차	安車	same	character_names_l_korean.yml	바닐라와 동일		
+Apo-Mulenge	sintu_language	male_names	아포물렝게	아포무래은개	阿布武來恩介	아포무래은개	阿布武來恩介	add	character_names_l_korean.yml	창작 규칙 음차	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language	
+Arivetso	malagasy_language	female_names	아리베추	아리배추	阿利倍秋	아리배추	阿利倍秋	add	character_names_l_korean.yml	창작 규칙 음차		
+Aro	malagasy_language	female_names	아루	아루	阿樓	아루	阿樓	same	character_names_l_korean.yml	바닐라와 동일		
+Asandratra	malagasy_language	female_names	아산드라트라	아산자차	阿山子車	아산자차	阿山子車	add	character_names_l_korean.yml	창작 규칙 음차		
+Asara	malagasy_language	female_names	아사라	아사라	阿沙羅	아사라	阿沙羅	same	character_names_l_korean.yml	바닐라와 동일		
+Asimbola	malagasy_language	female_names	아심볼라	아시음부라	阿施音夫羅	아시음부라	阿施音夫羅	add	character_names_l_korean.yml	창작 규칙 음차		
+Athmani	swahili_language	male_names	아트마니	아트마니		아트마니		protect	character_names_l_korean.yml	비대상/공용 인명 또는 종교·외래 표기 보호		
+Avana	malagasy_language	female_names	아바나	아바나		아바나		protect	character_names_l_korean.yml	비대상/공용 인명 또는 종교·외래 표기 보호	sanskrit_language	sanskrit_language
+Avotra	malagasy_language	female_names	아부트라	아부차	阿夫車	아부차	阿夫車	add	character_names_l_korean.yml	창작 규칙 음차		
+Ayanda	shona_dialect	female_names	아얀다	아야은다	阿耶恩多	아야은다	阿耶恩多	add	character_names_l_korean.yml	창작 규칙 음차		
+Baholy	malagasy_language	female_names	바훌리	파후리	巴厚利	파후리	巴厚利	add	character_names_l_korean.yml	창작 규칙 음차		
+Bakari	swahili_language	male_names	바카리	파가리	巴加利	파가리	巴加利	add	character_names_l_korean.yml	창작 규칙 음차		
+Bakoly	malagasy_language	female_names	바쿨리	파구리	巴久利	파구리	巴久利	add	character_names_l_korean.yml	창작 규칙 음차		
+Bakr	swahili_language	male_names	바크르	바크르		바크르		protect	character_names_l_korean.yml	비대상/공용 인명 또는 종교·외래 표기 보호		
+Baloyi	sintu_language,swahili_language	lowborn	발로이	파로이	巴路伊	파로이	巴路伊	add	character_names_l_korean.yml	창작 규칙 음차	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language	
+Banga	shona_dialect	male_names	방가	반가	班加	반가	班加	add	character_names_l_korean.yml	창작 규칙 음차		
+Baovola	malagasy_language	female_names	바우불라	보부라	保夫羅	파오부라	巴烏夫羅	existing	character_names_l_korean.yml	창작 규칙 음차		
+Bary	malagasy_language	female_names	바리	파리	巴利	파리	巴利	add	character_names_l_korean.yml	창작 규칙 음차		
+Batanai	shona_dialect	male_names	바타나이	파타나이	巴他那伊	파타나이	巴他那伊	add	character_names_l_korean.yml	창작 규칙 음차		
+Batirai	shona_dialect	male_names	바티라이	파치라이	巴致羅伊	파치라이	巴致羅伊	add	character_names_l_korean.yml	창작 규칙 음차		
+Batsirai	shona_dialect	female_names	바치라이	파치라이	巴致羅伊	파치라이	巴致羅伊	add	character_names_l_korean.yml	창작 규칙 음차		
+Be	malagasy_language	lowborn	비	비		배	倍	existing_protected	character_names_l_korean.yml	비대상/공용 인명 또는 종교·외래 표기 보호		
+Bilankulu	sintu_language,swahili_language	lowborn	빌란쿨루	비란구루	比蘭久樓	비란구루	比蘭久樓	add	character_names_l_korean.yml	창작 규칙 음차	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language	
+Biria	shona_dialect	female_names	비리아	비리아	比利阿	비리아	比利阿	same	character_names_l_korean.yml	바닐라와 동일		
+Boboto	sintu_language	male_names	보보토	보보토	保保土	보보토	保保土	same	character_names_l_korean.yml	바닐라와 동일	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language,ubangian_language	
+Bodomalala	malagasy_language	female_names	부두말랄라	부두마라라	夫豆麻羅羅	부두마라라	夫豆麻羅羅	add	character_names_l_korean.yml	창작 규칙 음차		
+Bongai	shona_dialect	female_names	봉가이	보은가이	保恩加伊	보은가이	保恩加伊	add	character_names_l_korean.yml	창작 규칙 음차		
+Bvumai	shona_dialect	male_names	브부마이	복부마이	卜夫麻伊	복부마이	卜夫麻伊	add	character_names_l_korean.yml	창작 규칙 음차		
+Bwana	swahili_language	male_names	브와나	복화나	卜和那	복화나	卜和那	add	character_names_l_korean.yml	창작 규칙 음차		
+Cagn	tuu_language	male_names	카그느	가근	加斤	가근	加斤	add	character_names_l_korean.yml	창작 규칙 음차		
+Cg_ose	khoe_language	female_names	크고세	가고세	加古世	가고세	加古世	add	character_names_l_korean.yml	창작 규칙 음차		
+Chamirai	shona_dialect	male_names	차미라이	차미라이	車美羅伊	차미라이	車美羅伊	same	character_names_l_korean.yml	바닐라와 동일		
+Chan	malagasy_language	lowborn	찬	찬		찬		protect	character_names_l_korean.yml	비대상/공용 인명 또는 종교·외래 표기 보호	baguirmi_language,bahnaric_language,dinka_language,katuic_language,khmer_language,maya_language,moru_madi_language	bahnaric_language,katuic_language,khmer_language,maya_language
+Changamire	sintu_language	dynasty_names	창가미레	창가미래	昌加美來	창가미래	昌加美來	add	character_names_l_korean.yml	창작 규칙 음차	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language	
+Chengetai	shona_dialect	female_names,male_names	첸게타이	체은개타이	體恩介他伊	체은개타이	體恩介他伊	add	character_names_l_korean.yml	창작 규칙 음차		
+Chenjerai	shona_dialect	male_names	첸제라이	체은제라이	體恩帝羅伊	체은제라이	體恩帝羅伊	add	character_names_l_korean.yml	창작 규칙 음차		
+Chenzira	shona_dialect	female_names,male_names	첸지라	체은지라	體恩之羅	체은지라	體恩之羅	add	character_names_l_korean.yml	창작 규칙 음차		
+Chido	shona_dialect	female_names	치도	치도	致都	치도	致都	same	character_names_l_korean.yml	바닐라와 동일		
+Chimurenga	shona_dialect	male_names	치무렝가	치무래은가	致武來恩加	치무래은가	致武來恩加	add	character_names_l_korean.yml	창작 규칙 음차		
+Chisamarengy	sintu_language	dynasty_names	치사마렝기	치사마래응이	致沙麻來應伊	치사마래응이	致沙麻來應伊	add	character_names_l_korean.yml	창작 규칙 음차	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language	
+Chivimbiso	shona_dialect	female_names	치빔비소	치비음비소	致比音比蘇	치비음비소	致比音比蘇	add	character_names_l_korean.yml	창작 규칙 음차		
+Chokwadi	shona_dialect	male_names	초크와디	초극화지	初克和地	초극화지	初克和地	add	character_names_l_korean.yml	창작 규칙 음차		
+Coex_ae	khoe_language	female_names	코엑사에	고액사애	古額沙艾	고액사애	古額沙艾	add	character_names_l_korean.yml	창작 규칙 음차		
+Coti	khoe_language,kxa_language,tuu_language	female_names	코티	고치	古致	고치	古致	add	character_names_l_korean.yml	창작 규칙 음차		
+Dadirai	shona_dialect	female_names	다디라이	다지라이	多地羅伊	다지라이	多地羅伊	add	character_names_l_korean.yml	창작 규칙 음차		
+Dalia	malagasy_language	female_names	달리아	달리아		달리아		protect	character_names_l_korean.yml	비대상/공용 인명 또는 종교·외래 표기 보호		
+Dananai	shona_dialect	female_names,male_names	다나나이	다나나이	多那那伊	다나나이	多那那伊	same	character_names_l_korean.yml	바닐라와 동일		
+Dera	malagasy_language	female_names	데라	대라	代羅	대라	代羅	add	character_names_l_korean.yml	창작 규칙 음차		
+Diamondra	malagasy_language	female_names	디아몬드라	지아문자	地阿文子	지아문자	地阿文子	add	character_names_l_korean.yml	창작 규칙 음차		
+Diavolana	malagasy_language	female_names	디아불라나	지아부라나	地阿夫羅那	지아부라나	地阿夫羅那	add	character_names_l_korean.yml	창작 규칙 음차		
+Diera	malagasy_language	female_names	디에라	지애라	地艾羅	지애라	地艾羅	add	character_names_l_korean.yml	창작 규칙 음차		
+Dihy	malagasy_language	female_names	디히	지희	地希	지희	地希	add	character_names_l_korean.yml	창작 규칙 음차		
+Dimbisoa	malagasy_language	female_names	딤비수아	지음비수아	地音比須阿	지음비수아	地音比須阿	add	character_names_l_korean.yml	창작 규칙 음차		
+Dimby	malagasy_language	female_names	딤비	지음비	地音比	지음비	地音比	add	character_names_l_korean.yml	창작 규칙 음차		
+Dina	malagasy_language	female_names	디나	디나		디나		protect	character_names_l_korean.yml	비대상/공용 인명 또는 종교·외래 표기 보호	hebrew_language,yiddish_dialect	hebrew_language,yiddish_dialect
+Dzikamai	shona_dialect	male_names	지카마이	지가마이	之加麻伊	지가마이	之加麻伊	add	character_names_l_korean.yml	창작 규칙 음차		
+Dziva	shona_dialect	female_names	지바	지파	之巴	지파	之巴	add	character_names_l_korean.yml	창작 규칙 음차		
+Eja	malagasy_language	female_names	에자	애자	艾子	애자	艾子	add	character_names_l_korean.yml	창작 규칙 음차		
+Elikya	sintu_language	male_names	엘리캬	애리극야	艾利克耶	애리극야	艾利克耶	add	character_names_l_korean.yml	창작 규칙 음차	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language,ubangian_language	
+Elombe	sintu_language	male_names	엘롬베	애로음배	艾路音倍	애로음배	艾路音倍	add	character_names_l_korean.yml	창작 규칙 음차	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language,ubangian_language	
+Elonga	sintu_language,swahili_language	female_names	엘롱가	애로은가	艾路恩加	애로은가	艾路恩加	add	character_names_l_korean.yml	창작 규칙 음차	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language	
+Embona	malagasy_language	female_names	엠부나	애음부나	艾音夫那	애음부나	艾音夫那	add	character_names_l_korean.yml	창작 규칙 음차		
+Esengo	sintu_language	male_names	에셍고	애세은고	艾世恩古	애세은고	艾世恩古	add	character_names_l_korean.yml	창작 규칙 음차	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language,ubangian_language	
+Fadziso	shona_dialect	female_names	파지소	파지소	波之蘇	파지소	波之蘇	same	character_names_l_korean.yml	바닐라와 동일		
+Fahafahana	malagasy_language	female_names	파하파하나	파하파하나	波河波河那	파하파하나	波河波河那	same	character_names_l_korean.yml	바닐라와 동일		
+Fahasambarana	malagasy_language	female_names	파하삼바라나	파하사음파라나	波河沙音巴羅那	파하사음파라나	波河沙音巴羅那	add	character_names_l_korean.yml	창작 규칙 음차		
+Faliarivo	malagasy_language	female_names	팔리아리부	파리아리부	波利阿利夫	파리아리부	波利阿利夫	add	character_names_l_korean.yml	창작 규칙 음차		
+Falimampionona	malagasy_language	female_names	팔리맘피우누나	파리마음피우루나	波利麻音彼宇樓那	파리마음피우루나	波利麻音彼宇樓那	add	character_names_l_korean.yml	창작 규칙 음차		
+Falisoa	malagasy_language	female_names	팔리수아	파리수아	波利須阿	파리수아	波利須阿	add	character_names_l_korean.yml	창작 규칙 음차		
+Famenontsoa	malagasy_language	female_names	파메눈추아	파매루은추아	波梅樓恩秋阿	파매루은추아	波梅樓恩秋阿	add	character_names_l_korean.yml	창작 규칙 음차		
+Fanaja	malagasy_language	female_names	파나자	파나자	波那子	파나자	波那子	same	character_names_l_korean.yml	바닐라와 동일		
+Fanambinantsoa	malagasy_language	female_names	파남비난추아	파나음비나은추아	波那音比那恩秋阿	파나음비나은추아	波那音比那恩秋阿	add	character_names_l_korean.yml	창작 규칙 음차		
+Fanantenana	malagasy_language	female_names	파난테나나	파나은태나나	波那恩太那那	파나은태나나	波那恩太那那	add	character_names_l_korean.yml	창작 규칙 음차		
+Fanantenanirainy	malagasy_language	female_names	파난테나니라이니	파나은태나니라이니	波那恩太那尼羅伊尼	파나은태나니라이니	波那恩太那尼羅伊尼	add	character_names_l_korean.yml	창작 규칙 음차		
+Fandresena	malagasy_language	female_names	판드레세나	파은제세나	波恩帝世那	파은제세나	波恩帝世那	add	character_names_l_korean.yml	창작 규칙 음차		
+Faniry	malagasy_language	female_names	파니리	파니리	波尼利	파니리	波尼利	same	character_names_l_korean.yml	바닐라와 동일		
+Fankalazana	malagasy_language	female_names	판칼라자나	파은가라자나	波恩加羅子那	파은가라자나	波恩加羅子那	add	character_names_l_korean.yml	창작 규칙 음차		
+Fanomezantsoa	malagasy_language	female_names,lowborn	파누메잔추아	파루매잔추아	波樓梅盞秋阿	파루매잔추아	波樓梅盞秋阿	add	character_names_l_korean.yml	창작 규칙 음차		
+Faramalalako	malagasy_language	female_names	파라마랄라쿠	파라마라라구	波羅麻羅羅久	파라마라라구	波羅麻羅羅久	add	character_names_l_korean.yml	창작 규칙 음차		
+Faranirina	malagasy_language	female_names	파라니리나	파라니리나	波羅尼利那	파라니리나	波羅尼利那	same	character_names_l_korean.yml	바닐라와 동일		
+Farasoa	malagasy_language	female_names	파라수아	파라수아	波羅須阿	파라수아	波羅須阿	same	character_names_l_korean.yml	바닐라와 동일		
+Farisai	shona_dialect	female_names	파리사이	파리사이	波利沙伊	파리사이	波利沙伊	same	character_names_l_korean.yml	바닐라와 동일		
+Fatratra	malagasy_language	female_names	파트라트라	파차차	波車車	파차차	波車車	add	character_names_l_korean.yml	창작 규칙 음차		
+Fehizoro	malagasy_language	female_names	페히주루	패희주루	貝希朱樓	패희주루	貝希朱樓	add	character_names_l_korean.yml	창작 규칙 음차		
+Felana	malagasy_language	female_names	펠라나	패라나	貝羅那	패라나	貝羅那	add	character_names_l_korean.yml	창작 규칙 음차		
+Felantsoa	malagasy_language	female_names	펠란추아	패란추아	貝蘭秋阿	패란추아	貝蘭秋阿	add	character_names_l_korean.yml	창작 규칙 음차		
+Fenitra	malagasy_language	female_names	페니트라	패니차	貝尼車	패니차	貝尼車	add	character_names_l_korean.yml	창작 규칙 음차		
+Feno	malagasy_language	female_names,lowborn	페누	패루	貝婁	패루	貝婁	add	character_names_l_korean.yml	창작 규칙 음차		
+Fenohanitra	malagasy_language	female_names	페누하니트라	패루하니차	貝樓河尼車	패루하니차	貝樓河尼車	add	character_names_l_korean.yml	창작 규칙 음차		
+Fenohasina	malagasy_language	female_names	페누하시나	패루하시나	貝樓河施那	패루하시나	貝樓河施那	add	character_names_l_korean.yml	창작 규칙 음차		
+Fenohery	malagasy_language	female_names	페누헤리	패루해리	貝樓海利	패루해리	貝樓海利	add	character_names_l_korean.yml	창작 규칙 음차		
+Fenosoa	malagasy_language	female_names	페누수아	패루수아	貝樓須阿	패루수아	貝樓須阿	add	character_names_l_korean.yml	창작 규칙 음차		
+Fetra	malagasy_language	female_names	페트라	패차	貝車	패차	貝車	add	character_names_l_korean.yml	창작 규칙 음차		
+Fety	malagasy_language	female_names	페티	패치	貝致	패치	貝致	add	character_names_l_korean.yml	창작 규칙 음차		
+Fiadanantsoa	malagasy_language	female_names	피아다난추아	피아다나은추아	彼阿多那恩秋阿	피아다나은추아	彼阿多那恩秋阿	add	character_names_l_korean.yml	창작 규칙 음차		
+Fiaro	malagasy_language	female_names	피아루	피아루	彼阿樓	피아루	彼阿樓	same	character_names_l_korean.yml	바닐라와 동일		
+Fiderana	malagasy_language	female_names	피데라나	피대라나	彼代羅那	피대라나	彼代羅那	add	character_names_l_korean.yml	창작 규칙 음차		
+Fidihasina	malagasy_language	female_names	피디하시나	피지하시나	彼地河施那	피지하시나	彼地河施那	add	character_names_l_korean.yml	창작 규칙 음차		
+Fidimalala	malagasy_language	female_names	피디말랄라	피지마라라	彼地麻羅羅	피지마라라	彼地麻羅羅	add	character_names_l_korean.yml	창작 규칙 음차		
+Fidinirina	malagasy_language	female_names	피디니리나	피지니리나	彼地尼利那	피지니리나	彼地尼利那	add	character_names_l_korean.yml	창작 규칙 음차		
+Fidisoa	malagasy_language	female_names	피디수아	피지수아	彼地須阿	피지수아	彼地須阿	add	character_names_l_korean.yml	창작 규칙 음차		
+Fifaliana	malagasy_language	female_names	피팔리아나	피파리아나	彼波利阿那	피파리아나	彼波利阿那	add	character_names_l_korean.yml	창작 규칙 음차		
+Fikasana	malagasy_language	female_names	피카사나	피가사나	彼加沙那	피가사나	彼加沙那	add	character_names_l_korean.yml	창작 규칙 음차		
+Filamatra	malagasy_language	female_names	필라마트라	피라마차	彼羅麻車	피라마차	彼羅麻車	add	character_names_l_korean.yml	창작 규칙 음차		
+Finaritra	malagasy_language	female_names	피나리트라	피나리차	彼那利車	피나리차	彼那利車	add	character_names_l_korean.yml	창작 규칙 음차		
+Finiavana	malagasy_language	female_names	피니아바나	피니아파나	彼尼阿巴那	피니아파나	彼尼阿巴那	add	character_names_l_korean.yml	창작 규칙 음차		
+Finidy	malagasy_language	female_names	피니디	피니지	彼尼地	피니지	彼尼地	add	character_names_l_korean.yml	창작 규칙 음차		
+Finoana	malagasy_language	female_names	피누아나	피루아나	彼樓阿那	피루아나	彼樓阿那	add	character_names_l_korean.yml	창작 규칙 음차		
+Fitahiana	malagasy_language	female_names	피타히아나	피타희아나	彼他希阿那	피타희아나	彼他希阿那	add	character_names_l_korean.yml	창작 규칙 음차		
+Fitia	malagasy_language	female_names	피티아	피치아	彼致阿	피치아	彼致阿	add	character_names_l_korean.yml	창작 규칙 음차		
+Fumo	swahili_language	male_names	푸모	부모	夫毛	부모	夫毛	add	character_names_l_korean.yml	창작 규칙 음차		
+Funganayi	shona_dialect	male_names	풍가나이	부은가나이	夫恩加那伊	부은가나이	夫恩加那伊	add	character_names_l_korean.yml	창작 규칙 음차		
+G_kun	khoe_language,kxa_language,tuu_language	female_names,male_names	그쿤	군	君	군	君	add	character_names_l_korean.yml	창작 규칙 음차		
+G_kun__homdima	khoe_language,kxa_language,tuu_language	female_names	그쿤크스호므디마	군호음지마	君胡音地麻	군호음지마	君胡音地麻	add	character_names_l_korean.yml	창작 규칙 음차		
+G_o_e	khoe_language,kxa_language,tuu_language	female_names,male_names	그호에	고해	古海	고해	古海	add	character_names_l_korean.yml	창작 규칙 음차		
+G_o_e__Hu	khoe_language,kxa_language,tuu_language	female_names	그호에 쿠	고해구	古海久	고해구	古海久	add	character_names_l_korean.yml	창작 규칙 음차		
+Gamuchirai	shona_dialect	female_names	가무치라이	가무치라이	加武致羅伊	가무치라이	加武致羅伊	same	character_names_l_korean.yml	바닐라와 동일		
+Garanganga	shona_dialect	lowborn	가랑강가	가란간가	加蘭干加	가란간가	加蘭干加	add	character_names_l_korean.yml	창작 규칙 음차		
+Garikai	shona_dialect	male_names	가리카이	가리가이	加利加伊	가리가이	加利加伊	add	character_names_l_korean.yml	창작 규칙 음차		
+Gondai	shona_dialect	male_names	곤다이	고은다이	古恩多伊	고은다이	古恩多伊	add	character_names_l_korean.yml	창작 규칙 음차		
+Gwinyai	shona_dialect	male_names	그위냐이	극위나이	克威那伊	극위나이	克威那伊	add	character_names_l_korean.yml	창작 규칙 음차		
+Hafaliana	malagasy_language	female_names,male_names	하팔리아나	하파리아나	河波利阿那	하파리아나	河波利阿那	add	character_names_l_korean.yml	창작 규칙 음차		
+Haingo	malagasy_language	female_names	하잉우	하인구	河仁久	하인구	河仁久	add	character_names_l_korean.yml	창작 규칙 음차		
+Haingolalaina	malagasy_language	female_names	하잉우랄라이나	하인구라라이나	河仁久羅羅伊那	하인구라라이나	河仁久羅羅伊那	add	character_names_l_korean.yml	창작 규칙 음차		
+Haingolalao	malagasy_language	female_names,male_names	하잉우랄라우	하인구라로	河仁久羅路	하인구라로	河仁久羅路	add	character_names_l_korean.yml	창작 규칙 음차		
+Haja	malagasy_language	female_names,lowborn,male_names	하자	하자	河子	하자	河子	same	character_names_l_korean.yml	바닐라와 동일		
+Hajanirina	malagasy_language	female_names,male_names	하지니리나	하자니리나	河子尼利那	하자니리나	河子尼利那	add	character_names_l_korean.yml	창작 규칙 음차		
+Hajasoa	malagasy_language	female_names,male_names	하자수아	하자수아	河子須阿	하자수아	河子須阿	same	character_names_l_korean.yml	바닐라와 동일		
+Hamisoa	malagasy_language	female_names,male_names	하미수아	하미수아	河美須阿	하미소아	河美蘇阿	existing	character_names_l_korean.yml	바닐라와 동일		
+Hamunyari	shona_dialect	female_names	하무냐리	하문야리	河文耶利	하문야리	河文耶利	add	character_names_l_korean.yml	창작 규칙 음차		
+Hanitra	malagasy_language	female_names	하니트라	하니차	河尼車	하니차	河尼車	add	character_names_l_korean.yml	창작 규칙 음차		
+Hanta	malagasy_language	female_names	한타	한타	韓他	한타	韓他	same	character_names_l_korean.yml	바닐라와 동일		
+Hantsa	malagasy_language	female_names,male_names	한차	한차	韓車	한찰	漢察	existing	character_names_l_korean.yml	바닐라와 동일		
+Harena	malagasy_language	female_names,male_names	하레나	하래나	河來那	하례나	河禮那	existing	character_names_l_korean.yml	창작 규칙 음차		
+Harenamamy	malagasy_language	female_names,male_names	하레나마미	하래나마미	河來那麻美	하래나마미	河來那麻美	add	character_names_l_korean.yml	창작 규칙 음차		
+Harenasoa	malagasy_language	female_names,male_names	하레나수아	하래나수아	河來那須阿	하래나수아	河來那須阿	add	character_names_l_korean.yml	창작 규칙 음차		
+Harison	malagasy_language	lowborn	해리슨	하리순	河利順	하리순	河利順	add	character_names_l_korean.yml	창작 규칙 음차		
+Hasimbola	malagasy_language	female_names,male_names	하심불라	하시음부라	河施音夫羅	하시음부라	河施音夫羅	add	character_names_l_korean.yml	창작 규칙 음차		
+Hasina	malagasy_language	lowborn	하시나	하시나	河施那	하시나	河施那	same	character_names_l_korean.yml	바닐라와 동일		
+Hasiniaina	malagasy_language	female_names,male_names	하시니아나	하시니아이나	河施尼阿伊那	하시니아이나	河施尼阿伊那	existing	character_names_l_korean.yml	창작 규칙 음차		
+Hasintsoa	malagasy_language	female_names,male_names	하신추아	하신추아	河申秋阿	하신추아	河申秋阿	same	character_names_l_korean.yml	바닐라와 동일		
+Hatendi	shona_dialect	lowborn	하텐디	하태은지	河太恩地	하태은지	河太恩地	add	character_names_l_korean.yml	창작 규칙 음차		
+Hazvinei	shona_dialect	female_names	하지브네이	하지비내이	河之比乃伊	하지비내이	河之比乃伊	add	character_names_l_korean.yml	창작 규칙 음차		
+Hazviperi	shona_dialect	female_names,male_names	하즈비페리	하지비패리	河之比貝利	하지비패리	河之比貝利	add	character_names_l_korean.yml	창작 규칙 음차		
+Helisoa	malagasy_language	female_names,male_names	헬리수아	해리수아	海利須阿	해리수아	海利須阿	add	character_names_l_korean.yml	창작 규칙 음차		
+Hendry	malagasy_language	female_names,male_names	헨드리	헨드리		헨드리		protect	character_names_l_korean.yml	비대상/공용 인명 또는 종교·외래 표기 보호	english_language	english_language
+Henika	malagasy_language	female_names,male_names	헤니카	해니가	海尼加	해니가	海尼加	add	character_names_l_korean.yml	창작 규칙 음차		
+Henikaja	malagasy_language	female_names,male_names	헤니카자	해니가자	海尼加子	해니가자	海尼加子	add	character_names_l_korean.yml	창작 규칙 음차		
+Henintsoa	malagasy_language	female_names,male_names	헤닌추아	해니은추아	海尼恩秋阿	해니은추아	海尼恩秋阿	add	character_names_l_korean.yml	창작 규칙 음차		
+Herihajaina	malagasy_language	female_names,male_names	헤리하자이나	해리하자이나	海利河子伊那	해리하자이나	海利河子伊那	add	character_names_l_korean.yml	창작 규칙 음차		
+Herihira	malagasy_language	female_names,male_names	헤리히라	해리희라	海利希羅	해리희라	海利希羅	add	character_names_l_korean.yml	창작 규칙 음차		
+Herilalaina	malagasy_language	female_names,male_names	헤릴랄라이나	해리라라이나	海利羅羅伊那	해리라라이나	海利羅羅伊那	add	character_names_l_korean.yml	창작 규칙 음차		
+Herilaza	malagasy_language	female_names,male_names	헤릴라자	해리라자	海利羅子	해리라자	海利羅子	add	character_names_l_korean.yml	창작 규칙 음차		
+Herimalala	malagasy_language	female_names,male_names	헤리말라라	해리마라라	海利麻羅羅	혜리마라라	兮利麻羅羅	existing	character_names_l_korean.yml	창작 규칙 음차		
+Herimamy	malagasy_language	female_names,male_names	헤리마미	해리마미	海利麻美	해리마미	海利麻美	add	character_names_l_korean.yml	창작 규칙 음차		
+Herimena	malagasy_language	female_names,male_names	헤리메나	해리매나	海利梅那	해리매나	海利梅那	add	character_names_l_korean.yml	창작 규칙 음차		
+Herimino	malagasy_language	female_names,male_names	헤리미누	해리미루	海利美樓	해리미루	海利美樓	add	character_names_l_korean.yml	창작 규칙 음차		
+Herinambinina	malagasy_language	female_names,male_names	헤리남비니나	해리나음비니나	海利那音比尼那	해리나음비니나	海利那音比尼那	add	character_names_l_korean.yml	창작 규칙 음차		
+Herinantenaina	malagasy_language	female_names,male_names	헤리난테나이나	해리나은태나이나	海利那恩太那伊那	혜리남제내나	兮利南帝乃那	existing	character_names_l_korean.yml	창작 규칙 음차		
+Herinirina	malagasy_language	female_names,male_names	헤리니리나	해리니리나	海利尼利那	해리니리나	海利尼利那	add	character_names_l_korean.yml	창작 규칙 음차		
+Herintahina	malagasy_language	female_names,male_names	헤린타히나	해린타희나	海麟他希那	해린타희나	海麟他希那	add	character_names_l_korean.yml	창작 규칙 음차		
+Herintsoa	malagasy_language	female_names,male_names	헤린추아	해린추아	海麟秋阿	해린추아	海麟秋阿	add	character_names_l_korean.yml	창작 규칙 음차		
+Herisoa	malagasy_language	female_names,male_names	헤리수아	해리수아	海利須阿	혜리소아	兮利蘇阿	existing	character_names_l_korean.yml	창작 규칙 음차		
+Heritanjona	malagasy_language	female_names,male_names	헤리탄조나	해리탄주나	海利坦朱那	혜리단조나	兮利丹祖那	existing	character_names_l_korean.yml	창작 규칙 음차		
+Herivola	malagasy_language	female_names,male_names	헤리불라	해리부라	海利夫羅	해리부라	海利夫羅	add	character_names_l_korean.yml	창작 규칙 음차		
+Hery	malagasy_language	lowborn,male_names	헤리	해리	海利	해리	海利	add	character_names_l_korean.yml	창작 규칙 음차		
+Hikani	shona_dialect	female_names	히카니	희가니	希加尼	희가니	希加尼	add	character_names_l_korean.yml	창작 규칙 음차		
+Hirantsoa	malagasy_language	female_names,male_names	히란추아	희란추아	希蘭秋阿	희란추아	希蘭秋阿	add	character_names_l_korean.yml	창작 규칙 음차		
+Hobisoa	malagasy_language	female_names,male_names	후비수아	후비수아	厚比須阿	후비수아	厚比須阿	same	character_names_l_korean.yml	바닐라와 동일		
+Hoby	malagasy_language	female_names,male_names	후비	후비	厚比	후비	厚比	same	character_names_l_korean.yml	바닐라와 동일		
+Holisoa	malagasy_language	female_names	훌리수아	후리수아	厚利須阿	홀리소아	忽利蘇阿	existing	character_names_l_korean.yml	창작 규칙 음차		
+Holy	malagasy_language	female_names	훌리	후리	厚利	후리	厚利	add	character_names_l_korean.yml	창작 규칙 음차		
+Iasimanana	malagasy_language	female_names,male_names	이아시마나나	이아시마나나	伊阿施麻那那	이아시마나나	伊阿施麻那那	same	character_names_l_korean.yml	바닐라와 동일		
+Ibwe	shona_dialect	male_names	이브웨	이복왜	伊卜倭	이복왜	伊卜倭	add	character_names_l_korean.yml	창작 규칙 음차		
+Idai	shona_dialect	female_names	이다이	이다이	伊多伊	이다이	伊多伊	same	character_names_l_korean.yml	바닐라와 동일		
+Ifaliana	malagasy_language	female_names,male_names	이팔리아나	이파리아나	伊波利阿那	이파리아나	伊波利阿那	add	character_names_l_korean.yml	창작 규칙 음차		
+Ikotokely	malagasy_language	male_names	이쿠투켈리	이구투개리	伊久投介利	이구투개리	伊久投介利	add	character_names_l_korean.yml	창작 규칙 음차		
+Ilo	malagasy_language	female_names,male_names	일루	이루	伊樓	이루	伊樓	add	character_names_l_korean.yml	창작 규칙 음차		
+Iloaina	malagasy_language	female_names,male_names	일루아이나	이루아이나	伊樓阿伊那	이루아이나	伊樓阿伊那	add	character_names_l_korean.yml	창작 규칙 음차		
+Ilopifaliana	malagasy_language	female_names	일루피팔리아나	이루피파리아나	伊樓彼波利阿那	이루피파리아나	伊樓彼波利阿那	add	character_names_l_korean.yml	창작 규칙 음차		
+Iombonantsoa	malagasy_language	female_names,male_names	이움부난추아	이음부나은추아	伊音夫那恩秋阿	이음부나은추아	伊音夫那恩秋阿	add	character_names_l_korean.yml	창작 규칙 음차		
+Irikidzai	shona_dialect	female_names	이리키자이	이리기자이	伊利其子伊	이리기자이	伊利其子伊	add	character_names_l_korean.yml	창작 규칙 음차		
+Irikidzayi	shona_dialect	male_names	이리키자이	이리기자이	伊利其子伊	이리기자이	伊利其子伊	add	character_names_l_korean.yml	창작 규칙 음차		
+Janfar	swahili_language	male_names	잔파르	잔파리	盞波里	잔파리	盞波里	add	character_names_l_korean.yml	창작 규칙 음차		
+Jantje	tuu_language	male_names	얀체	얀체		얀체		protect	character_names_l_korean.yml	비대상/공용 인명 또는 종교·외래 표기 보호		
+Jao	malagasy_language	male_names	자우	조	祖	조	祖	add	character_names_l_korean.yml	창작 규칙 음차		
+Jaona	malagasy_language	male_names	자우나	조나	祖那	조나	祖那	add	character_names_l_korean.yml	창작 규칙 음차		
+Jean	malagasy_language	lowborn	장	장		장		protect	character_names_l_korean.yml	비대상/공용 인명 또는 종교·외래 표기 보호		
+Jekesai	shona_dialect	female_names	제케사이	제개사이	帝介沙伊	제개사이	帝介沙伊	add	character_names_l_korean.yml	창작 규칙 음차		
+Jihy	malagasy_language	female_names	지히	지희	之希	지희	之希	add	character_names_l_korean.yml	창작 규칙 음차		
+Johary	malagasy_language	male_names	주하리	주하리	朱河利	주하리	朱河利	same	character_names_l_korean.yml	바닐라와 동일		
+Kachingwe	shona_dialect	lowborn	카칭웨	가치응왜	加致應倭	가치응왜	加致應倭	add	character_names_l_korean.yml	창작 규칙 음차		
+Kahungu	sintu_language	male_names	카훈구	가훈구	加勳久	가훈구	加勳久	add	character_names_l_korean.yml	창작 규칙 음차	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language	
+Kajy	malagasy_language	female_names,male_names	카지	가지	加之	가지	加之	add	character_names_l_korean.yml	창작 규칙 음차		
+Kalo	malagasy_language	female_names,male_names	칼루	가루	加樓	가루	加樓	add	character_names_l_korean.yml	창작 규칙 음차		
+Kaloina	malagasy_language	female_names,male_names	칼루이나	가루이나	加樓伊那	가루이나	加樓伊那	add	character_names_l_korean.yml	창작 규칙 음차		
+Kaloki	sintu_language	male_names	칼로키	가로기	加路其	가로기	加路其	add	character_names_l_korean.yml	창작 규칙 음차	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language,ubangian_language	
+Kambeu	shona_dialect	male_names	캄베우	감배우	甘倍宇	감배우	甘倍宇	add	character_names_l_korean.yml	창작 규칙 음차		
+Kamini	sintu_language	male_names	카미니	가미니	加美尼	가미니	加美尼	add	character_names_l_korean.yml	창작 규칙 음차	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language,ubangian_language	
+Kanto	malagasy_language	female_names,male_names	칸투	간투	干投	간투	干投	add	character_names_l_korean.yml	창작 규칙 음차		
+Kantohary	malagasy_language	female_names	칸투하리	간투하리	干投河利	간투하리	干投河利	add	character_names_l_korean.yml	창작 규칙 음차		
+Kapela	sintu_language,swahili_language	lowborn	카펠라	가패라	加貝羅	가패라	加貝羅	add	character_names_l_korean.yml	창작 규칙 음차	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language	
+Karikoga	shona_dialect	male_names	카리코가	가리고가	加利古加	가리고가	加利古加	add	character_names_l_korean.yml	창작 규칙 음차		
+Kasuaka	sintu_language,swahili_language	lowborn	카수아카	가수아가	加須阿加	가수아가	加須阿加	add	character_names_l_korean.yml	창작 규칙 음차	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language	
+Katsiru	shona_dialect	female_names	카치루	가치루	加致樓	가치루	加致樓	add	character_names_l_korean.yml	창작 규칙 음차		
+Kemba	malagasy_language	female_names	켐바	개음파	介音巴	개음파	介音巴	add	character_names_l_korean.yml	창작 규칙 음차		
+Khamis	swahili_language	male_names	카미스	가미사	加美斯	가미사	加美斯	add	character_names_l_korean.yml	창작 규칙 음차		
+Kibuila	sintu_language	male_names	키부일라	기부이라	其夫伊羅	기부이라	其夫伊羅	add	character_names_l_korean.yml	창작 규칙 음차	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language	
+Kiguisiya	sintu_language	male_names	키구이샤	기구이시야	其久伊施耶	기구이시야	其久伊施耶	add	character_names_l_korean.yml	창작 규칙 음차	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language	
+Kimbuala	sintu_language,swahili_language	female_names	킴부알라	금부아라	金夫阿羅	금부아라	金夫阿羅	add	character_names_l_korean.yml	창작 규칙 음차	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language	
+Kingimbi	sintu_language,swahili_language	female_names	킹임비	긴금비	緊金比	긴금비	緊金比	add	character_names_l_korean.yml	창작 규칙 음차	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language	
+Kinianga	sintu_language,swahili_language	female_names	키니앙가	기니안가	其尼安加	기니안가	其尼安加	add	character_names_l_korean.yml	창작 규칙 음차	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language	
+Kinsala	sintu_language,swahili_language	female_names	킨살라	긴사라	緊沙羅	길인사라	吉仁沙羅	existing	character_names_l_korean.yml	창작 규칙 음차	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language	
+Kintana	malagasy_language	female_names	킨타나	긴타나	緊他那	긴타나	緊他那	add	character_names_l_korean.yml	창작 규칙 음차		
+Kitoko	sintu_language	male_names	키토코	기토고	其土古	기토고	其土古	add	character_names_l_korean.yml	창작 규칙 음차	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language,ubangian_language	
+Koki	sintu_language,swahili_language	female_names	코키	코키		코키		protect	character_names_l_korean.yml	비대상/공용 인명 또는 종교·외래 표기 보호	bangi_language,bantoid_language,bassa_language,chokwe_language,georgian_language,karenic_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language	georgian_language,karenic_language
+Kombo	swahili_language	male_names	콤보	고음보	古音保	고음보	古音保	add	character_names_l_korean.yml	창작 규칙 음차		
+Kuchinei	shona_dialect	male_names	쿠치네이	구치내이	久致乃伊	구치내이	久致乃伊	add	character_names_l_korean.yml	창작 규칙 음차		
+Kudzai	shona_dialect	female_names,male_names	쿠자이	구자이	久子伊	구자이	久子伊	add	character_names_l_korean.yml	창작 규칙 음차		
+Kudzanayi	shona_dialect	female_names,male_names	쿠자나이	구자나이	久子那伊	구자나이	久子那伊	add	character_names_l_korean.yml	창작 규칙 음차		
+Kudzoka	shona_dialect	female_names	쿠조카	구조가	久祖加	구조가	久祖加	add	character_names_l_korean.yml	창작 규칙 음차		
+Kufara	shona_dialect	female_names	쿠파라	구파라	久波羅	구파라	久波羅	add	character_names_l_korean.yml	창작 규칙 음차		
+Kundai	shona_dialect	female_names	쿤다이	군다이	君多伊	군다이	君多伊	add	character_names_l_korean.yml	창작 규칙 음차		
+Kuseka	shona_dialect	female_names	쿠세카	구세가	久世加	구세가	久世加	add	character_names_l_korean.yml	창작 규칙 음차		
+Kutenda	shona_dialect	female_names,male_names	쿠텐다	구태은다	久太恩多	구태은다	久太恩多	add	character_names_l_korean.yml	창작 규칙 음차		
+Lahatra	malagasy_language	female_names,male_names	라하트라	나하차	羅河車	나하차	羅河車	add	character_names_l_korean.yml	창작 규칙 음차		
+Lahisoa	malagasy_language	male_names	라히수아	나희수아	羅希須阿	나희수아	羅希須阿	add	character_names_l_korean.yml	창작 규칙 음차		
+Laingo	malagasy_language	female_names,male_names	라잉우	나인구	羅仁久	나이고	羅伊古	existing	character_names_l_korean.yml	창작 규칙 음차		
+Lala	malagasy_language	lowborn	랄라	랄라		랄라		protect	character_names_l_korean.yml	비대상/공용 인명 또는 종교·외래 표기 보호	bulgarian_language,church_slavonic_language	bulgarian_language,church_slavonic_language
+Lalaina	malagasy_language	female_names	랄라이나	나라이나	羅羅伊那	나라이나	羅羅伊那	existing	character_names_l_korean.yml	창작 규칙 음차		
+Lalainasoa	malagasy_language	female_names,male_names	랄라이나수아	나라이나수아	羅羅伊那須阿	나라이나수아	羅羅伊那須阿	add	character_names_l_korean.yml	창작 규칙 음차		
+Lalandy	malagasy_language	female_names,male_names	랄란디	나란지	羅蘭地	나란지	羅蘭地	add	character_names_l_korean.yml	창작 규칙 음차		
+Lalao	malagasy_language	female_names	랄라우	나로	羅路	나로	羅路	add	character_names_l_korean.yml	창작 규칙 음차		
+Lalaonirina	malagasy_language	female_names,male_names	랄라우니리나	나로니리나	羅路尼利那	나로니리나	羅路尼利那	add	character_names_l_korean.yml	창작 규칙 음차		
+Laly	malagasy_language	female_names	랄리	나리	羅利	나리	羅利	add	character_names_l_korean.yml	창작 규칙 음차		
+Landivola	malagasy_language	female_names,male_names	란디불라	란지부라	蘭地夫羅	난지부라	蘭地夫羅	existing	character_names_l_korean.yml	창작 규칙 음차		
+Landy	malagasy_language	female_names,male_names	란디	란지	蘭地	란지	蘭地	add	character_names_l_korean.yml	창작 규칙 음차		
+Lanitra	malagasy_language	female_names	라니트라	나니차	羅尼車	나니차	羅尼車	add	character_names_l_korean.yml	창작 규칙 음차		
+Lantosoa	malagasy_language	female_names,male_names	란투수아	란투수아	蘭投須阿	란투수아	蘭投須阿	same	character_names_l_korean.yml	바닐라와 동일		
+Lavorary	malagasy_language	female_names,male_names	라부라리	나부라리	羅夫羅利	나부라리	羅夫羅利	add	character_names_l_korean.yml	창작 규칙 음차		
+Laza	malagasy_language	female_names,male_names	라자	나자	羅子	나자	羅子	add	character_names_l_korean.yml	창작 규칙 음차		
+Lazamaniraka	malagasy_language	female_names,male_names	라자마니라카	나자마니라가	羅子麻尼羅加	나자마니라가	羅子麻尼羅加	add	character_names_l_korean.yml	창작 규칙 음차		
+Liantsoa	malagasy_language	female_names,male_names	리안추아	이안추아	利安秋阿	이안초아	利安初阿	existing	character_names_l_korean.yml	창작 규칙 음차		
+Lisanga	sintu_language	male_names	리상가	이산가	利山加	이산가	利山加	add	character_names_l_korean.yml	창작 규칙 음차	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language,ubangian_language	
+Lisy	malagasy_language	female_names,male_names	리시	이시	利施	이시	利施	add	character_names_l_korean.yml	창작 규칙 음차		
+Lofo	malagasy_language	female_names,male_names	루푸	누부	樓夫	유부	留夫	existing	character_names_l_korean.yml	창작 규칙 음차		
+Loharano	malagasy_language	female_names,male_names	루하라누	누하라루	樓河羅樓	누하라루	樓河羅樓	add	character_names_l_korean.yml	창작 규칙 음차		
+Lovana	malagasy_language	female_names	루바나	누파나	樓巴那	누파나	樓巴那	add	character_names_l_korean.yml	창작 규칙 음차		
+Lovanirina	malagasy_language	female_names,male_names	루바니리나	누파니리나	樓巴尼利那	누파니리나	樓巴尼利那	add	character_names_l_korean.yml	창작 규칙 음차		
+Lubutuku	sintu_language,swahili_language	female_names	루부투쿠	누부투구	樓夫投久	누부투구	樓夫投久	add	character_names_l_korean.yml	창작 규칙 음차	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language	
+Luemba	sintu_language,swahili_language	lowborn	루엠바	누애음파	樓艾音巴	누애음파	樓艾音巴	add	character_names_l_korean.yml	창작 규칙 음차	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language	
+Luti	swahili_language	male_names	루티	누치	樓致	누치	樓致	add	character_names_l_korean.yml	창작 규칙 음차		
+Luyinda	sintu_language,swahili_language	female_names	루윈다	누이은다	樓伊恩多	누이은다	樓伊恩多	add	character_names_l_korean.yml	창작 규칙 음차	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language	
+Mabasen	khoe_language	female_names,male_names	마바센	마파선	麻巴善	마파선	麻巴善	add	character_names_l_korean.yml	창작 규칙 음차		
+Mabiala	sintu_language,swahili_language	lowborn	마비알라	마비아라	麻比阿羅	마비아라	麻比阿羅	add	character_names_l_korean.yml	창작 규칙 음차	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language	
+Mabuwa	shona_dialect	lowborn	마부와	마부화	麻夫和	마부화	麻夫和	add	character_names_l_korean.yml	창작 규칙 음차		
+Machiveyi	shona_dialect	female_names	마치베이	마치배이	麻致倍伊	마치배이	麻致倍伊	add	character_names_l_korean.yml	창작 규칙 음차		
+Mada	malagasy_language	lowborn	마다	마다	麻多	마다	麻多	same	character_names_l_korean.yml	바닐라와 동일		
+Madi	swahili_language	male_names	마디	마디		마디		protect	character_names_l_korean.yml	비대상/공용 인명 또는 종교·외래 표기 보호	cuitlatec_language,otopamean_language	cuitlatec_language,otopamean_language
+Mado	sintu_language,swahili_language	female_names	마도	마도	麻都	마도	麻都	same	character_names_l_korean.yml	바닐라와 동일	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language	
+Maevasoa	malagasy_language	female_names,male_names	마에바수아	마애파수아	麻艾巴須阿	마애파수아	麻艾巴須阿	add	character_names_l_korean.yml	창작 규칙 음차		
+Mahafaly	malagasy_language	male_names	마하팔리	마하파리	麻河波利	마하파리	麻河波利	add	character_names_l_korean.yml	창작 규칙 음차		
+Mahaleo	malagasy_language	male_names	마할레우	마하래우	麻河來宇	마하래우	麻河來宇	add	character_names_l_korean.yml	창작 규칙 음차		
+Mahaliana	malagasy_language	female_names,male_names	마할리아나	마하리아나	麻河利阿那	마하리아나	麻河利阿那	add	character_names_l_korean.yml	창작 규칙 음차		
+Mahanina	malagasy_language	female_names,male_names	마하니나	마하니나	麻河尼那	마하니나	麻河尼那	same	character_names_l_korean.yml	바닐라와 동일		
+Maharo	malagasy_language	female_names,male_names	마하루	마하루	麻河樓	마하루	麻河樓	same	character_names_l_korean.yml	바닐라와 동일		
+Mahary	malagasy_language	female_names,male_names	마하리	마하리	麻河利	마하리	麻河利	same	character_names_l_korean.yml	바닐라와 동일		
+Mahatia	malagasy_language	female_names,male_names	마하티아	마하치아	麻河致阿	마하치아	麻河致阿	add	character_names_l_korean.yml	창작 규칙 음차		
+Mahatsangy	malagasy_language	female_names,male_names	마하창이	마하차은기	麻河車恩其	마하차은기	麻河車恩其	add	character_names_l_korean.yml	창작 규칙 음차		
+Mahavita	malagasy_language	female_names,male_names	마하비타	마하비타	麻河比他	마하비타	麻河比他	same	character_names_l_korean.yml	바닐라와 동일		
+Mahefasoa	malagasy_language	female_names,male_names	마헤파수아	마해파수아	麻海波須阿	마해파수아	麻海波須阿	add	character_names_l_korean.yml	창작 규칙 음차		
+Mahenika	malagasy_language	female_names,male_names	마헤니카	마해니가	麻海尼加	마해니가	麻海尼加	add	character_names_l_korean.yml	창작 규칙 음차		
+Maherisoa	malagasy_language	female_names,male_names	마헤리수아	마해리수아	麻海利須阿	마해리수아	麻海利須阿	add	character_names_l_korean.yml	창작 규칙 음차		
+Mahery	malagasy_language	male_names	마헤리	마해리	麻海利	마해리	麻海利	add	character_names_l_korean.yml	창작 규칙 음차		
+Mahitsy	malagasy_language	female_names,male_names	마히치	마희치	麻希致	마희치	麻希致	add	character_names_l_korean.yml	창작 규칙 음차		
+Mahony	malagasy_language	female_names,male_names	마호니	마후니	麻厚尼	마후니	麻厚尼	add	character_names_l_korean.yml	창작 규칙 음차		
+Maidei	shona_dialect	female_names	마이데이	마이대이	麻伊代伊	마이대이	麻伊代伊	add	character_names_l_korean.yml	창작 규칙 음차		
+Mailaka	malagasy_language	female_names,male_names	마일라카	마이라가	麻伊羅加	마이라가	麻伊羅加	add	character_names_l_korean.yml	창작 규칙 음차		
+Maita	shona_dialect	female_names	마이타	마이타	麻伊他	마이타	麻伊他	same	character_names_l_korean.yml	바닐라와 동일		
+Majaya	shona_dialect	male_names	마자야	마자야	麻子耶	마자야	麻子耶	same	character_names_l_korean.yml	바닐라와 동일		
+Makame	swahili_language	male_names	마카메	마가매	麻加梅	마가매	麻加梅	add	character_names_l_korean.yml	창작 규칙 음차		
+Makomborero	shona_dialect	female_names	마콤보레로	마고음보래로	麻古音保來路	마고음보래로	麻古音保來路	add	character_names_l_korean.yml	창작 규칙 음차		
+Malala	malagasy_language	lowborn	말랄라	말랄라		말랄라		protect	character_names_l_korean.yml	비대상/공용 인명 또는 종교·외래 표기 보호	afghani_language	afghani_language
+Malalasoa	malagasy_language	female_names,male_names	말랄라수아	마라라수아	麻羅羅須阿	마라라수아	麻羅羅須阿	add	character_names_l_korean.yml	창작 규칙 음차		
+Malukisa	sintu_language,swahili_language	female_names	말루키사	마루기사	麻樓其沙	마류길사	麻留吉沙	existing	character_names_l_korean.yml	창작 규칙 음차	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language	
+Mambueni	sintu_language,swahili_language	female_names	맘부에니	마음부애니	麻音夫艾尼	마음부애니	麻音夫艾尼	add	character_names_l_korean.yml	창작 규칙 음차	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language	
+Mamihaja	malagasy_language	female_names,male_names	마미하자	마미하자	麻美河子	마미하자	麻美河子	same	character_names_l_korean.yml	바닐라와 동일		
+Mamihasina	malagasy_language	female_names,male_names	마미하시나	마미하시나	麻美河施那	마미하시나	麻美河施那	same	character_names_l_korean.yml	바닐라와 동일		
+Mamilaza	malagasy_language	female_names,male_names	마밀라자	마미라자	麻美羅子	마미라자	麻美羅子	add	character_names_l_korean.yml	창작 규칙 음차		
+Maminirina	malagasy_language	female_names,male_names	마미니리나	마미니리나	麻美尼利那	마미니리나	麻美尼利那	same	character_names_l_korean.yml	바닐라와 동일		
+Mamiratra	malagasy_language	female_names,male_names	마미라트라	마미라차	麻美羅車	마미라차	麻美羅車	add	character_names_l_korean.yml	창작 규칙 음차		
+Mamisoa	malagasy_language	female_names,male_names	마미수아	마미수아	麻美須阿	마미소아	麻美蘇阿	existing	character_names_l_korean.yml	바닐라와 동일		
+Mamonjisoa	malagasy_language	female_names,male_names	마뭉지수아	마문지수아	麻文之須阿	마문지소아	麻文只蘇阿	existing	character_names_l_korean.yml	창작 규칙 음차		
+Mamonjy	malagasy_language	female_names,male_names	마뭉지	마문지	麻文之	마문지	麻文之	add	character_names_l_korean.yml	창작 규칙 음차		
+Mampionona	malagasy_language	female_names,male_names	맘피우누나	마음피우루나	麻音彼宇樓那	마음피우루나	麻音彼宇樓那	add	character_names_l_korean.yml	창작 규칙 음차		
+Mamy	malagasy_language	lowborn	마미	마미	麻美	마미	麻美	same	character_names_l_korean.yml	바닐라와 동일		
+Manambina	malagasy_language	female_names,male_names	마남비나	마나음비나	麻那音比那	마나음비나	麻那音比那	add	character_names_l_korean.yml	창작 규칙 음차		
+Mananjara	malagasy_language	female_names,male_names	마난자라	마나은자라	麻那恩子羅	마나은자라	麻那恩子羅	add	character_names_l_korean.yml	창작 규칙 음차		
+Manantena	malagasy_language	female_names	마난테나	마나은태나	麻那恩太那	마나은태나	麻那恩太那	add	character_names_l_korean.yml	창작 규칙 음차		
+Manantsoa	malagasy_language	male_names	마난추아	마나은추아	麻那恩秋阿	마나은추아	麻那恩秋阿	add	character_names_l_korean.yml	창작 규칙 음차		
+Manarivo	malagasy_language	female_names,male_names	마나리부	마나리부	麻那利夫	마나리부	麻那利夫	same	character_names_l_korean.yml	바닐라와 동일		
+Manatsa	shona_dialect	male_names	마나차	마나차	麻那車	마나차	麻那車	same	character_names_l_korean.yml	바닐라와 동일		
+Mandamina	malagasy_language	female_names,male_names	만다미나	만다미나	萬多美那	만다미나	萬多美那	same	character_names_l_korean.yml	바닐라와 동일		
+Mandresy	malagasy_language	female_names,male_names	만드레시	만제시	萬帝施	만제시	萬帝施	add	character_names_l_korean.yml	창작 규칙 음차		
+Manganirina	malagasy_language	female_names,male_names	망가니리나	만가니리나	萬加尼利那	만가니리나	萬加尼利那	add	character_names_l_korean.yml	창작 규칙 음차		
+Mangwanani	shona_dialect	female_names	망과나니	만극화나니	萬克和那尼	만극화나니	萬克和那尼	add	character_names_l_korean.yml	창작 규칙 음차		
+Mangwende	shona_dialect	lowborn	망웬데	만극왜은대	萬克倭恩代	만극왜은대	萬克倭恩代	add	character_names_l_korean.yml	창작 규칙 음차		
+Manjaka	malagasy_language	female_names,male_names	만자카	만자가	萬子加	만자가	滿者加	existing	character_names_l_korean.yml	창작 규칙 음차		
+Manohisoa	malagasy_language	female_names,male_names	마누히수아	마루희수아	麻樓希須阿	마루희수아	麻樓希須阿	add	character_names_l_korean.yml	창작 규칙 음차		
+Mansanga	sintu_language,swahili_language	female_names	만상가	만산가	萬山加	만산가	萬山加	add	character_names_l_korean.yml	창작 규칙 음차	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language	
+Manyuchi	shona_dialect	lowborn	마뉴치	만유치	萬由致	만유치	萬由致	add	character_names_l_korean.yml	창작 규칙 음차		
+Maobwe	sintu_language	dynasty_names	마오브웨	마오복왜	麻烏卜倭	마오복왜	麻烏卜倭	add	character_names_l_korean.yml	창작 규칙 음차	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language	
+Mapfumo	shona_dialect	lowborn	맙푸모	마보부모	麻保夫毛	마보부모	麻保夫毛	add	character_names_l_korean.yml	창작 규칙 음차		
+Marevaka	malagasy_language	female_names	마레바카	마래파가	麻來巴加	마래파가	麻來巴加	add	character_names_l_korean.yml	창작 규칙 음차		
+Mariga	shona_dialect	lowborn	마리가	마리가	麻利加	마리가	麻利加	same	character_names_l_korean.yml	바닐라와 동일		
+Marisika	malagasy_language	female_names,male_names	마리시카	마리시가	麻利施加	마리시가	麻利施加	add	character_names_l_korean.yml	창작 규칙 음차		
+Masimba	shona_dialect	male_names	마심바	마시음파	麻施音巴	마시음파	麻施音巴	add	character_names_l_korean.yml	창작 규칙 음차		
+Masoandro	malagasy_language	female_names,male_names	마수안드루	마수안주	麻須安朱	마수안주	麻須安朱	add	character_names_l_korean.yml	창작 규칙 음차		
+Masombo	sintu_language,swahili_language	lowborn	마솜보	마소음보	麻蘇音保	마소음보	麻蘇音保	add	character_names_l_korean.yml	창작 규칙 음차	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language	
+Masvita	shona_dialect	female_names	마스비타	마사비타	麻斯比他	마사비타	麻斯比他	add	character_names_l_korean.yml	창작 규칙 음차		
+Matidadisa	shona_dialect	female_names,male_names	마티다디사	마치다지사	麻致多地沙	마치다지사	麻致多地沙	add	character_names_l_korean.yml	창작 규칙 음차		
+Matigonera	shona_dialect	female_names,male_names	마티고네라	마치고내라	麻致古乃羅	마치고내라	麻致古乃羅	add	character_names_l_korean.yml	창작 규칙 음차		
+Matinunura	shona_dialect	female_names,male_names	마티누누라	마치루루라	麻致樓樓羅	마치루루라	麻致樓樓羅	add	character_names_l_korean.yml	창작 규칙 음차		
+Matinyaradza	shona_dialect	female_names,male_names	마티냐라자	마진야라자	麻秦耶羅子	마진야라자	麻秦耶羅子	add	character_names_l_korean.yml	창작 규칙 음차		
+Matipa	shona_dialect	female_names,male_names	마티파	마치파	麻致波	마치파	麻致波	add	character_names_l_korean.yml	창작 규칙 음차		
+Matirangarira	shona_dialect	female_names,male_names	마티랑가리라	마치란가리라	麻致蘭加利羅	마치란가리라	麻致蘭加利羅	add	character_names_l_korean.yml	창작 규칙 음차		
+Matiropafadza	shona_dialect	female_names,male_names	마티로파파자	마치로파파자	麻致路波波子	마치로파파자	麻致路波波子	add	character_names_l_korean.yml	창작 규칙 음차		
+Matizorodza	shona_dialect	female_names,male_names	마티조로자	마치조로자	麻致祖路子	마치조로자	麻致祖路子	add	character_names_l_korean.yml	창작 규칙 음차		
+Matoky	malagasy_language	female_names,male_names	마투키	마투기	麻投其	마투기	麻投其	add	character_names_l_korean.yml	창작 규칙 음차		
+Matondo	sintu_language	male_names	마톤도	마토은도	麻土恩都	마토은도	麻土恩都	add	character_names_l_korean.yml	창작 규칙 음차	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language	
+Matsilo	malagasy_language	female_names,male_names	마칠루	마치루	麻致樓	마치루	麻致樓	add	character_names_l_korean.yml	창작 규칙 음차		
+Matufa	sintu_language	male_names	마투파	마투파	麻投波	마투파	麻投波	same	character_names_l_korean.yml	바닐라와 동일	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language,ubangian_language	
+Mavhu	shona_dialect	female_names	마브후	마부후	麻夫厚	마부후	麻夫厚	add	character_names_l_korean.yml	창작 규칙 음차		
+Mawanikwa	shona_dialect	female_names	마와니크와	마화니극화	麻和尼克和	마화니극화	麻和尼克和	add	character_names_l_korean.yml	창작 규칙 음차		
+Mayele	sintu_language	male_names	마옐레	마예래	麻叡來	마예래	麻叡來	add	character_names_l_korean.yml	창작 규칙 음차	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language	
+Mazoto	malagasy_language	female_names,male_names	마주투	마주투	麻朱投	마주투	麻朱投	same	character_names_l_korean.yml	바닐라와 동일		
+Mazvita	shona_dialect	female_names	마즈비타	마지비타	麻之比他	마지비타	麻之比他	add	character_names_l_korean.yml	창작 규칙 음차		
+Mbada	shona_dialect	female_names	음바다	음파다	音巴多	음파다	音巴多	add	character_names_l_korean.yml	창작 규칙 음차		
+Mboahangy	malagasy_language	female_names,male_names	음방이	음부아한기	音夫阿韓其	음부아한기	音夫阿韓其	add	character_names_l_korean.yml	창작 규칙 음차		
+Mbolanirina	malagasy_language	female_names,male_names	음불라니리나	음부라니리나	音夫羅尼利那	무패라니리나	武孛羅尼利那	existing	character_names_l_korean.yml	창작 규칙 음차		
+Mbolasoa	malagasy_language	female_names,male_names	음불라수아	음부라수아	音夫羅須阿	무패라소아	武孛羅蘇阿	existing	character_names_l_korean.yml	창작 규칙 음차		
+Mbomela	sintu_language	male_names	음보멜라	음보매라	音保梅羅	음보매라	音保梅羅	add	character_names_l_korean.yml	창작 규칙 음차	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language,ubangian_language	
+Mbora	malagasy_language	female_names,male_names	음불라	음부라	音夫羅	음부라	音夫羅	add	character_names_l_korean.yml	창작 규칙 음차		
+Mbuangi	sintu_language,swahili_language	lowborn	음방이	음부안기	音夫安其	음부안기	音夫安其	add	character_names_l_korean.yml	창작 규칙 음차	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language	
+Mendrika	malagasy_language	female_names,male_names	멘드리카	매은지가	梅恩之加	매은지가	梅恩之加	add	character_names_l_korean.yml	창작 규칙 음차		
+Mety	malagasy_language	female_names,male_names	메티	매치	梅致	매치	梅致	add	character_names_l_korean.yml	창작 규칙 음차		
+Mhara	shona_dialect	female_names	음하라	음하라	音河羅	음하라	音河羅	same	character_names_l_korean.yml	바닐라와 동일		
+Mhizha	shona_dialect	male_names	음히자	음희자	音希子	음희자	音希子	add	character_names_l_korean.yml	창작 규칙 음차		
+Mhuru	shona_dialect	male_names	음후루	음후루	音厚樓	음후루	音厚樓	same	character_names_l_korean.yml	바닐라와 동일		
+Miadana	malagasy_language	female_names,male_names	미아다나	미아다나	美阿多那	미아다나	美阿多那	same	character_names_l_korean.yml	바닐라와 동일		
+Miahy	malagasy_language	female_names,male_names	미아히	미아희	美阿希	미아희	美阿喜	existing	character_names_l_korean.yml	창작 규칙 음차		
+Miaina	malagasy_language	female_names,male_names	미아이나	미아이나	美阿伊那	미아이나	美阿伊那	same	character_names_l_korean.yml	바닐라와 동일		
+Miandra	malagasy_language	female_names,male_names	미안드라	미안자	美安子	미안자	美安子	add	character_names_l_korean.yml	창작 규칙 음차		
+Miandrasoa	malagasy_language	female_names,male_names	미안드라수아	미안자수아	美安子須阿	미안다라소아	美安多羅蘇阿	existing	character_names_l_korean.yml	창작 규칙 음차		
+Miandry	malagasy_language	female_names,male_names	미안드리	미안지	美安之	미안지	美安之	add	character_names_l_korean.yml	창작 규칙 음차		
+Miangaly	malagasy_language	female_names	미앙알리	미안가리	美安加利	미안가리	美安加利	add	character_names_l_korean.yml	창작 규칙 음차		
+Miangola	malagasy_language	female_names,male_names	미앙울라	미안구라	美安久羅	미안구라	美安久羅	add	character_names_l_korean.yml	창작 규칙 음차		
+Mianoka	malagasy_language	female_names,male_names	미아누카	미아루가	美阿樓加	미아루가	美阿樓加	add	character_names_l_korean.yml	창작 규칙 음차		
+Miantsa	malagasy_language	female_names,male_names	미안차	미안차	美安車	미안차	美安車	same	character_names_l_korean.yml	바닐라와 동일		
+Miaramanana	malagasy_language	female_names,male_names	미아라마나나	미아라마나나	美阿羅麻那那	미아라마나나	美阿羅麻那那	same	character_names_l_korean.yml	바닐라와 동일		
+Miarana	malagasy_language	female_names,male_names	미아라나	미아라나	美阿羅那	미아라나	美阿羅那	same	character_names_l_korean.yml	바닐라와 동일		
+Miaro	malagasy_language	female_names,male_names	미아루	미아루	美阿樓	미아루	美阿樓	same	character_names_l_korean.yml	바닐라와 동일		
+Miary	malagasy_language	female_names	미아리	미아리	美阿利	미아리	美阿利	same	character_names_l_korean.yml	바닐라와 동일		
+Miasy	malagasy_language	female_names,male_names	미아시	미아시	美阿施	미아시	美阿施	same	character_names_l_korean.yml	바닐라와 동일		
+Michel	malagasy_language	lowborn	미셸	미셸		미셸		protect	character_names_l_korean.yml	비대상/공용 인명 또는 종교·외래 표기 보호	french_language	french_language
+Mihaja	malagasy_language	male_names	미하자	미하자	美河子	미하자	美河子	same	character_names_l_korean.yml	바닐라와 동일		
+Miharihasina	malagasy_language	female_names,male_names	미하리하시나	미하리하시나	美河利河施那	미하리하시나	美河利河施那	same	character_names_l_korean.yml	바닐라와 동일		
+Mihary	malagasy_language	female_names,male_names	미하리	미하리	美河利	미하리	美河利	same	character_names_l_korean.yml	바닐라와 동일		
+Mihasoa	malagasy_language	female_names,male_names	미하수아	미하수아	美河須阿	미하수아	美河須阿	same	character_names_l_korean.yml	바닐라와 동일		
+Mihobisoa	malagasy_language	female_names,male_names	미후비수아	미후비수아	美厚比須阿	미호비소아	美好比蘇阿	existing	character_names_l_korean.yml	바닐라와 동일		
+Mihoby	malagasy_language	female_names,male_names	미후비	미후비	美厚比	미후비	美厚比	same	character_names_l_korean.yml	바닐라와 동일		
+Mikajy	malagasy_language	female_names,male_names	미카지	미가지	美加之	미가지	美加之	add	character_names_l_korean.yml	창작 규칙 음차		
+Milamina	malagasy_language	female_names,male_names	밀라미나	미라미나	美羅美那	미라미나	美羅美那	add	character_names_l_korean.yml	창작 규칙 음차		
+Milanto	malagasy_language	female_names,male_names	밀란투	미란투	美蘭投	미란투	美蘭投	add	character_names_l_korean.yml	창작 규칙 음차		
+Mino	malagasy_language	female_names,male_names	미노	미노		미노		protect	character_names_l_korean.yml	비대상/공용 인명 또는 종교·외래 표기 보호	latin_language	latin_language
+Minosoa	malagasy_language	female_names,male_names	미누수아	미루수아	美樓須阿	미루수아	美樓須阿	add	character_names_l_korean.yml	창작 규칙 음차		
+Miora	malagasy_language	female_names	미우라	미우라	美宇羅	미우라	美宇羅	same	character_names_l_korean.yml	바닐라와 동일		
+Miorika	malagasy_language	female_names,male_names	미우리카	미우리가	美宇利加	미우리가	美宇利加	add	character_names_l_korean.yml	창작 규칙 음차		
+Mioty	malagasy_language	female_names,male_names	미우티	미우치	美宇致	미우치	美宇致	add	character_names_l_korean.yml	창작 규칙 음차		
+Mirai	shona_dialect	female_names	미라이	미라이	美羅伊	미라이	美羅伊	same	character_names_l_korean.yml	바닐라와 동일		
+Mirana	malagasy_language	female_names	미라나	미라나	美羅那	미라나	美羅那	same	character_names_l_korean.yml	바닐라와 동일		
+Miranto	malagasy_language	female_names,male_names	미란투	미란투	美蘭投	미란투	美蘭投	same	character_names_l_korean.yml	바닐라와 동일		
+Mirantsoa	malagasy_language	female_names	미란추아	미란추아	美蘭秋阿	미란추아	美蘭秋阿	same	character_names_l_korean.yml	바닐라와 동일		
+Mirija	malagasy_language	female_names,male_names	미리자	미리자	美利子	미리자	美利子	same	character_names_l_korean.yml	바닐라와 동일		
+Mirindra	malagasy_language	female_names,male_names	미린드라	미린자	美麟子	미린자	美麟子	add	character_names_l_korean.yml	창작 규칙 음차		
+Miriraishe	shona_dialect	female_names	미리라이셰	미리라이세	美利羅伊世	미리라이세	美利羅伊世	add	character_names_l_korean.yml	창작 규칙 음차		
+Misaina	malagasy_language	female_names,male_names	미사이나	미사이나	美沙伊那	미사이나	美沙伊那	same	character_names_l_korean.yml	바닐라와 동일		
+Misandratra	malagasy_language	female_names,male_names	미산드라트라	미산자차	美山子車	미산자차	美山子車	add	character_names_l_korean.yml	창작 규칙 음차		
+Misely	malagasy_language	male_names	미셀리	미세리	美世利	미세리	美世利	add	character_names_l_korean.yml	창작 규칙 음차		
+Mitsiky	malagasy_language	female_names,male_names	미치키	미치기	美致其	미치기	美致其	add	character_names_l_korean.yml	창작 규칙 음차		
+Mitsimbina	malagasy_language	female_names,male_names	미침비나	미치음비나	美致音比那	미치음비나	美致音比那	add	character_names_l_korean.yml	창작 규칙 음차		
+Mkuu	swahili_language	male_names	음쿠	음구우	音久宇	음구우	音久宇	add	character_names_l_korean.yml	창작 규칙 음차		
+Mnangagwa	shona_dialect	lowborn	므낭가그와	음나은가극화	音那恩加克和	음나은가극화	音那恩加克和	add	character_names_l_korean.yml	창작 규칙 음차		
+Mosantu	sintu_language	male_names	모산투	모산투	毛山投	모산투	毛山投	same	character_names_l_korean.yml	바닐라와 동일	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language,ubangian_language	
+Motema	sintu_language	male_names	모테마	모태마	毛太麻	모태마	毛太麻	add	character_names_l_korean.yml	창작 규칙 음차	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language	
+Motsi	shona_dialect	female_names,male_names	모치	모치	毛致	모치	毛致	same	character_names_l_korean.yml	바닐라와 동일		
+Mpanefy	malagasy_language	male_names	음파네피	음파내피	音波乃彼	음파내피	音波乃彼	add	character_names_l_korean.yml	창작 규칙 음차		
+Muange	sintu_language	male_names	무앙게	무안개	武安介	무안개	武安介	add	character_names_l_korean.yml	창작 규칙 음차	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language,ubangian_language	
+Muchazvireva	shona_dialect	male_names	무차즈비레바	무차지비래파	武車之比來巴	무차지비래파	武車之比來巴	add	character_names_l_korean.yml	창작 규칙 음차		
+Muchena	shona_dialect	male_names	무체나	무체나	武體那	무체나	武體那	same	character_names_l_korean.yml	바닐라와 동일		
+Mufaro	shona_dialect	female_names	무파로	무파로	武波路	무파로	武波路	same	character_names_l_korean.yml	바닐라와 동일		
+Mukai	shona_dialect	female_names	무카이	무가이	武加伊	무가이	武加伊	add	character_names_l_korean.yml	창작 규칙 음차		
+Mukombero	sintu_language	dynasty_names	무콤베로	무고음배로	武古音倍路	무고음배로	武古音倍路	add	character_names_l_korean.yml	창작 규칙 음차	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language	
+Muksedi	swahili_language	male_names	묵세디	무극세지	武克世地	무극세지	武克世地	add	character_names_l_korean.yml	창작 규칙 음차		
+Mumbua	sintu_language,swahili_language	female_names	뭄부아	무음부아	武音夫阿	무음부아	武音夫阿	add	character_names_l_korean.yml	창작 규칙 음차	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language	
+Munatsi	shona_dialect	male_names	무나치	무나치	武那致	무나치	武那致	same	character_names_l_korean.yml	바닐라와 동일		
+Munembire	sintu_language	dynasty_names	무넴비레	무내음비래	武乃音比來	무내음비래	武乃音比來	add	character_names_l_korean.yml	창작 규칙 음차	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language	
+Muneyinazvo	shona_dialect	female_names,male_names	무네이나즈보	무내이나지보	武乃伊那之保	무내이나지보	武乃伊那之保	add	character_names_l_korean.yml	창작 규칙 음차		
+Munganaye	swahili_language	male_names	뭉가나예	문가나예	文加那叡	문가나예	文加那叡	add	character_names_l_korean.yml	창작 규칙 음차		
+Mungoni	shona_dialect	female_names,male_names	문고니	문고니	文古尼	문고니	文古尼	same	character_names_l_korean.yml	바닐라와 동일		
+Mupfumira	shona_dialect	lowborn	뭅푸미라	무보부미라	武保夫美羅	무보부미라	武保夫美羅	add	character_names_l_korean.yml	창작 규칙 음차		
+Murapi	shona_dialect	male_names	무라피	무라피	武羅彼	무라피	武羅彼	same	character_names_l_korean.yml	바닐라와 동일		
+Musambasi	shona_dialect	lowborn	무삼바시	무사음파시	武沙音巴施	무사음파시	武沙音巴施	add	character_names_l_korean.yml	창작 규칙 음차		
+Musanete	shona_dialect	male_names	무사네테	무사내태	武沙乃太	무사내태	武沙乃太	add	character_names_l_korean.yml	창작 규칙 음차		
+Mutisya	sintu_language	male_names	무티샤	무치사야	武致斯耶	무치사야	武致斯耶	add	character_names_l_korean.yml	창작 규칙 음차	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language,ubangian_language	
+Mutota	sintu_language	dynasty_names	무토타	무도타	武都他	무도타	武都他	add	character_names_l_korean.yml	창작 규칙 음차	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language	
+Mutsa	shona_dialect	female_names	무차	무차	武車	무차	武車	same	character_names_l_korean.yml	바닐라와 동일		
+Mutua	sintu_language	male_names	무투아	무투아	武投阿	무투아	武投阿	same	character_names_l_korean.yml	바닐라와 동일	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language,ubangian_language	
+Mvalo	sintu_language	male_names	음발로	음파로	音巴路	음파로	音巴路	add	character_names_l_korean.yml	창작 규칙 음차	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language	
+Mvita	swahili_language	dynasty_names	음비타	음비타		음비타		protect	character_names_l_korean.yml	비대상/공용 인명 또는 종교·외래 표기 보호		
+Mwaitaishe	shona_dialect	female_names,male_names	므와이타이셰	음화이타이세	音和伊他伊世	음화이타이세	音和伊他伊世	add	character_names_l_korean.yml	창작 규칙 음차		
+Mweya	shona_dialect	female_names	므웨야	음왜야	音倭耶	음왜야	音倭耶	add	character_names_l_korean.yml	창작 규칙 음차		
+Mwinyi	swahili_language	male_names	므위니	므위니		무이니	武伊尼	existing_protected	character_names_l_korean.yml	비대상/공용 인명 또는 종교·외래 표기 보호	atakapa_language,caddoan_language,chitimacha_language,coahuilteco_language,hopi_language,inuit_language,natchez_language,nuuchi_nuwu_language,paiute_language,shoshoni_language,takic_language,tonkawa_language	atakapa_language,caddoan_language,chitimacha_language,coahuilteco_language,hopi_language,inuit_language,natchez_language,nuuchi_nuwu_language,paiute_language,shoshoni_language,takic_language,tonkawa_language
+N_xau	khoe_language,kxa_language,tuu_language	male_names	엔크하우	은가우	恩加宇	은가우	恩加宇	add	character_names_l_korean.yml	창작 규칙 음차		
+Nabahani	swahili_language	dynasty_names	나바하니	나파하니	那巴河尼	나파하니	那巴河尼	add	character_names_l_korean.yml	창작 규칙 음차		
+Nagadala	sintu_language	male_names	나가달라	나가다라	那加多羅	나가다라	那加多羅	add	character_names_l_korean.yml	창작 규칙 음차	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language	
+Nahary	malagasy_language	female_names,male_names	나하리	나하리	那河利	나하리	那河利	same	character_names_l_korean.yml	바닐라와 동일		
+Naishewedu	shona_dialect	female_names	나이셰웨두	나이세왜두	那伊世倭豆	나이세왜두	那伊世倭豆	add	character_names_l_korean.yml	창작 규칙 음차		
+Nambinina	malagasy_language	female_names,male_names	남비니나	나음비니나	那音比尼那	나음비니나	那音比尼那	add	character_names_l_korean.yml	창작 규칙 음차		
+Nambinintsoa	malagasy_language	female_names	남비닌추아	나음비니은추아	那音比尼恩秋阿	나음비니은추아	那音比尼恩秋阿	add	character_names_l_korean.yml	창작 규칙 음차		
+Nandrasana	malagasy_language	female_names,male_names	난드라사나	나은자사나	那恩子沙那	나은자사나	那恩子沙那	add	character_names_l_korean.yml	창작 규칙 음차		
+Nantenaina	malagasy_language	female_names	난테나이나	나은태나이나	那恩太那伊那	나은태나이나	那恩太那伊那	add	character_names_l_korean.yml	창작 규칙 음차		
+Narindra	malagasy_language	female_names,male_names	나린드라	나린자	那麟子	나림다라	那林多羅	existing	character_names_l_korean.yml	창작 규칙 음차		
+Narisoa	malagasy_language	female_names,male_names	나리수아	나리수아	那利須阿	나리수아	那利須阿	same	character_names_l_korean.yml	바닐라와 동일		
+Nary	malagasy_language	female_names,male_names	나리	나리	那利	나리	那利	same	character_names_l_korean.yml	바닐라와 동일		
+Nasaina	malagasy_language	female_names,male_names	나사이나	나사이나	那沙伊那	나사이나	那沙伊那	same	character_names_l_korean.yml	바닐라와 동일		
+Nasandratra	malagasy_language	female_names,male_names	나산드라트라	나산자차	那山子車	나산자차	那山子車	add	character_names_l_korean.yml	창작 규칙 음차		
+Natsai	shona_dialect	female_names	나차이	나차이	那車伊	나차이	那車伊	same	character_names_l_korean.yml	바닐라와 동일		
+Ndafadzwa	shona_dialect	female_names	은다파즈와	은다파지화	恩多波之和	은다파지화	恩多波之和	add	character_names_l_korean.yml	창작 규칙 음차		
+Ndakaitei	shona_dialect	female_names	은다카이테이	은다가이태이	恩多加伊太伊	은다가이태이	恩多加伊太伊	add	character_names_l_korean.yml	창작 규칙 음차		
+Ndakakuda	shona_dialect	male_names	은다카쿠다	은다가구다	恩多加久多	은다가구다	恩多加久多	add	character_names_l_korean.yml	창작 규칙 음차		
+Ndakasharwa	shona_dialect	female_names	은다카샤르와	은다가사리화	恩多加沙里和	은다가사리화	恩多加沙里和	add	character_names_l_korean.yml	창작 규칙 음차		
+Ndanatsei	shona_dialect	female_names	은다나체이	은다나체이	恩多那體伊	은다나체이	恩多那體伊	same	character_names_l_korean.yml	바닐라와 동일		
+Ndandarika	shona_dialect	lowborn	은단다리카	은단다리가	恩丹多利加	은단다리가	恩丹多利加	add	character_names_l_korean.yml	창작 규칙 음차		
+Ndangi	sintu_language,swahili_language	lowborn	은단기	은단기	恩丹其	은단기	恩丹其	same	character_names_l_korean.yml	바닐라와 동일	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language	
+Ndochii	shona_dialect	female_names	은도치	은도치이	恩都致伊	은도치이	恩都致伊	add	character_names_l_korean.yml	창작 규칙 음차		
+Nduma	shona_dialect	female_names	은두마	은두마	恩豆麻	은두마	恩豆麻	same	character_names_l_korean.yml	바닐라와 동일		
+Nebedza	sintu_language	dynasty_names	네베자	내배자	乃倍子	내배자	乃倍子	add	character_names_l_korean.yml	창작 규칙 음차	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language	
+Nekena	malagasy_language	female_names,male_names	네케나	내개나	乃介那	내개나	乃介那	add	character_names_l_korean.yml	창작 규칙 음차		
+Nekenah	malagasy_language	female_names	네케나	내개나하	乃介那河	내개나하	乃介那河	add	character_names_l_korean.yml	창작 규칙 음차		
+Ngina	sintu_language,swahili_language	female_names	응이나	은기나	恩其那	은기나	恩其那	add	character_names_l_korean.yml	창작 규칙 음차	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language	
+Ngoni	shona_dialect	male_names	응고니	은고니	恩古尼	은고니	恩古尼	add	character_names_l_korean.yml	창작 규칙 음차		
+Ngwacani	swahili_language	male_names	응와카니	응화가니	應和加尼	응화가니	應和加尼	add	character_names_l_korean.yml	창작 규칙 음차		
+Ngwale	swahili_language	male_names	응왈레	응화래	應和來	응화래	應和來	add	character_names_l_korean.yml	창작 규칙 음차		
+Ngwarai	shona_dialect	male_names	응와라이	응화라이	應和羅伊	응화라이	應和羅伊	add	character_names_l_korean.yml	창작 규칙 음차		
+Nhiriri	shona_dialect	female_names	은히리리	은희리리	恩希利利	은희리리	恩希利利	add	character_names_l_korean.yml	창작 규칙 음차		
+Nhoro	shona_dialect	male_names	은호로	은호로	恩胡路	은호로	恩胡路	same	character_names_l_korean.yml	바닐라와 동일		
+Nirintsoa	malagasy_language	female_names,male_names	니린추아	이린추아	尼麟秋阿	이린추아	尼麟秋阿	add	character_names_l_korean.yml	창작 규칙 음차		
+Njaka	malagasy_language	male_names	냐카	은자가	恩子加	은자가	恩子加	add	character_names_l_korean.yml	창작 규칙 음차		
+Njive	shona_dialect	female_names	은지베	은지배	恩之倍	은지배	恩之倍	add	character_names_l_korean.yml	창작 규칙 음차		
+Nkunga	sintu_language,swahili_language	lowborn	은쿵가	은군가	恩君加	은군가	恩君加	add	character_names_l_korean.yml	창작 규칙 음차	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language	
+Nofy	malagasy_language	female_names,male_names	누피	누피	樓彼	누피	樓彼	same	character_names_l_korean.yml	바닐라와 동일		
+Nomena	malagasy_language	female_names	누메나	누매나	樓梅那	누매나	樓梅那	add	character_names_l_korean.yml	창작 규칙 음차		
+Nomenjanahary	malagasy_language	female_names,lowborn,male_names	누멘자나하리	누매은자나하리	樓梅恩子那河利	누매은자나하리	樓梅恩子那河利	add	character_names_l_korean.yml	창작 규칙 음차		
+Noro	malagasy_language	female_names	누루	누루	樓樓	누루	樓樓	same	character_names_l_korean.yml	바닐라와 동일		
+Notahina	malagasy_language	female_names,male_names	누타히나	누타희나	樓他希那	누타희나	樓他希那	add	character_names_l_korean.yml	창작 규칙 음차		
+Ntcox_o	khoe_language	dynasty_names,lowborn	엔트콕소	은도곡소	恩都谷蘇	은도곡소	恩都谷蘇	add	character_names_l_korean.yml	창작 규칙 음차		
+Nunurai	shona_dialect	female_names,male_names	누누라이	누루라이	樓樓羅伊	누루라이	樓樓羅伊	add	character_names_l_korean.yml	창작 규칙 음차		
+Ny	malagasy_language	lowborn	니	니		니		protect	character_names_l_korean.yml	비대상/공용 인명 또는 종교·외래 표기 보호		
+Nyakasikana	shona_dialect	lowborn	냐카시카나	나가시가나	那加施加那	나가시가나	那加施加那	add	character_names_l_korean.yml	창작 규칙 음차		
+Nyandoro	shona_dialect	lowborn	냔도로	나은도로	那恩都路	나은도로	那恩都路	add	character_names_l_korean.yml	창작 규칙 음차		
+Nyaradzai	shona_dialect	female_names	냐라자이	나라자이	那羅子伊	나라자이	那羅子伊	add	character_names_l_korean.yml	창작 규칙 음차		
+Nyaradzo	shona_dialect	female_names	냐라조	나라조	那羅祖	나라조	那羅祖	add	character_names_l_korean.yml	창작 규칙 음차		
+Nyasha	shona_dialect	female_names	냐샤	나사	那沙	나사	那沙	add	character_names_l_korean.yml	창작 규칙 음차		
+Nyasoro	sintu_language	dynasty_names	냐소로	나소로	那蘇路	나소로	那蘇路	add	character_names_l_korean.yml	창작 규칙 음차	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language	
+Nyathi	shona_dialect	lowborn	냐티	나치	那致	나치	那致	add	character_names_l_korean.yml	창작 규칙 음차		
+Nyemwererai	shona_dialect	female_names	녜므웨레라이	내음왜래라이	乃音倭來羅伊	내음왜래라이	乃音倭來羅伊	add	character_names_l_korean.yml	창작 규칙 음차		
+Nyenganyenga	shona_dialect	female_names	녠가녠가	내안예은가	乃安叡恩加	내안예은가	乃安叡恩加	add	character_names_l_korean.yml	창작 규칙 음차		
+Nyengeterai	shona_dialect	female_names	녠게테라이	내은개태라이	乃恩介太羅伊	내은개태라이	乃恩介太羅伊	add	character_names_l_korean.yml	창작 규칙 음차		
+Nyika	shona_dialect	female_names	니카	이가	尼加	이가	尼加	add	character_names_l_korean.yml	창작 규칙 음차		
+Nyota	sintu_language,swahili_language	female_names	은요타	노타	奴他	노타	奴他	add	character_names_l_korean.yml	창작 규칙 음차	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language	
+Nzembo	sintu_language	male_names	은젬보	은재음보	恩在音保	은재음보	恩在音保	add	character_names_l_korean.yml	창작 규칙 음차	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language	
+Nzula	sintu_language,swahili_language	female_names	은줄라	은주라	恩朱羅	은주라	恩朱羅	add	character_names_l_korean.yml	창작 규칙 음차	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language	
+Olinirina	malagasy_language	female_names,male_names	올리니리나	우리니리나	宇利尼利那	오리니리나	烏利尼利那	existing	character_names_l_korean.yml	창작 규칙 음차		
+Olitiana	malagasy_language	female_names	올리티아나	우리치아나	宇利致阿那	우리치아나	宇利致阿那	add	character_names_l_korean.yml	창작 규칙 음차		
+Ombana	malagasy_language	female_names,male_names	옴바나	음파나	音巴那	온파나	溫波那	existing	character_names_l_korean.yml	창작 규칙 음차		
+Onai	shona_dialect	female_names	오나이	오나이	烏那伊	오나이	烏那伊	same	character_names_l_korean.yml	바닐라와 동일		
+Onayi	shona_dialect	female_names	오나이	오나이	烏那伊	오나이	烏那伊	same	character_names_l_korean.yml	바닐라와 동일		
+Onimamy	malagasy_language	female_names,male_names	오니마미	우니마미	宇尼麻美	우니마미	宇尼麻美	add	character_names_l_korean.yml	창작 규칙 음차		
+Onisoa	malagasy_language	female_names,male_names	오니수아	우니수아	宇尼須阿	우니수아	宇尼須阿	add	character_names_l_korean.yml	창작 규칙 음차		
+Onja	malagasy_language	female_names,male_names	온자	운자	雲子	운자	雲子	add	character_names_l_korean.yml	창작 규칙 음차		
+Onjalalaina	malagasy_language	female_names	온잘랄라이나	운자라라이나	雲子羅羅伊那	운자라라이나	雲子羅羅伊那	add	character_names_l_korean.yml	창작 규칙 음차		
+Ony	malagasy_language	female_names	오니	우니	宇尼	우니	宇尼	add	character_names_l_korean.yml	창작 규칙 음차		
+Orimbato	malagasy_language	female_names	오림바투	우리음파투	宇利音巴投	우리음파투	宇利音巴投	add	character_names_l_korean.yml	창작 규칙 음차		
+Paidamoyo	shona_dialect	female_names,male_names	파이다모요	파이다모요	波伊多毛要	파이다모요	波伊多毛要	same	character_names_l_korean.yml	바닐라와 동일		
+Panganai	shona_dialect	male_names	팡가나이	반가나이	班加那伊	반가나이	班加那伊	add	character_names_l_korean.yml	창작 규칙 음차		
+Panonetsa	shona_dialect	male_names	파노네차	파노내차	波奴乃車	파노내차	波奴乃車	add	character_names_l_korean.yml	창작 규칙 음차		
+Paradzai	shona_dialect	male_names	파라자이	파라자이	波羅子伊	파라자이	波羅子伊	same	character_names_l_korean.yml	바닐라와 동일		
+Pemberai	shona_dialect	male_names	펨베라이	패음배라이	貝音倍羅伊	패음배라이	貝音倍羅伊	add	character_names_l_korean.yml	창작 규칙 음차		
+Pfuma	shona_dialect	female_names	푸마	보부마	保夫麻	보부마	保夫麻	add	character_names_l_korean.yml	창작 규칙 음차		
+Qa_i	tuu_language	male_names	카치	가치	加致	가치	加致	add	character_names_l_korean.yml	창작 규칙 음차		
+Qgam	khoe_language	dynasty_names,lowborn	캄	감	甘	감	甘	add	character_names_l_korean.yml	창작 규칙 음차		
+Rabe	malagasy_language	lowborn	라베	나배	羅倍	나배	羅倍	add	character_names_l_korean.yml	창작 규칙 음차		
+Rabemanantsoa	malagasy_language	lowborn	라베마난추아	나배마나은추아	羅倍麻那恩秋阿	나배마나은추아	羅倍麻那恩秋阿	add	character_names_l_korean.yml	창작 규칙 음차		
+Rado	malagasy_language	lowborn	라도	나두	羅豆	나도	羅都	existing	character_names_l_korean.yml	창작 규칙 음차		
+Rafandrampohy	malagasy_language	dynasty_names	라판드람푸히	나파은자음부희	羅波恩子音夫希	나파은자음부희	羅波恩子音夫希	add	character_names_l_korean.yml	창작 규칙 음차		
+Rafanomezantsoa	malagasy_language	lowborn	라파누메잔추아	나파루매잔추아	羅波樓梅盞秋阿	나파루매잔추아	羅波樓梅盞秋阿	add	character_names_l_korean.yml	창작 규칙 음차		
+Raharimalala	malagasy_language	lowborn	라하리말랄라	나하리마라라	羅河利麻羅羅	나하리마라라	羅河利麻羅羅	add	character_names_l_korean.yml	창작 규칙 음차		
+Raharimanana	malagasy_language	lowborn	라하리마나나	나하리마나나	羅河利麻那那	나하리마나나	羅河利麻那那	add	character_names_l_korean.yml	창작 규칙 음차		
+Raharinirina	malagasy_language	lowborn	라하리니리나	나하리니리나	羅河利尼利那	나하리니리나	羅河利尼利那	add	character_names_l_korean.yml	창작 규칙 음차		
+Raharisoa	malagasy_language	lowborn	라하리수아	나하리수아	羅河利須阿	나하리수아	羅河利須阿	add	character_names_l_korean.yml	창작 규칙 음차		
+Raharison	malagasy_language	lowborn	라하리순	나하리순	羅河利順	나하리순	羅河利順	add	character_names_l_korean.yml	창작 규칙 음차		
+Rahely	malagasy_language	female_names	라헬리	나해리	羅海利	나해리	羅海利	add	character_names_l_korean.yml	창작 규칙 음차		
+Raivo	malagasy_language	female_names	라이부	나이부	羅伊夫	나이부	羅伊夫	add	character_names_l_korean.yml	창작 규칙 음차		
+Rajaonarison	malagasy_language	lowborn	라자우나리순	나조나리순	羅祖那利順	나조나리순	羅祖那利順	add	character_names_l_korean.yml	창작 규칙 음차		
+Rajaonarivelo	malagasy_language	lowborn	라자우나리벨루	나조나리배루	羅祖那利倍樓	나조나리배루	羅祖那利倍樓	add	character_names_l_korean.yml	창작 규칙 음차		
+Rajo	malagasy_language	female_names	라주	나주	羅朱	나주	羅朱	add	character_names_l_korean.yml	창작 규칙 음차		
+Rakoto	malagasy_language	lowborn	라쿠투	나고도	羅古都	나고도	羅古都	add	character_names_l_korean.yml	창작 규칙 음차		
+Rakotoarimanana	malagasy_language	lowborn	라쿠투아리마나나	나고도아리마나나	羅古都阿利麻那那	나고도아리마나나	羅古都阿利麻那那	add	character_names_l_korean.yml	창작 규칙 음차		
+Rakotoarisoa	malagasy_language	lowborn	라쿠투아리수아	나고도아리수아	羅古都阿利須阿	나고도아리소아	羅古都阿利蘇阿	existing	character_names_l_korean.yml	창작 규칙 음차		
+Rakotoarison	malagasy_language	lowborn	라쿠투아리순	나고도아리순	羅古都阿利順	나고도아리순	羅古都阿利順	add	character_names_l_korean.yml	창작 규칙 음차		
+Rakotoarivelo	malagasy_language	lowborn	라쿠투아리벨루	나고도아리배루	羅古都阿利倍樓	나고도아리배루	羅古都阿利倍樓	add	character_names_l_korean.yml	창작 규칙 음차		
+Rakotoarivony	malagasy_language	lowborn	라쿠투아리부니	나고도아리부니	羅古都阿利夫尼	나고도아리부니	羅古都阿利夫尼	add	character_names_l_korean.yml	창작 규칙 음차		
+Rakotobe	malagasy_language	lowborn	라쿠투베	나고도배	羅古都倍	나고도배	羅古都倍	add	character_names_l_korean.yml	창작 규칙 음차		
+Rakotomalala	malagasy_language	lowborn	라쿠투말랄라	나고도마라라	羅古都麻羅羅	나고도마라라	羅古都麻羅羅	add	character_names_l_korean.yml	창작 규칙 음차		
+Rakotomanana	malagasy_language	lowborn	라쿠투마나나	나고도마나나	羅古都麻那那	나고도마나나	羅古都麻那那	add	character_names_l_korean.yml	창작 규칙 음차		
+Rakotomanga	malagasy_language	lowborn	라쿠투망가	나고도만가	羅古都萬加	나고도만가	羅古都萬加	add	character_names_l_korean.yml	창작 규칙 음차		
+Rakotondrabe	malagasy_language	lowborn	라쿠툰드라베	나고도은자배	羅古都恩子倍	나고도은자배	羅古都恩子倍	add	character_names_l_korean.yml	창작 규칙 음차		
+Rakotondramanana	malagasy_language	lowborn	라쿠툰드라마나나	나고도은자마나나	羅古都恩子麻那那	나고도은자마나나	羅古都恩子麻那那	add	character_names_l_korean.yml	창작 규칙 음차		
+Rakotondrasoa	malagasy_language	lowborn	라쿠툰드라수아	나고도은자수아	羅古都恩子須阿	나고도은자수아	羅古都恩子須阿	add	character_names_l_korean.yml	창작 규칙 음차		
+Rakotoniaina	malagasy_language	lowborn	라쿠투니아나	나고도니아이나	羅古都尼阿伊那	나고도니아이나	羅古都尼阿伊那	add	character_names_l_korean.yml	창작 규칙 음차		
+Rakotonirina	malagasy_language	lowborn	라쿠투니리나	나고도니리나	羅古都尼利那	나고도니리나	羅古都尼利那	add	character_names_l_korean.yml	창작 규칙 음차		
+Rakotoson	malagasy_language	lowborn	라쿠투순	나고도순	羅古都順	나고도순	羅古都順	add	character_names_l_korean.yml	창작 규칙 음차		
+Rakotovao	malagasy_language	lowborn	라쿠투바우	나고도보	羅古都保	나고도보	羅古都保	add	character_names_l_korean.yml	창작 규칙 음차		
+Rakotozafy	malagasy_language	lowborn	라쿠투자피	나고도자피	羅古都子彼	나고도자피	羅古都子彼	add	character_names_l_korean.yml	창작 규칙 음차		
+Ramamonjisoa	malagasy_language	lowborn	라마문지수아	나마문지수아	羅麻文之須阿	나마문지수아	羅麻文之須阿	add	character_names_l_korean.yml	창작 규칙 음차		
+Ramanantsoa	malagasy_language	lowborn	라마난추아	나마나은추아	羅麻那恩秋阿	나마나은추아	羅麻那恩秋阿	add	character_names_l_korean.yml	창작 규칙 음차		
+Ramaroson	malagasy_language	lowborn	라마루순	나마루순	羅麻樓順	나마루순	羅麻樓順	add	character_names_l_korean.yml	창작 규칙 음차		
+Ramboasalama	malagasy_language	male_names	람부아살라마	람부아사라마	嵐夫阿沙羅麻	람부아사라마	嵐夫阿沙羅麻	add	character_names_l_korean.yml	창작 규칙 음차		
+Ranaivoson	malagasy_language	lowborn	라나이부순	나나이부순	羅那伊夫順	나나이부순	羅那伊夫順	add	character_names_l_korean.yml	창작 규칙 음차		
+Randriamanantena	malagasy_language	lowborn	란드리아마난테나	란지아마나은태나	蘭之阿麻那恩太那	란지아마나은태나	蘭之阿麻那恩太那	add	character_names_l_korean.yml	창작 규칙 음차		
+Randrianantenaina	malagasy_language	lowborn	란드리아난테나이나	란지아나은태나이나	蘭之阿那恩太那伊那	란지아나은태나이나	蘭之阿那恩太那伊那	add	character_names_l_korean.yml	창작 규칙 음차		
+Randrianarisoa	malagasy_language	lowborn	란드리아나리수아	란지아나리수아	蘭之阿那利須阿	란지아나리수아	蘭之阿那利須阿	add	character_names_l_korean.yml	창작 규칙 음차		
+Randrianarison	malagasy_language	lowborn	란드리아나리순	란지아나리순	蘭之阿那利順	란지아나리순	蘭之阿那利順	add	character_names_l_korean.yml	창작 규칙 음차		
+Randrianarivelo	malagasy_language	lowborn	란드리아나리벨루	란지아나리배루	蘭之阿那利倍樓	란지아나리배루	蘭之阿那利倍樓	add	character_names_l_korean.yml	창작 규칙 음차		
+Randrianasolo	malagasy_language	lowborn	란드리아나술루	란지아나수루	蘭之阿那須樓	란지아나수루	蘭之阿那須樓	add	character_names_l_korean.yml	창작 규칙 음차		
+Randrianirina	malagasy_language	lowborn	란드리아니리나	란지아니리나	蘭之阿尼利那	란지아니리나	蘭之阿尼利那	add	character_names_l_korean.yml	창작 규칙 음차		
+Rashid	swahili_language	male_names	라시드	라시드		라시드		protect	character_names_l_korean.yml	비대상/공용 인명 또는 종교·외래 표기 보호	saharan_language,songhai_language	saharan_language,songhai_language
+Rasoanaivo	malagasy_language	lowborn	라수아나이부	나수아나이부	羅須阿那伊夫	나수아나이부	羅須阿那伊夫	add	character_names_l_korean.yml	창작 규칙 음차		
+Rasoanirina	malagasy_language	lowborn	라수아니리나	나수아니리나	羅須阿尼利那	나수아니리나	羅須阿尼利那	add	character_names_l_korean.yml	창작 규칙 음차		
+Rasoarimalala	malagasy_language	lowborn	라수아리말랄라	나수아리마라라	羅須阿利麻羅羅	나수아리마라라	羅須阿利麻羅羅	add	character_names_l_korean.yml	창작 규칙 음차		
+Ratolojanahary	malagasy_language	lowborn	라툴루자나하리	나투루자나하리	羅投樓子那河利	나투루자나하리	羅投樓子那河利	add	character_names_l_korean.yml	창작 규칙 음차		
+Ratsimbazafy	malagasy_language	lowborn	라치밤바자피	나치음파자피	羅致音巴子彼	나치음파자피	羅致音巴子彼	add	character_names_l_korean.yml	창작 규칙 음차		
+Ravaka	malagasy_language	female_names	라바카	나파가	羅巴加	나파가	羅巴加	add	character_names_l_korean.yml	창작 규칙 음차		
+Raveloson	malagasy_language	lowborn	라벨루순	나배루순	羅倍樓順	나배루순	羅倍樓順	add	character_names_l_korean.yml	창작 규칙 음차		
+Raviro	shona_dialect	female_names	라비로	나비로	羅比路	나비로	羅比路	add	character_names_l_korean.yml	창작 규칙 음차		
+Ravo	malagasy_language	female_names,lowborn	라부	나부	羅夫	나부	羅夫	add	character_names_l_korean.yml	창작 규칙 음차		
+Ravoniaina	malagasy_language	male_names	라부니아이나	나부니아이나	羅夫尼阿伊那	나부니아이나	羅夫尼阿伊那	add	character_names_l_korean.yml	창작 규칙 음차		
+Razafimahatratra	malagasy_language	lowborn	라자피마하트라트라	나자피마하차차	羅子彼麻河車車	나자피마하차차	羅子彼麻河車車	add	character_names_l_korean.yml	창작 규칙 음차		
+Razafimanantsoa	malagasy_language	lowborn	라자피마난추아	나자피마나은추아	羅子彼麻那恩秋阿	나자피마나은추아	羅子彼麻那恩秋阿	add	character_names_l_korean.yml	창작 규칙 음차		
+Razafimandimby	malagasy_language	lowborn	라자피만딤비	나자피만지음비	羅子彼萬地音比	나자피만지음비	羅子彼萬地音比	add	character_names_l_korean.yml	창작 규칙 음차		
+Razafindrakoto	malagasy_language	lowborn	라자핀드라쿠투	나자피은자구투	羅子彼恩子久投	나자피은자구투	羅子彼恩子久投	add	character_names_l_korean.yml	창작 규칙 음차		
+Razanakolona	malagasy_language	lowborn	라자나콜루나	나자나구루나	羅子那久樓那	나자나구루나	羅子那久樓那	add	character_names_l_korean.yml	창작 규칙 음차		
+Regai	shona_dialect	male_names	레가이	내가이	來加伊	내가이	來加伊	add	character_names_l_korean.yml	창작 규칙 음차		
+Rehareha	malagasy_language	female_names	레하레하	내하래하	來河來河	내하래하	來河來河	add	character_names_l_korean.yml	창작 규칙 음차		
+Reniala	malagasy_language	female_names	레니알라	내니아라	來尼阿羅	내니아라	來尼阿羅	add	character_names_l_korean.yml	창작 규칙 음차		
+Revai	shona_dialect	female_names,male_names	레바이	내파이	來巴伊	내파이	來巴伊	add	character_names_l_korean.yml	창작 규칙 음차		
+Riaka	malagasy_language	female_names	리아카	이아가	利阿加	이아가	利阿加	add	character_names_l_korean.yml	창작 규칙 음차		
+Riana	malagasy_language	female_names	리아나	이아나	利阿那	이아나	利阿那	add	character_names_l_korean.yml	창작 규칙 음차		
+Riantsoa	malagasy_language	female_names	리안추아	이안추아	利安秋阿	이안추아	利安秋阿	add	character_names_l_korean.yml	창작 규칙 음차		
+Rindra	malagasy_language	male_names	린드라	린자	麟子	린자	麟子	add	character_names_l_korean.yml	창작 규칙 음차		
+Rindranirina	malagasy_language	female_names	린드라니리나	린자니리나	麟子尼利那	린자니리나	麟子尼利那	add	character_names_l_korean.yml	창작 규칙 음차		
+Rohintsoa	malagasy_language	female_names	루힌추아	누흔추아	樓欣秋阿	누흔추아	樓欣秋阿	add	character_names_l_korean.yml	창작 규칙 음차		
+Rohy	malagasy_language	female_names	루히	누희	樓希	누희	樓希	add	character_names_l_korean.yml	창작 규칙 음차		
+Rovalala	malagasy_language	female_names	루발랄라	누파라라	樓巴羅羅	누파라라	樓巴羅羅	add	character_names_l_korean.yml	창작 규칙 음차		
+Rugare	shona_dialect	male_names	루가레	누가래	樓加來	누가래	樓加來	add	character_names_l_korean.yml	창작 규칙 음차		
+Rukariro	shona_dialect	female_names,male_names	루카리로	누가리로	樓加利路	누가리로	樓加利路	add	character_names_l_korean.yml	창작 규칙 음차		
+Runako	shona_dialect	female_names,male_names	루나코	누나고	樓那古	누나고	樓那古	add	character_names_l_korean.yml	창작 규칙 음차		
+Rungano	shona_dialect	female_names	룽가노	누은가노	樓恩加奴	누은가노	樓恩加奴	add	character_names_l_korean.yml	창작 규칙 음차		
+Runyararo	shona_dialect	female_names	루냐라로	누나라로	樓那羅路	누나라로	樓那羅路	add	character_names_l_korean.yml	창작 규칙 음차		
+Ruramai	shona_dialect	female_names,male_names	루라마이	누라마이	樓羅麻伊	누라마이	樓羅麻伊	add	character_names_l_korean.yml	창작 규칙 음차		
+Ruregerero	shona_dialect	male_names	루레게레로	누래개래로	樓來介來路	누래개래로	樓來介來路	add	character_names_l_korean.yml	창작 규칙 음차		
+Rusere	sintu_language	dynasty_names	루세레	누세래	樓世來	누세래	樓世來	add	character_names_l_korean.yml	창작 규칙 음차	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language	
+Ruva	shona_dialect	female_names	루바	누파	樓巴	누파	樓巴	add	character_names_l_korean.yml	창작 규칙 음차		
+Ruvarashe	shona_dialect	female_names	루바라셰	누파라세	樓巴羅世	누파라세	樓巴羅世	add	character_names_l_korean.yml	창작 규칙 음차		
+Ruvheneko	shona_dialect	female_names,male_names	루브헤네코	누부해내고	樓夫海乃古	누부해내고	樓夫海乃古	add	character_names_l_korean.yml	창작 규칙 음차		
+Ruvimbo	shona_dialect	female_names	루빔보	누비음보	樓比音保	누비음보	樓比音保	add	character_names_l_korean.yml	창작 규칙 음차		
+Ruwadzano	shona_dialect	female_names	루와자노	누화자노	樓和子奴	누화자노	樓和子奴	add	character_names_l_korean.yml	창작 규칙 음차		
+Sa_if	swahili_language	male_names	사이프	사이프		사이프		protect	character_names_l_korean.yml	비대상/공용 인명 또는 종교·외래 표기 보호		
+Sabo	swahili_language	male_names						protect		비대상/공용 인명 또는 종교·외래 표기 보호	anishinabe_language,hausa_language,sao_language	anishinabe_language,hausa_language,sao_language
+Sadzamari	shona_dialect	female_names	사자마리	사자마리	沙子麻利	사자마리	沙子麻利	same	character_names_l_korean.yml	바닐라와 동일		
+Safidiko	malagasy_language	female_names	사피디쿠	사피지구	沙彼地久	사피지구	沙彼地久	add	character_names_l_korean.yml	창작 규칙 음차		
+Safidy	malagasy_language	female_names	사피디	사피지	沙彼地	사피지	沙彼地	add	character_names_l_korean.yml	창작 규칙 음차		
+Sahala	malagasy_language	female_names	사할라	사하라	沙河羅	사하라	沙河羅	add	character_names_l_korean.yml	창작 규칙 음차		
+Sahaza	malagasy_language	female_names	사하자	사하자	沙河子	사하자	沙河子	same	character_names_l_korean.yml	바닐라와 동일		
+Sahondra	malagasy_language	female_names	사훈드라	사훈자	沙勳子	사훈자	沙勳子	add	character_names_l_korean.yml	창작 규칙 음차		
+Salahy	malagasy_language	female_names	살라히	사라희	沙羅希	사라희	沙羅希	add	character_names_l_korean.yml	창작 규칙 음차		
+Sambatra	malagasy_language	female_names	삼바트라	사음파차	沙音巴車	사음파차	沙音巴車	add	character_names_l_korean.yml	창작 규칙 음차		
+Samhuri	shona_dialect	male_names	삼후리	사음후리	沙音厚利	사음후리	沙音厚利	add	character_names_l_korean.yml	창작 규칙 음차		
+Sanda	malagasy_language	female_names	산다	산다		산다		protect	character_names_l_korean.yml	비대상/공용 인명 또는 종교·외래 표기 보호	burmese_language	burmese_language
+Sandratra	malagasy_language	female_names	산드라트라	산자차	山子車	산자차	山子車	add	character_names_l_korean.yml	창작 규칙 음차		
+Santatra	malagasy_language	female_names	산타트라	산타차	山他車	산타차	山他車	add	character_names_l_korean.yml	창작 규칙 음차		
+Santu	sintu_language	male_names	산투	산투	山投	산투	山投	same	character_names_l_korean.yml	바닐라와 동일	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language	
+Saotra	malagasy_language	female_names	사우트라	소차	蘇車	소차	蘇車	add	character_names_l_korean.yml	창작 규칙 음차		
+Sariaka	malagasy_language	female_names	사리아카	사리아가	沙利阿加	사리아가	沙利阿加	add	character_names_l_korean.yml	창작 규칙 음차		
+Sarobidy	malagasy_language	female_names	사루비디	사루비지	沙樓比地	사루비지	沙樓比地	add	character_names_l_korean.yml	창작 규칙 음차		
+Sarudzai	shona_dialect	female_names	사루자이	사루자이	沙樓子伊	사루자이	沙樓子伊	same	character_names_l_korean.yml	바닐라와 동일		
+Sendra	malagasy_language	female_names	센드라	세은자	世恩子	세은자	世恩子	add	character_names_l_korean.yml	창작 규칙 음차		
+Shamiso	shona_dialect	female_names	샤미소	사미소	沙美蘇	사미소	沙美蘇	add	character_names_l_korean.yml	창작 규칙 음차		
+Shingai	shona_dialect	female_names	싱가이	시은가이	施恩加伊	시은가이	施恩加伊	add	character_names_l_korean.yml	창작 규칙 음차		
+Shingirayi	shona_dialect	female_names,male_names	싱기라이	시은기라이	施恩其羅伊	시은기라이	施恩其羅伊	add	character_names_l_korean.yml	창작 규칙 음차		
+Shingirirai	shona_dialect	female_names	싱기리라이	시은기리라이	施恩其利羅伊	시은기리라이	施恩其利羅伊	add	character_names_l_korean.yml	창작 규칙 음차		
+Shungudzemwoyo	shona_dialect	male_names	슝구젬워요	수은구제음오요	須恩久帝音烏要	수은구제음오요	須恩久帝音烏要	add	character_names_l_korean.yml	창작 규칙 음차		
+Simbiso	shona_dialect	female_names	심비소	시음비소	施音比蘇	시음비소	施音比蘇	add	character_names_l_korean.yml	창작 규칙 음차		
+Simukai	shona_dialect	male_names	시무카이	시무가이	施武加伊	시무가이	施武加伊	add	character_names_l_korean.yml	창작 규칙 음차		
+Sitraka	malagasy_language	female_names	시트라카	시차가	施車加	시차가	施車加	add	character_names_l_korean.yml	창작 규칙 음차		
+Soafaniry	malagasy_language	female_names	수아파니리	수아파니리	須阿波尼利	수아파니리	須阿波尼利	same	character_names_l_korean.yml	바닐라와 동일		
+Soafinaritra	malagasy_language	female_names	수아피나리트라	수아피나리차	須阿彼那利車	수아피나리차	須阿彼那利車	add	character_names_l_korean.yml	창작 규칙 음차		
+Soamaraina	malagasy_language	female_names	수아마리나	수아마라이나	須阿麻羅伊那	수아마라이나	須阿麻羅伊那	add	character_names_l_korean.yml	창작 규칙 음차		
+Soamazava	malagasy_language	female_names	수아마자바	수아마자파	須阿麻子巴	수아마자파	須阿麻子巴	add	character_names_l_korean.yml	창작 규칙 음차		
+Soamiangaly	malagasy_language	female_names	수아미앙알리	수아미안가리	須阿美安加利	수아미안가리	須阿美安加利	add	character_names_l_korean.yml	창작 규칙 음차		
+Soamiary	malagasy_language	female_names	수아미아리	수아미아리	須阿美阿利	수아미아리	須阿美阿利	same	character_names_l_korean.yml	바닐라와 동일		
+Soaniriko	malagasy_language	female_names	수아니리코	수아니리구	須阿尼利久	수아니리구	須阿尼利久	add	character_names_l_korean.yml	창작 규칙 음차		
+Soanomena	malagasy_language	female_names	수아누메나	수아루매나	須阿樓梅那	수아루매나	須阿樓梅那	add	character_names_l_korean.yml	창작 규칙 음차		
+Soatiana	malagasy_language	female_names	수아티아나	수아치아나	須阿致阿那	수아치아나	須阿致阿那	add	character_names_l_korean.yml	창작 규칙 음차		
+Solo	malagasy_language	lowborn	술루	술루		술루		protect	character_names_l_korean.yml	비대상/공용 인명 또는 종교·외래 표기 보호		
+Solofo	malagasy_language	male_names	술루푸	수루부	須樓夫	수루부	須樓夫	add	character_names_l_korean.yml	창작 규칙 음차		
+Tafara	shona_dialect	male_names	타파라	타파라	他波羅	타파라	他波羅	same	character_names_l_korean.yml	바닐라와 동일		
+Tafika	malagasy_language	male_names	타피카	타피가	他彼加	타피가	他彼加	add	character_names_l_korean.yml	창작 규칙 음차		
+Tafuma	shona_dialect	male_names	타푸마	타부마	他夫麻	타부마	他夫麻	add	character_names_l_korean.yml	창작 규칙 음차		
+Tagutswa	shona_dialect	male_names	타구츠와	타구특사화	他久特斯和	타구특사화	他久特斯和	add	character_names_l_korean.yml	창작 규칙 음차		
+Tahina	malagasy_language	female_names	타히나	타희나	他希那	타희나	他希那	add	character_names_l_korean.yml	창작 규칙 음차		
+Tahiry	malagasy_language	female_names	타히리	타희리	他希利	타희리	他希利	add	character_names_l_korean.yml	창작 규칙 음차		
+Takalo	malagasy_language	female_names	타칼루	타가루	他加樓	다가로	多加老	existing	character_names_l_korean.yml	창작 규칙 음차		
+Takawira	shona_dialect	male_names	타카위라	타가위라	他加威羅	타가위라	他加威羅	add	character_names_l_korean.yml	창작 규칙 음차		
+Takudzwa	shona_dialect	male_names	타쿠즈와	타구지화	他久之和	타구지화	他久之和	add	character_names_l_korean.yml	창작 규칙 음차		
+Tamayi	shona_dialect	female_names,male_names	타마이	타마이	他麻伊	타마이	他麻伊	same	character_names_l_korean.yml	바닐라와 동일		
+Tambatra	malagasy_language	female_names	탐바트라	타음파차	他音巴車	타음파차	他音巴車	add	character_names_l_korean.yml	창작 규칙 음차		
+Tamu	swahili_language	male_names	타무	타무	他武	타무	他武	same	character_names_l_korean.yml	바닐라와 동일		
+Tamuda	shona_dialect	male_names	타무다	타무다	他武多	타무다	他武多	same	character_names_l_korean.yml	바닐라와 동일		
+Tana	malagasy_language	male_names	타나	타나		타나		protect	character_names_l_korean.yml	비대상/공용 인명 또는 종교·외래 표기 보호	manoki_language,pijao_language	manoki_language,pijao_language
+Tanaka	shona_dialect	female_names,male_names	타나카	타나가	他那加	타나가	他那加	add	character_names_l_korean.yml	창작 규칙 음차		
+Tanakiswa	shona_dialect	female_names,male_names	타나키스와	타나기사화	他那其斯和	타나기사화	他那其斯和	add	character_names_l_korean.yml	창작 규칙 음차		
+Tanamasoandro	malagasy_language	female_names	타나마수안드루	타나마수안주	他那麻須安朱	타나마수안주	他那麻須安朱	add	character_names_l_korean.yml	창작 규칙 음차		
+Tanatswa	shona_dialect	female_names,male_names	타나츠와	타나특사화	他那特斯和	타나특사화	他那特斯和	add	character_names_l_korean.yml	창작 규칙 음차		
+Tandra	malagasy_language	female_names	탄드라	탄자	坦子	탄자	坦子	add	character_names_l_korean.yml	창작 규칙 음차		
+Tanjona	malagasy_language	male_names	탄주나	탄주나	坦朱那	탄주나	坦朱那	same	character_names_l_korean.yml	바닐라와 동일		
+Tanteraka	malagasy_language	female_names	탄테라카	탄태라가	坦太羅加	탄태라가	坦太羅加	add	character_names_l_korean.yml	창작 규칙 음차		
+Tanyaradzwa	shona_dialect	female_names	탄야라즈와	탄야라지화	坦耶羅之和	탄야라지화	坦耶羅之和	add	character_names_l_korean.yml	창작 규칙 음차		
+Tapfumaneyi	shona_dialect	male_names	탑푸마네이	타보부마내이	他保夫麻乃伊	타보부마내이	他保夫麻乃伊	add	character_names_l_korean.yml	창작 규칙 음차		
+Taratra	malagasy_language	female_names	타라트라	타라차	他羅車	타라차	他羅車	add	character_names_l_korean.yml	창작 규칙 음차		
+Tarisai	shona_dialect	female_names,male_names	타리사이	타리사이	他利沙伊	타리사이	他利沙伊	same	character_names_l_korean.yml	바닐라와 동일		
+Tatadzeiko	shona_dialect	female_names	타타제이코	타타제이고	他他帝伊古	타타제이고	他他帝伊古	add	character_names_l_korean.yml	창작 규칙 음차		
+Tatamo	malagasy_language	female_names	타타무	타타무	他他武	타타무	他他武	same	character_names_l_korean.yml	바닐라와 동일		
+Taurayi	shona_dialect	female_names,male_names	타우라이	타우라이	他宇羅伊	타우라이	他宇羅伊	same	character_names_l_korean.yml	바닐라와 동일		
+Tauya	shona_dialect	female_names,male_names	타우야	타우야	他宇耶	타우야	他宇耶	same	character_names_l_korean.yml	바닐라와 동일		
+Tavaziva	shona_dialect	male_names	타바지바	타파지파	他巴之巴	타파지파	他巴之巴	add	character_names_l_korean.yml	창작 규칙 음차		
+Tawananyasha	shona_dialect	female_names,male_names	타와나냐샤	타화나나사	他和那那沙	타화나나사	他和那那沙	add	character_names_l_korean.yml	창작 규칙 음차		
+Tendeso	shona_dialect	female_names,male_names	텐데소	태은대소	太恩代蘇	태은대소	太恩代蘇	add	character_names_l_korean.yml	창작 규칙 음차		
+Tererai	shona_dialect	female_names,male_names	테레라이	태래라이	太來羅伊	태래라이	太來羅伊	add	character_names_l_korean.yml	창작 규칙 음차		
+Teza	malagasy_language	female_names	테자	태자	太子	태자	太子	add	character_names_l_korean.yml	창작 규칙 음차		
+Tiana	malagasy_language	lowborn,male_names	티아나	치아나	致阿那	치아나	致阿那	add	character_names_l_korean.yml	창작 규칙 음차		
+Tiavina	malagasy_language	male_names	티아비나	치아비나	致阿比那	제아비나	帝阿比那	existing	character_names_l_korean.yml	창작 규칙 음차		
+Tinevimbo	shona_dialect	female_names	티네빔보	치내비음보	致乃比音保	치내비음보	致乃比音保	add	character_names_l_korean.yml	창작 규칙 음차		
+Tirivanhu	shona_dialect	male_names	티리반후	치리파은후	致利巴恩厚	치리파은후	致利巴恩厚	add	character_names_l_korean.yml	창작 규칙 음차		
+Tizirai	shona_dialect	male_names	티지라이	치지라이	致之羅伊	치지라이	致之羅伊	add	character_names_l_korean.yml	창작 규칙 음차		
+Todini	shona_dialect	female_names,male_names	토디니	토지니	土地尼	토지니	土地尼	add	character_names_l_korean.yml	창작 규칙 음차		
+Toendepi	shona_dialect	male_names	토엔데피	토연대피	土延代彼	토연대피	土延代彼	add	character_names_l_korean.yml	창작 규칙 음차		
+Tojohafaliana	malagasy_language	female_names	투주하팔리아나	투주하파리아나	投朱河波利阿那	투주하파리아나	投朱河波利阿那	add	character_names_l_korean.yml	창작 규칙 음차		
+Tojohasina	malagasy_language	female_names	투주하시나	투주하시나	投朱河施那	투주하시나	投朱河施那	same	character_names_l_korean.yml	바닐라와 동일		
+Tojonirina	malagasy_language	female_names	투주니리나	투주니리나	投朱尼利那	투주니리나	投朱尼利那	same	character_names_l_korean.yml	바닐라와 동일		
+Toky	malagasy_language	female_names	투키	투기	投其	투기	投其	add	character_names_l_korean.yml	창작 규칙 음차		
+Tolotra	malagasy_language	female_names	툴루트라	투루차	投樓車	투루차	投樓車	add	character_names_l_korean.yml	창작 규칙 음차		
+Tomasy	malagasy_language	male_names	투마시	투마시	投麻施	투마시	投麻施	same	character_names_l_korean.yml	바닐라와 동일		
+Tombo	malagasy_language	lowborn	톰보	투음부	投音夫	투음부	投音夫	add	character_names_l_korean.yml	창작 규칙 음차		
+Tonderai	shona_dialect	male_names	톤데라이	토은대라이	土恩代羅伊	토은대라이	土恩代羅伊	add	character_names_l_korean.yml	창작 규칙 음차		
+Tongasoa	malagasy_language	female_names	통가수아	투은가수아	投恩加須阿	통가소아	通加蘇阿	existing	character_names_l_korean.yml	창작 규칙 음차		
+Tongofa	shona_dialect	lowborn	통고파	토은고파	土恩古波	토은고파	土恩古波	add	character_names_l_korean.yml	창작 규칙 음차		
+Toperesu	shona_dialect	female_names,male_names	토페레스	토패래수	土貝來須	토패래수	土貝來須	add	character_names_l_korean.yml	창작 규칙 음차		
+Torevei	shona_dialect	female_names,male_names	토레베이	토래배이	土來倍伊	토래배이	土來倍伊	add	character_names_l_korean.yml	창작 규칙 음차		
+Torwa	sintu_language	dynasty_names	토르와	도라화	都羅和	도라화	都羅和	add	character_names_l_korean.yml	창작 규칙 음차	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language	
+Tsaina	malagasy_language	female_names	차이나	차이나	車伊那	차이나	車伊那	same	character_names_l_korean.yml	바닐라와 동일		
+Tsalama	malagasy_language	female_names	찰라마	차라마	車羅麻	차라마	車羅麻	add	character_names_l_korean.yml	창작 규칙 음차		
+Tsaraleha	malagasy_language	female_names	차랄레하	차라래하	車羅來河	차라래하	車羅來河	add	character_names_l_korean.yml	창작 규칙 음차		
+Tsaramandresy	malagasy_language	female_names	차라만드레시	차라만제시	車羅萬帝施	차라만제시	車羅萬帝施	add	character_names_l_korean.yml	창작 규칙 음차		
+Tsarasata	malagasy_language	female_names	차라사타	차라사타	車羅沙他	차라사타	車羅沙他	same	character_names_l_korean.yml	바닐라와 동일		
+Tsaroana	malagasy_language	female_names	차루아나	차루아나	車樓阿那	차루아나	車樓阿那	same	character_names_l_korean.yml	바닐라와 동일		
+Tsiafoy	malagasy_language	female_names	치아푸이	치아부이	致阿夫伊	치아부이	致阿夫伊	add	character_names_l_korean.yml	창작 규칙 음차		
+Tsiaro	malagasy_language	female_names	치아루	치아루	致阿樓	치아루	致阿樓	same	character_names_l_korean.yml	바닐라와 동일		
+Tsidy	malagasy_language	female_names	치디	치지	致地	치지	致地	add	character_names_l_korean.yml	창작 규칙 음차		
+Tsiferana	malagasy_language	female_names	치페라나	치패라나	致貝羅那	치패라나	致貝羅那	add	character_names_l_korean.yml	창작 규칙 음차		
+Tsihala	malagasy_language	female_names	치할라	치하라	致河羅	치하라	致河羅	add	character_names_l_korean.yml	창작 규칙 음차		
+Tsikiaina	malagasy_language	female_names	치키아이나	치기아이나	致其阿伊那	치기아이나	致其阿伊那	add	character_names_l_korean.yml	창작 규칙 음차		
+Tsiky	malagasy_language	female_names	치키	치기	致其	치기	致其	add	character_names_l_korean.yml	창작 규칙 음차		
+Tsilavina	malagasy_language	female_names	칠라비나	치라비나	致羅比那	치라비나	致羅比那	add	character_names_l_korean.yml	창작 규칙 음차		
+Tsimihahy	malagasy_language	male_names	치미하히	치미하희	致美河希	치미하희	致美河希	add	character_names_l_korean.yml	창작 규칙 음차		
+Tsiory	malagasy_language	female_names	치우리	치우리	致宇利	치오리	致烏利	existing	character_names_l_korean.yml	바닐라와 동일		
+Tsiraka	malagasy_language	male_names	치라카	치라가	致羅加	치라가	致羅加	add	character_names_l_korean.yml	창작 규칙 음차		
+Tsirava	malagasy_language	female_names	치라바	치라파	致羅巴	치라파	致羅巴	add	character_names_l_korean.yml	창작 규칙 음차		
+Tsiresy	malagasy_language	female_names	치레시	치래시	致來施	치래시	致來施	add	character_names_l_korean.yml	창작 규칙 음차		
+Tsirihanitra	malagasy_language	female_names	치리하니트라	치리하니차	致利河尼車	치리하니차	致利河尼車	add	character_names_l_korean.yml	창작 규칙 음차		
+Tsiriry	malagasy_language	female_names	치리리	치리리	致利利	치리리	致利利	same	character_names_l_korean.yml	바닐라와 동일		
+Tsiry	malagasy_language	female_names	치리	치리	致利	치리	致利	same	character_names_l_korean.yml	바닐라와 동일		
+Tsitsi	shona_dialect	female_names	치치	치치	致致	치치	致致	same	character_names_l_korean.yml	바닐라와 동일		
+Tsivalaka	malagasy_language	male_names	치발라카	치파라가	致巴羅加	치파라가	致巴羅加	add	character_names_l_korean.yml	창작 규칙 음차		
+Tsivery	malagasy_language	female_names	치베리	치배리	致倍利	치배리	致倍利	add	character_names_l_korean.yml	창작 규칙 음차		
+Tsizaraina	malagasy_language	female_names	치자라이나	치자라이나	致子羅伊那	치자라이나	致子羅伊那	same	character_names_l_korean.yml	바닐라와 동일		
+Tsoa	malagasy_language	female_names	추아	추아	秋阿	추아	秋阿	same	character_names_l_korean.yml	바닐라와 동일		
+Tsui	khoe_language	male_names	추이	추이	秋伊	추이	秋伊	same	character_names_l_korean.yml	바닐라와 동일		
+Tsungirirai	shona_dialect	male_names	충기리라이	추은기리라이	秋恩其利羅伊	추은기리라이	秋恩其利羅伊	add	character_names_l_korean.yml	창작 규칙 음차		
+Tutsirai	shona_dialect	male_names	투치라이	투치라이	投致羅伊	투치라이	投致羅伊	same	character_names_l_korean.yml	바닐라와 동일		
+Twakali	swahili_language	male_names	트와칼리	특화가리	特和加利	특화가리	特和加利	add	character_names_l_korean.yml	창작 규칙 음차		
+Upenyu	shona_dialect	female_names	우페뉴	우패루	宇貝樓	우패루	宇貝樓	add	character_names_l_korean.yml	창작 규칙 음차		
+Vahatra	malagasy_language	female_names	바하트라	파하차	巴河車	파하차	巴河車	add	character_names_l_korean.yml	창작 규칙 음차		
+Vahinala	malagasy_language	female_names	바히날라	파희나라	巴希那羅	파희나라	巴希那羅	add	character_names_l_korean.yml	창작 규칙 음차		
+Vahisoa	malagasy_language	female_names	바히수아	파희수아	巴希須阿	파희수아	巴希須阿	add	character_names_l_korean.yml	창작 규칙 음차		
+Vakoka	malagasy_language	female_names	바쿠카	파구가	巴久加	파구가	波久加	existing	character_names_l_korean.yml	창작 규칙 음차		
+Valiha	malagasy_language	female_names	발리하	파리하	巴利河	파리하	巴利河	add	character_names_l_korean.yml	창작 규칙 음차		
+Valisoa	malagasy_language	female_names	발리수아	파리수아	巴利須阿	파리수아	巴利須阿	add	character_names_l_korean.yml	창작 규칙 음차		
+Vanona	malagasy_language	female_names	바누나	파루나	巴樓那	파루나	巴樓那	add	character_names_l_korean.yml	창작 규칙 음차		
+Varaidzo	shona_dialect	male_names	바라이조	파라이조	巴羅伊祖	파라이조	巴羅伊祖	add	character_names_l_korean.yml	창작 규칙 음차		
+Vatosoa	malagasy_language	female_names	바투수아	파투수아	巴投須阿	파투수아	巴投須阿	add	character_names_l_korean.yml	창작 규칙 음차		
+Vatsy	malagasy_language	female_names	바치	파치	巴致	파치	巴致	add	character_names_l_korean.yml	창작 규칙 음차		
+Vazo	malagasy_language	female_names	바주	파주	巴朱	파주	巴朱	add	character_names_l_korean.yml	창작 규칙 음차		
+Vero	malagasy_language	female_names	베로	배루	倍樓	배루	倍樓	add	character_names_l_korean.yml	창작 규칙 음차		
+Veromanitra	malagasy_language	female_names	베루마니트라	배루마니차	倍樓麻尼車	배루마니차	倍樓麻尼車	add	character_names_l_korean.yml	창작 규칙 음차		
+Vimbina	malagasy_language	female_names	빔비나	비음비나	比音比那	비무비나	比武比那	existing	character_names_l_korean.yml	창작 규칙 음차		
+Vintanasoa	malagasy_language	female_names	빈타나수아	비은타나수아	比恩他那須阿	비은타나수아	比恩他那須阿	add	character_names_l_korean.yml	창작 규칙 음차		
+Vivy	malagasy_language	female_names	비비	비비	比比	비비	比比	same	character_names_l_korean.yml	바닐라와 동일		
+Voahangy	malagasy_language	female_names	부앙이	부아한기	夫阿韓其	부아한기	夫阿韓其	add	character_names_l_korean.yml	창작 규칙 음차		
+Voahirana	malagasy_language	female_names	부아히라나	부아희라나	夫阿希羅那	부아희라나	夫阿希羅那	add	character_names_l_korean.yml	창작 규칙 음차		
+Vola	malagasy_language	female_names	불라	부라	夫羅	부라	夫羅	add	character_names_l_korean.yml	창작 규칙 음차		
+Volamena	malagasy_language	female_names	불라메나	부라매나	夫羅梅那	부라매나	夫羅梅那	add	character_names_l_korean.yml	창작 규칙 음차		
+Volana	malagasy_language	female_names	불라나	부라나	夫羅那	부라나	夫羅那	add	character_names_l_korean.yml	창작 규칙 음차		
+Volasoa	malagasy_language	female_names	불라수아	부라수아	夫羅須阿	부라수아	夫羅須阿	add	character_names_l_korean.yml	창작 규칙 음차		
+Volatsara	malagasy_language	female_names	불라차라	부라차라	夫羅車羅	부라차라	夫羅車羅	add	character_names_l_korean.yml	창작 규칙 음차		
+Vongai	shona_dialect	female_names	봉가이	보은가이	保恩加伊	보은가이	保恩加伊	add	character_names_l_korean.yml	창작 규칙 음차		
+Voninahitra	malagasy_language	female_names	부니나히트라	부니나희차	夫尼那希車	부니나희차	夫尼那希車	add	character_names_l_korean.yml	창작 규칙 음차		
+Vony	malagasy_language	female_names	부니	부니	夫尼	부니	夫尼	same	character_names_l_korean.yml	바닐라와 동일		
+Vorona	malagasy_language	female_names	부루나	부루나	夫樓那	부루나	夫樓那	same	character_names_l_korean.yml	바닐라와 동일		
+Wadzanai	shona_dialect	female_names,male_names	와자나이	화자나이	和子那伊	화자나이	和子那伊	add	character_names_l_korean.yml	창작 규칙 음차		
+Wambua	sintu_language	male_names	밤부아	화음부아	和音夫阿	화음부아	和音夫阿	add	character_names_l_korean.yml	창작 규칙 음차	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language,ubangian_language	
+Wanza	sintu_language,swahili_language	female_names	완자	화은자	和恩子	화은자	和恩子	add	character_names_l_korean.yml	창작 규칙 음차	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language	
+Waziri	swahili_language	male_names	와지리	화지리	和之利	화지리	和之利	add	character_names_l_korean.yml	창작 규칙 음차		
+Wedzerai	shona_dialect	female_names	웨제라이	왜제라이	倭帝羅伊	왜제라이	倭帝羅伊	add	character_names_l_korean.yml	창작 규칙 음차		
+Wenyasha	shona_dialect	female_names,male_names	웨냐샤	왜나사	倭那沙	왜나사	倭那沙	add	character_names_l_korean.yml	창작 규칙 음차		
+Xammi	khoe_language,kxa_language,tuu_language	female_names,male_names	함미	함미	咸美	함미	咸美	same	character_names_l_korean.yml	바닐라와 동일		
+Xamseb	khoe_language	male_names	함세브	함세복	咸世卜	함세복	咸世卜	add	character_names_l_korean.yml	창작 규칙 음차		
+Xwexae	khoe_language	female_names	흐웨하웨	회하회	回河回	회하회	回河回	add	character_names_l_korean.yml	창작 규칙 음차		
+Yakachena	shona_dialect	female_names	야카체나	야가체나	耶加體那	야가체나	耶加體那	add	character_names_l_korean.yml	창작 규칙 음차		
+Yemurai	shona_dialect	female_names	예무라이	예무라이	叡武羅伊	예무라이	叡武羅伊	same	character_names_l_korean.yml	바닐라와 동일		
+Yeukai	shona_dialect	female_names	예우카이	예우가이	叡宇加伊	예우가이	叡宇加伊	add	character_names_l_korean.yml	창작 규칙 음차		
+Zadio	sintu_language	male_names	자디오	자지오	子地烏	자지오	子地烏	add	character_names_l_korean.yml	창작 규칙 음차	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language	
+Zadzisai	shona_dialect	female_names,male_names	자드지사이	자지사이	子之沙伊	자지사이	子之沙伊	add	character_names_l_korean.yml	창작 규칙 음차		
+Zanzibari	swahili_language	dynasty_names	잔지바리	잔지바리		잔지바리		protect	character_names_l_korean.yml	비대상/공용 인명 또는 종교·외래 표기 보호		
+Zaranyika	shona_dialect	male_names	자라니카	자란이가	子蘭伊加	자란이가	子蘭伊加	add	character_names_l_korean.yml	창작 규칙 음차		
+Zava	malagasy_language	female_names	자바	자파	子巴	자파	子巴	add	character_names_l_korean.yml	창작 규칙 음차		
+Zivai	shona_dialect	male_names	지바이	지파이	之巴伊	지파이	之巴伊	add	character_names_l_korean.yml	창작 규칙 음차		
+Zivaizvinodababa	shona_dialect	female_names,male_names	지바이즈비노다바바	지파이지비노다파파	之巴伊之比奴多巴巴	지파이지비노다파파	之巴伊之比奴多巴巴	add	character_names_l_korean.yml	창작 규칙 음차		
+Zivanai	shona_dialect	female_names,male_names	지바나이	지파나이	之巴那伊	지파나이	之巴那伊	add	character_names_l_korean.yml	창작 규칙 음차		
+Zororo	shona_dialect	female_names,male_names	조로로	조로로	祖路路	조로로	祖路路	same	character_names_l_korean.yml	바닐라와 동일		
+Zotovo	malagasy_language	male_names	주투부	주투부	朱投夫	주투부	朱投夫	same	character_names_l_korean.yml	바닐라와 동일		
+Zuna	sintu_language,swahili_language	female_names	주나	주나	朱那	주나	朱那	same	character_names_l_korean.yml	바닐라와 동일	bangi_language,bantoid_language,bassa_language,chokwe_language,kavango_language,kongo_language,lega_language,luba_language,nyamwezi_language,nyasa_language,rufiji_ruvuma_language,rukwa_language,rwanda_language,tsogo_language	
+Zuva	shona_dialect	female_names	주바	주파	朱巴	주파	朱巴	add	character_names_l_korean.yml	창작 규칙 음차		
+Zvanaka	shona_dialect	female_names	즈바나카	지파나가	之巴那加	지파나가	之巴那加	add	character_names_l_korean.yml	창작 규칙 음차		
+Zvidzai	shona_dialect	female_names	즈비자이	지비자이	之比子伊	지비자이	之比子伊	add	character_names_l_korean.yml	창작 규칙 음차		
+Zvikomborero	shona_dialect	female_names	즈비콤보레로	지비고음보래로	之比古音保來路	지비고음보래로	之比古音保來路	add	character_names_l_korean.yml	창작 규칙 음차		
+_Aruseb	khoe_language	male_names	하루세브	아루세복	阿樓世卜	아루세복	阿樓世卜	add	character_names_l_korean.yml	창작 규칙 음차		
+_Gariseb	khoe_language	male_names	크가리세브	가리세복	加利世卜	가리세복	加利世卜	add	character_names_l_korean.yml	창작 규칙 음차		
+_Hab	khoe_language	male_names	차브	차합	車合	차합	車合	add	character_names_l_korean.yml	창작 규칙 음차		
+_Haunu	khoe_language,kxa_language,tuu_language	male_names	크하우누	가하우누	加河宇婁	가하우누	加河宇婁	add	character_names_l_korean.yml	창작 규칙 음차		
+_Hu	khoe_language,kxa_language,tuu_language	female_names,male_names	쿠	구	久	구	久	add	character_names_l_korean.yml	창작 규칙 음차		
+_Hunntu_att_atten	khoe_language,kxa_language,tuu_language	female_names	춘투카트카튼	춘두갈탄	春豆葛坦	춘두갈탄	春豆葛坦	add	character_names_l_korean.yml	창작 규칙 음차		
+_Ka_gara	khoe_language,kxa_language,tuu_language	male_names	츠카가라	차가가라	車加加羅	차가가라	車加加羅	add	character_names_l_korean.yml	창작 규칙 음차		
+_Kabbo	tuu_language	male_names	크하보	가하보	加河保	가하보	加河保	add	character_names_l_korean.yml	창작 규칙 음차		
+_Kaggen	tuu_language	male_names	츠카겐	차가건	車加建	차가건	車加建	add	character_names_l_korean.yml	창작 규칙 음차		
+_Kweiten_ta__Ken	tuu_language	female_names	크웨이텐타크켄	괴이전다가건	怪伊田多加建	괴이전다가건	怪伊田多加建	add	character_names_l_korean.yml	창작 규칙 음차		
+_Ma	khoe_language	female_names	츠마	차마	車麻	차마	車麻	add	character_names_l_korean.yml	창작 규칙 음차		
+_Narimab	khoe_language	male_names	크나리마브	가나리마복	加那利麻卜	가나리마복	加那利麻卜	add	character_names_l_korean.yml	창작 규칙 음차		
+_Nawabeb	khoe_language	male_names	크나와메브	가나화배복	加那和倍卜	가나화배복	加那和倍卜	add	character_names_l_korean.yml	창작 규칙 음차		
+_Toma	khoe_language	dynasty_names,lowborn	츠토마	차도마	車都麻	차도마	車都麻	add	character_names_l_korean.yml	창작 규칙 음차		
+_Ui_o_oo	kxa_language	male_names	쿠이코쿠	구이고구	久伊古久	구이고구	久伊古久	add	character_names_l_korean.yml	창작 규칙 음차		
+_Xo	khoe_language,kxa_language,tuu_language	female_names	크소	가소	加蘇	가소	加蘇	add	character_names_l_korean.yml	창작 규칙 음차		
+__hom_ma	khoe_language,kxa_language,tuu_language	female_names	크홈 마	호음마	胡音麻	호음마	胡音麻	add	character_names_l_korean.yml	창작 규칙 음차		
+_am	kxa_language	male_names	캄	감	甘	감	甘	add	character_names_l_korean.yml	창작 규칙 음차		
+_an	tuu_language	male_names	칸	간	干	간	干	add	character_names_l_korean.yml	창작 규칙 음차		
+al_Fudail	swahili_language	male_names	알푸다일	알푸다일		알푸다일		protect	character_names_l_korean.yml	비대상/공용 인명 또는 종교·외래 표기 보호		
+al_Hasan	swahili_language	male_names	알하산	알하산		알하산		protect	character_names_l_korean.yml	비대상/공용 인명 또는 종교·외래 표기 보호		
+al_Malindi	swahili_language	dynasty_names	알말린디	알말린디		알말린디		protect	character_names_l_korean.yml	비대상/공용 인명 또는 종교·외래 표기 보호		
+al_Mawahib	swahili_language	dynasty_names	알마와히브	알마와히브		알마와히브		protect	character_names_l_korean.yml	비대상/공용 인명 또는 종교·외래 표기 보호		
+name_abdullah	swahili_language	male_names	압둘라	압둘라		압둘라		protect	character_names_dynamic_l_korean.yml	비대상/공용 인명 또는 종교·외래 표기 보호	agaw_language,arabic_language,beja_language,dakhni_language,east_cushitic_language,kannada_language,persian_language,saharan_language,sindhi_language,songhai_language,south_arabic_language,south_cushitic_language,tamazight_language,telugu_language,turkish_language	arabic_language,dakhni_language,kannada_language,persian_language,saharan_language,sindhi_language,songhai_language,south_arabic_language,tamazight_language,telugu_language,turkish_language
+name_abraham	swahili_language	male_names	아브라함	아브라함		아브라함		protect	character_names_dynamic_l_korean.yml	비대상/공용 인명 또는 종교·외래 표기 보호	agaw_language,arabic_language,aramaic_language,armenian_language,baltic_language,beja_language,central_german_dialect,dakhni_language,dutch_dialect,east_cushitic_language,german_language,hebrew_language,hindustani_language,kannada_language,kashmiri_language,ladino_dialect,low_german_dialect,portuguese_language,saharan_language,songhai_language,south_arabic_language,south_cushitic_language,south_italian_language,tamazight_language,telugu_language,turkish_language,upper_german_dialect,yiddish_dialect	arabic_language,aramaic_language,armenian_language,baltic_language,central_german_dialect,dakhni_language,dutch_dialect,german_language,hebrew_language,hindustani_language,kannada_language,kashmiri_language,ladino_dialect,low_german_dialect,portuguese_language,saharan_language,songhai_language,south_arabic_language,south_italian_language,tamazight_language,telugu_language,turkish_language,upper_german_dialect,yiddish_dialect
+name_abu	swahili_language	male_names	아부	아부		아부		protect	character_names_dynamic_l_korean.yml	비대상/공용 인명 또는 종교·외래 표기 보호	bengali_language,bihari_language,mel_language	bengali_language,bihari_language
+name_ahmad	swahili_language	male_names	아흐메드	아흐메드		아흐메드		protect	character_names_dynamic_l_korean.yml	비대상/공용 인명 또는 종교·외래 표기 보호	afghani_language,agaw_language,beja_language,bengali_language,bihari_language,dagestanian_language,dakhni_language,east_cushitic_language,gujarati_language,kannada_language,persian_language,south_cushitic_language,tamazight_language,turkish_language	afghani_language,bengali_language,bihari_language,dagestanian_language,dakhni_language,gujarati_language,kannada_language,persian_language,tamazight_language,turkish_language
+name_ali	swahili_language	male_names	알리	알리		알리		protect	character_names_dynamic_l_korean.yml	비대상/공용 인명 또는 종교·외래 표기 보호	afghani_language,agaw_language,arabic_language,aymara_language,beja_language,dagestanian_language,dakhni_language,east_cushitic_language,hindustani_language,kannada_language,kashmiri_language,persian_language,saharan_language,sindhi_language,songhai_language,south_arabic_language,south_cushitic_language,tamazight_language,turkish_language	afghani_language,arabic_language,aymara_language,dagestanian_language,dakhni_language,hindustani_language,kannada_language,kashmiri_language,persian_language,saharan_language,sindhi_language,songhai_language,south_arabic_language,tamazight_language,turkish_language
+name_faly	malagasy_language	female_names	펄리	펄리		펄리		protect	character_names_dynamic_l_korean.yml	비대상/공용 인명 또는 종교·외래 표기 보호	gaelic_language,senegambian_language	gaelic_language
+name_hasan	swahili_language	male_names	하산	하산		하산		protect	character_names_dynamic_l_korean.yml	비대상/공용 인명 또는 종교·외래 표기 보호	arabic_language,dakhni_language,kannada_language,kashmiri_language,persian_language,south_arabic_language,turkish_language	arabic_language,dakhni_language,kannada_language,kashmiri_language,persian_language,south_arabic_language,turkish_language
+name_husayn	swahili_language	male_names	후세인	후세인		후세인		protect	character_names_dynamic_l_korean.yml	비대상/공용 인명 또는 종교·외래 표기 보호	kashmiri_language,turkish_language	kashmiri_language,turkish_language
+name_joseph	swahili_language	male_names	조셉	조셉		조셉		protect	character_names_dynamic_l_korean.yml	비대상/공용 인명 또는 종교·외래 표기 보호	agaw_language,albanian_language,arabic_language,aragonese_dialect,basque_language,beja_language,bengali_language,bihari_language,bulgarian_language,catalan_dialect,croatian_dialect,dakhni_language,dutch_dialect,east_cushitic_language,east_slavic_language,frisian_language,galician_dialect,hungarian_language,kannada_language,kashmiri_language,koine_dialect,ladino_dialect,leonese_dialect,north_italian_language,occitan_language,portuguese_language,romanian_language,ruthenian_language,slovene_dialect,south_arabic_language,south_cushitic_language,south_italian_language,spanish_language,tamazight_language,turkish_language,upper_german_dialect,west_slavic_language	albanian_language,arabic_language,aragonese_dialect,basque_language,bengali_language,bihari_language,bulgarian_language,catalan_dialect,croatian_dialect,dakhni_language,dutch_dialect,east_slavic_language,frisian_language,galician_dialect,hungarian_language,kannada_language,kashmiri_language,koine_dialect,ladino_dialect,leonese_dialect,north_italian_language,occitan_language,portuguese_language,romanian_language,ruthenian_language,slovene_dialect,south_arabic_language,south_italian_language,spanish_language,tamazight_language,turkish_language,upper_german_dialect,west_slavic_language
+name_mary	malagasy_language	lowborn	마리아	마리아		마리아		protect	character_names_dynamic_l_korean.yml	비대상/공용 인명 또는 종교·외래 표기 보호	albanian_language,arabic_language,aragonese_dialect,armenian_language,baltic_language,basque_language,brythonic_language,bulgarian_language,catalan_dialect,central_german_dialect,croatian_dialect,dutch_dialect,east_slavic_language,finnish_language,french_language,frisian_language,gaelic_language,galician_dialect,german_language,hungarian_language,koine_dialect,leonese_dialect,low_german_dialect,north_italian_language,occitan_language,portuguese_language,romanian_language,ruthenian_language,saharan_language,serbo_croatian_language,slovene_dialect,songhai_language,south_arabic_language,south_italian_language,spanish_language,upper_german_dialect,west_slavic_language	albanian_language,arabic_language,aragonese_dialect,armenian_language,baltic_language,basque_language,brythonic_language,bulgarian_language,catalan_dialect,central_german_dialect,croatian_dialect,dutch_dialect,east_slavic_language,finnish_language,french_language,frisian_language,gaelic_language,galician_dialect,german_language,hungarian_language,koine_dialect,leonese_dialect,low_german_dialect,north_italian_language,occitan_language,portuguese_language,romanian_language,ruthenian_language,saharan_language,serbo_croatian_language,slovene_dialect,songhai_language,south_arabic_language,south_italian_language,spanish_language,upper_german_dialect,west_slavic_language
+name_masud	swahili_language	male_names	마수드	마수드		마수드		protect	character_names_dynamic_l_korean.yml	비대상/공용 인명 또는 종교·외래 표기 보호	persian_language,turkish_language	persian_language,turkish_language
+name_muhammad	swahili_language	male_names	무함마드	무함마드		무함마드		protect	character_names_dynamic_l_korean.yml	비대상/공용 인명 또는 종교·외래 표기 보호	adharic_language,afghani_language,agaw_language,arabic_language,beja_language,dagestanian_language,dakhni_language,east_cushitic_language,gujarati_language,kannada_language,kashmiri_language,persian_language,saharan_language,sindhi_language,songhai_language,south_arabic_language,south_cushitic_language,tamazight_language,telugu_language,turkish_language	adharic_language,afghani_language,arabic_language,dagestanian_language,dakhni_language,gujarati_language,kannada_language,kashmiri_language,persian_language,saharan_language,sindhi_language,songhai_language,south_arabic_language,tamazight_language,telugu_language,turkish_language
+name_nasr	swahili_language	male_names	나스르	나스르		나스르		protect	character_names_dynamic_l_korean.yml	비대상/공용 인명 또는 종교·외래 표기 보호	arabic_language,bengali_language,bihari_language,south_arabic_language	arabic_language,bengali_language,bihari_language,south_arabic_language
+name_omar	swahili_language	male_names	오마르	오마르		오마르		protect	character_names_dynamic_l_korean.yml	비대상/공용 인명 또는 종교·외래 표기 보호	agaw_language,arabic_language,beja_language,east_cushitic_language,kipchak_language,saharan_language,songhai_language,south_arabic_language,south_cushitic_language,tamazight_language,turkish_language	arabic_language,kipchak_language,saharan_language,songhai_language,south_arabic_language,tamazight_language,turkish_language
+name_said	swahili_language	male_names	사이드	사이드		사이드		protect	character_names_dynamic_l_korean.yml	비대상/공용 인명 또는 종교·외래 표기 보호	dagestanian_language	dagestanian_language
+name_salih	swahili_language	male_names	샬리흐	샬리흐		샬리흐		protect	character_names_dynamic_l_korean.yml	비대상/공용 인명 또는 종교·외래 표기 보호	turkish_language	turkish_language
+name_salomon	swahili_language	male_names	살로몬	살로몬		살로몬		protect	character_names_dynamic_l_korean.yml	비대상/공용 인명 또는 종교·외래 표기 보호	arabic_language,bengali_language,bihari_language,greek_language,hebrew_language,hungarian_language,koine_dialect,mande_language,oromo_dialect,serbo_croatian_language,south_arabic_language,turkish_language,turkmen_dialect,yiddish_dialect	arabic_language,bengali_language,bihari_language,greek_language,hebrew_language,hungarian_language,koine_dialect,mande_language,serbo_croatian_language,south_arabic_language,turkish_language,turkmen_dialect,yiddish_dialect
+name_shaikh	swahili_language	male_names	셰이크	셰이크		셰이크		protect	character_names_dynamic_l_korean.yml	비대상/공용 인명 또는 종교·외래 표기 보호	bengali_language,bihari_language	bengali_language,bihari_language
+name_zan	kxa_language	male_names	짠	짠		짠		protect	character_names_dynamic_l_korean.yml	비대상/공용 인명 또는 종교·외래 표기 보호		

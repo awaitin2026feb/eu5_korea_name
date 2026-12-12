@@ -125,3 +125,9 @@ Windows에서 저장소를 복제한 뒤 저장소 폴더의 PowerShell에서 `.
 대만·필리핀 15개 언어/방언, 41개 문화 정의의 전체 생성 목록(고유 키 248개)을 검토했다. 신규 169개, 기존 36개 유지, 바닐라 동일 35개, 공유 키 보호 5개 및 기존 공유 키 복원 3개. Alon·Datu·Ulan의 전역 override를 제거하고 Anang은 원본 로컬라이제이션 부재로 유지했다. name_pelin.formosan_language만 별도 지정하여 공용 기본 키는 보존한다. 현재 세이브 대상 인물 31명 중 21명 개인명에 override가 대응하고, 2명은 바닐라 동일, 8명은 공유 키 보호/복원 대상이다. 인명 3,141개(일반 1,414, 동적 1,526, 가문 201), 지명 661개 포함 총 3,802개. 지명, 가문 파일, 설치 스크립트와 원본 세이브는 변경하지 않았다. 역사적 기록과 창작 음차를 구분하며 실제 게임 적용은 미검증이다.
 
 [6차 보고서](docs/taiwan_philippines_names_2026-12-12.md) · [전체 생성 목록 감사표](data/taiwan_philippines_names_audit.tsv) · [변경 내역](data/taiwan_philippines_names_revision.tsv) · [공유 키](data/taiwan_philippines_shared_keys.tsv) · [세이브 집계](data/taiwan_philippines_save_coverage.tsv).
+
+## 2026-12-12 고려식 인명 7차 — 마다가스카르·남아프리카
+
+9개 언어/방언 및 문화 정의 50개, 고유 이름 풀 844개를 검토했다. 신규 623개, 기존 override 40개 유지, 바닐라 동일 133개, 추가 변경 없이 보호 48개. 말라가시·스와힐리·반투 공용·쇼나·응구니·소토·코에·크사·투우 이름 풀을 포함한다. 인명 3,764개(일반 2037, 동적 1526, 가문 201), 지명 661개 포함 전체 4,425개. 신규는 규칙 기반 창작 한자 음차이며 개별 역사적 고증과 실제 게임 적용은 미검증이다. 기존 파일의 키와 출력은 보존했다.
+
+[7차 보고서](docs/southern_africa_names_2026-12-12.md) · [전체 감사표](data/southern_africa_names_audit.tsv) · [추가 내역](data/southern_africa_names_revision.tsv) · [공유 키](data/southern_africa_shared_keys.tsv) · [세이브 대조표](data/southern_africa_save_coverage.tsv).

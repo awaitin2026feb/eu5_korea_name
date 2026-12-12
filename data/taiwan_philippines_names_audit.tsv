@@ -1,0 +1,249 @@
+﻿key	roles	languages	original	hanja_candidate	output	evidence	source	status	override_keys	other_languages	note
+Adhika	female_names	bikol_language,cebuano_dialect,hiligaynon_dialect,ilocano_language,kapampangan_language,palawanic_dialect,southern_visayan_dialect,tagalog_language,visayan_language,waray_dialect	아디카	阿地加	아지가	phase1_to_5_retained		retained_previous	Adhika		
+Agani	male_names	danao_dialect,danao_language,ilocano_language,manobo_dialect,subanon_dialect	아가니	阿加尼	아가니	creative_phonetic		vanilla_equal			
+Alayon	female_names	hiligaynon_dialect	알라욘	阿羅延	아라연	creative_phonetic		added	Alayon		
+Aldir	female_names,male_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	알디르	阿勒地里	아늑지리	creative_phonetic		added	Aldir		
+Ali_zu	male_names	formosan_language	알리쭈	阿立祖	아립조	modern_title_reference	https://www.siraya-nsa.gov.tw/zh-tw/about-siraya/sacrificial-ceremonies	added	Ali_zu		
+Alines	female_names	formosan_language	알리네스	阿利乃斯	아리내사	creative_phonetic		added	Alines		
+Alon	male_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	알론	阿論	알론	phase1_to_5_retained		restored_shared		hebrew_language,mapudungun_language,yiddish_dialect	Global bare key shared outside current scope: hebrew_language,mapudungun_language,yiddish_dialect
+Amihan	female_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	아미한	阿美漢	아미한	creative_phonetic		vanilla_equal			
+Anang	female_names	bikol_language,cebuano_dialect,hiligaynon_dialect,ilocano_language,kapampangan_language,palawanic_dialect,southern_visayan_dialect,tagalog_language,visayan_language,waray_dialect		阿南	아남	phase1_to_5_retained		retained_previous	Anang	anishinabe_language	Global bare key shared outside current scope: anishinabe_language; no supplied vanilla localization, retain to avoid exposing untranslated key
+Angintabu	female_names	danao_dialect,danao_language,manobo_dialect,subanon_dialect	앙긴타부	安斤多夫	안근다부	creative_phonetic		added	Angintabu		
+Anok	male_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	아녹	阿諾克	아낙극	creative_phonetic		added	Anok		
+Araw	female_names,male_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	아라우	阿羅宇	아라우	creative_phonetic		vanilla_equal			
+Ayal	male_names	formosan_language	아얄	阿耶勒	아야늑	creative_phonetic		added	Ayal		
+Ayo	male_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	아요	阿要	아요	creative_phonetic		vanilla_equal			
+Bagwis	male_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	바그위스	巴吉威思	파길위사	phase1_to_5_retained		retained_previous	Bagwis		
+Bahala	female_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	바할라	巴河羅	파하라	creative_phonetic		added	Bahala		
+Balensucla	dynasty_names,lowborn,male_names	cebuano_dialect,hiligaynon_dialect,palawanic_dialect,southern_visayan_dialect,visayan_language,waray_dialect	발렌수클라	巴連須克羅	파련수극라	creative_phonetic		added	Balensucla		
+Balinganga	male_names	cebuano_dialect,hiligaynon_dialect,palawanic_dialect,southern_visayan_dialect,visayan_language,waray_dialect	발링앙가	巴林安加	파림안가	creative_phonetic		added	Balinganga		
+Banaag	dynasty_names,lowborn	hiligaynon_dialect	바나악	巴那岳	파나악	creative_phonetic		added	Banaag		
+Bangkaw	male_names	hiligaynon_dialect	방카우	邦加宇	방가우	creative_phonetic		added	Bangkaw		
+Bangkaya	dynasty_names,lowborn,male_names	cebuano_dialect,danao_dialect,danao_language,hiligaynon_dialect,manobo_dialect,palawanic_dialect,southern_visayan_dialect,subanon_dialect,visayan_language,waray_dialect	방카야	邦加耶	방가야	phase1_to_5_retained		retained_previous	Bangkaya		
+Banoy	male_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	바노이	巴奴伊	파노이	creative_phonetic		added	Banoy		
+Bantug	dynasty_names,lowborn,male_names	cebuano_dialect,hiligaynon_dialect,palawanic_dialect,southern_visayan_dialect,visayan_language,waray_dialect	반투그	班篤	반독	phase1_to_5_retained		retained_previous	Bantug		
+Baqah	male_names	formosan_language	바카	巴加	파가	creative_phonetic		added	Baqah		
+Basalan	male_names	hiligaynon_dialect	바사란	巴沙蘭	파사란	creative_phonetic		added	Basalan		
+Baslan	male_names	cebuano_dialect,hiligaynon_dialect,palawanic_dialect,southern_visayan_dialect,visayan_language,waray_dialect	바슬란	巴斯蘭	파사란	creative_phonetic		added	Baslan		
+Bata_Shaja	male_names	cebuano_dialect,hiligaynon_dialect,palawanic_dialect,southern_visayan_dialect,visayan_language,waray_dialect	바타 샤하	巴多 沙耶	파다 사야	creative_phonetic		added	Bata_Shaja		
+Bato	male_names	bikol_language,cebuano_dialect,hiligaynon_dialect,ilocano_language,kapampangan_language,palawanic_dialect,southern_visayan_dialect,tagalog_language,visayan_language,waray_dialect	바토	巴都	파도	creative_phonetic		added	Bato		
+Bayani	male_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	바야니	巴耶尼	파야니	phase1_to_5_retained		retained_previous	Bayani		
+Bebing	female_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	베빙	倍丙	배병	creative_phonetic		added	Bebing		
+Benar	female_names,male_names	danao_dialect,danao_language,manobo_dialect,subanon_dialect	베나르	卞那里	변나리	creative_phonetic		added	Benar		
+Beng	female_names,male_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	벵	朋	붕	phase1_to_5_retained		retained_previous	Beng		
+Benjia	male_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	벤히아	卞吉阿	변길아	creative_phonetic		added	Benjia		
+Bidai	female_names	formosan_language	비다이	比多伊	비다이	creative_phonetic		vanilla_equal			
+Bighani	female_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	비가니	比加尼	비가니	creative_phonetic		vanilla_equal			
+Bing	female_names,male_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	빙	丙	병	creative_phonetic		added	Bing		
+Bitoon	dynasty_names,lowborn	hiligaynon_dialect	비툰	比都溫	비도온	creative_phonetic		added	Bitoon		
+Bituin	female_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	비투인	比都仁	비도인	phase1_to_5_retained		retained_previous	Bituin		
+Biyaya	female_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	비야야	比耶耶	비야야	creative_phonetic		vanilla_equal			
+Bokeh	male_names	formosan_language	보케	保介	보개	creative_phonetic		added	Bokeh		
+Bolawan	female_names	danao_dialect,danao_language,manobo_dialect,subanon_dialect	볼라완	保羅完	보라완	creative_phonetic		added	Bolawan		
+Bong	female_names,male_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	봉	邦	방	creative_phonetic		added	Bong		
+Bongbong	male_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	봉봉	邦邦	방방	phase1_to_5_retained		retained_previous	Bongbong		
+Bucad	dynasty_names,lowborn	hiligaynon_dialect	부카드	夫加德	부가덕	creative_phonetic		added	Bucad		
+Buhawi	male_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	부하위	夫河威	부하위	creative_phonetic		vanilla_equal			
+Buisan	male_names	danao_dialect,danao_language,manobo_dialect,subanon_dialect	부이산	夫伊山	부이산	creative_phonetic		vanilla_equal			
+Bulak	female_names	cebuano_dialect,hiligaynon_dialect,palawanic_dialect,southern_visayan_dialect,visayan_language,waray_dialect	불락	夫落	부락	phase1_to_5_retained		retained_previous	Bulak		
+Bulaklak	female_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	불락락	夫落落	부락락	creative_phonetic		added	Bulaklak		
+Busilak	female_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	부실락	夫施洛	부시락	phase1_to_5_retained		retained_previous	Busilak		
+Chesa	female_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	체사	車沙	차사	creative_phonetic		added	Chesa		
+Ciwas	female_names	formosan_language	치와스	施和斯	시화사	creative_phonetic		added	Ciwas		
+Dacanay	dynasty_names,lowborn	hiligaynon_dialect	다카나이	多加乃	다가내	creative_phonetic		added	Dacanay		
+Dakila	male_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	다킬라	多吉羅	다길라	phase1_to_5_retained		retained_previous	Dakila		
+Dalisay	female_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	달리사이	多利沙伊	다리사이	phase1_to_5_retained		retained_previous	Dalisay		
+Dani	male_names	bikol_language,cebuano_dialect,hiligaynon_dialect,ilocano_language,kapampangan_language,palawanic_dialect,southern_visayan_dialect,tagalog_language,visayan_language,waray_dialect	다니	多尼	다니	creative_phonetic		protected_shared		punjabi_language,warao_language	Global bare key shared outside current scope: punjabi_language,warao_language
+Dari	female_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	다리	多利	다리	creative_phonetic		vanilla_equal			
+Darisay	female_names	bikol_language,danao_dialect,danao_language,ilocano_language,kapampangan_language,manobo_dialect,subanon_dialect,tagalog_language	다리사이	多利沙伊	다리사이	creative_phonetic		vanilla_equal			
+Datu	male_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	다투	多都	다투	phase1_to_5_retained		restored_shared		punjabi_language	Global bare key shared outside current scope: punjabi_language
+Dayao	female_names,male_names	cebuano_dialect,hiligaynon_dialect,palawanic_dialect,southern_visayan_dialect,visayan_language,waray_dialect	다야오	多耶午	다야오	creative_phonetic		vanilla_equal			
+Daylinda	female_names	cebuano_dialect,hiligaynon_dialect,palawanic_dialect,southern_visayan_dialect,visayan_language,waray_dialect	다일린다	多伊林多	다이림다	creative_phonetic		added	Daylinda		
+Demasuay	dynasty_names,lowborn	hiligaynon_dialect	데마수아이	帝麻須和伊	제마수화이	creative_phonetic		added	Demasuay		
+Diaya	female_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	디아야	地阿耶	지아야	creative_phonetic		added	Diaya		
+Dimasankay	male_names	danao_dialect,danao_language,manobo_dialect,subanon_dialect	디마산카이	地麻山加伊	지마산가이	creative_phonetic		added	Dimasankay		
+Dipatuan	male_names	danao_dialect,danao_language,manobo_dialect,subanon_dialect	디파투안	地波都安	지파도안	creative_phonetic		added	Dipatuan		
+Diwa	female_names,male_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	디와	地和	지화	creative_phonetic		added	Diwa		
+Diwata	female_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	디와타	地和多	지화다	creative_phonetic		added	Diwata		
+Dumangsil	dynasty_names,lowborn,male_names	cebuano_dialect,hiligaynon_dialect,palawanic_dialect,southern_visayan_dialect,visayan_language,waray_dialect	두망실	都望失	도망실	creative_phonetic		added	Dumangsil		
+Dumangsol	dynasty_names,lowborn,male_names	cebuano_dialect,hiligaynon_dialect,palawanic_dialect,southern_visayan_dialect,visayan_language,waray_dialect	두망솔	都望率	도망률	creative_phonetic		added	Dumangsol		
+Eeya	female_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	이야	伊耶	이야	creative_phonetic		vanilla_equal			
+Einna	female_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	에이나	伊那	이나	creative_phonetic		added	Einna		
+Gamhanan	male_names	cebuano_dialect,hiligaynon_dialect,palawanic_dialect,southern_visayan_dialect,visayan_language,waray_dialect	감하난	甘漢安	감한안	phase1_to_5_retained		retained_previous	Gamhanan		
+Gihay	female_names	cebuano_dialect,hiligaynon_dialect,palawanic_dialect,southern_visayan_dialect,visayan_language,waray_dialect	기하이	吉河伊	길하이	creative_phonetic		added	Gihay		
+Giwas	female_names	formosan_language	기와스	吉和斯	길화사	creative_phonetic		added	Giwas		
+Gumamela	female_names	bikol_language,cebuano_dialect,hiligaynon_dialect,ilocano_language,kapampangan_language,palawanic_dialect,southern_visayan_dialect,tagalog_language,visayan_language,waray_dialect	구마멜라	久麻梅羅	구마매라	creative_phonetic		added	Gumamela		
+Hangaway	male_names	hiligaynon_dialect	항아와이	漢加和伊	한가화이	creative_phonetic		added	Hangaway		
+Himig	female_names,male_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	히미그	喜美克	희미극	phase1_to_5_retained		retained_previous	Himig		
+Hiraya	female_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	히라야	喜羅耶	희라야	creative_phonetic		added	Hiraya		
+Hiwaga	female_names,male_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	히와가	喜和加	희화가	phase1_to_5_retained		retained_previous	Hiwaga		
+Hiyas	female_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	히야스	喜耶斯	희야사	creative_phonetic		added	Hiyas		
+Humabon	male_names	cebuano_dialect,hiligaynon_dialect,palawanic_dialect,southern_visayan_dialect,visayan_language,waray_dialect	후마본	侯麻本	후마본	creative_phonetic		vanilla_equal			
+Idangh	male_names	formosan_language	이당	伊唐	이당	creative_phonetic		vanilla_equal			
+Igay	female_names	formosan_language	이가이	伊加伊	이가이	creative_phonetic		vanilla_equal			
+Ilid	female_names	formosan_language	일리드	伊利德	이리덕	creative_phonetic		added	Ilid		
+Illong	female_names	formosan_language	일롱	伊龍	이룡	creative_phonetic		added	Illong		
+Isagani	male_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	이사가니	伊沙加尼	이사가니	creative_phonetic		vanilla_equal			
+Joharto	male_names	danao_dialect,danao_language,manobo_dialect,subanon_dialect	조하르토	朱河勒都	주하늑도	creative_phonetic		added	Joharto		
+Juhaima	female_names	danao_dialect,danao_language,manobo_dialect,subanon_dialect	주하이마	朱海麻	주해마	creative_phonetic		added	Juhaima		
+Kaalam	male_names	cebuano_dialect,hiligaynon_dialect,palawanic_dialect,southern_visayan_dialect,visayan_language,waray_dialect	카알람	加阿覽	가아람	phase1_to_5_retained		retained_previous	Kaalam		
+Kalinaw	female_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	칼리나우	加利那宇	가리나우	creative_phonetic		added	Kalinaw		
+Kapinangan	female_names	hiligaynon_dialect	카피낭안	加比那安	가비나안	creative_phonetic		added	Kapinangan		
+Karaijo	female_names	formosan_language	카라이조	加羅伊曹	가라이조	creative_phonetic		added	Karaijo		
+Katorong	female_names	hiligaynon_dialect	카토롱	加都龍	가도룡	creative_phonetic		added	Katorong		
+Kidlat	male_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	키들랏	吉德剌	길덕랄	creative_phonetic		added	Kidlat		
+Kilash	male_names	formosan_language	킬라쉬	吉羅失	길라실	creative_phonetic		added	Kilash		
+Kiling	male_names	cebuano_dialect,hiligaynon_dialect,palawanic_dialect,southern_visayan_dialect,visayan_language,waray_dialect	킬링	吉陵	길릉	creative_phonetic		added	Kiling		
+Kinang	female_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	키낭	吉南	길남	phase1_to_5_retained		retained_previous	Kinang		
+Kintab	female_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	킨탑	金塔	김탑	creative_phonetic		added	Kintab		
+Kumala	female_names	cebuano_dialect,hiligaynon_dialect,palawanic_dialect,southern_visayan_dialect,visayan_language,waray_dialect	쿠말라	久麻羅	구마라	phase1_to_5_retained		retained_previous	Kumala		
+Laarni	female_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	라아르니	羅阿里尼	나아리니	creative_phonetic		added	Laarni		
+Ladang	female_names	formosan_language	라당	羅唐	나당	creative_phonetic		added	Ladang		
+Lakambini	female_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	라캄비니	羅甘比尼	나감비니	creative_phonetic		added	Lakambini		
+Latayan	dynasty_names,lowborn	hiligaynon_dialect	라타얀	羅多延	나다연	creative_phonetic		added	Latayan		
+Laya	female_names	bikol_language,cebuano_dialect,hiligaynon_dialect,ilocano_language,kapampangan_language,palawanic_dialect,southern_visayan_dialect,tagalog_language,visayan_language,waray_dialect	라야	羅耶	나야	phase1_to_5_retained		retained_previous	Laya		
+Ligaya	female_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	리가야	利伽耶	이가야	phase1_to_5_retained		retained_previous	Ligaya		
+Likha	female_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	리카	利加	이가	creative_phonetic		added	Likha		
+Linampas	male_names	cebuano_dialect,hiligaynon_dialect,palawanic_dialect,southern_visayan_dialect,visayan_language,waray_dialect	리남파스	利南波斯	이남파사	creative_phonetic		added	Linampas		
+Linang	female_names	danao_dialect,danao_language,manobo_dialect,subanon_dialect	리낭	利那	이나	creative_phonetic		added	Linang		
+Liwanag	female_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	리와낭	利和南	이화남	phase1_to_5_retained		retained_previous	Liwanag		
+Liway	female_names	ilocano_language	리웨이	利和伊	이화이	creative_phonetic		added	Liway		
+Liwayway	female_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	리웨이웨이	利和伊和伊	이화이화이	creative_phonetic		added	Liwayway		
+Liwlila	female_names	ilocano_language	리윌릴라	利宇利羅	이우리라	creative_phonetic		added	Liwlila		
+Lualhati	female_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	루알하티	留阿勒河帝	유아늑하제	creative_phonetic		added	Lualhati		
+Lubay	dynasty_names,lowborn,male_names	cebuano_dialect,hiligaynon_dialect,palawanic_dialect,southern_visayan_dialect,visayan_language,waray_dialect	루바이	樓拜	누배	phase1_to_5_retained		retained_previous	Lubay		
+Lumay	male_names	cebuano_dialect,hiligaynon_dialect,palawanic_dialect,southern_visayan_dialect,visayan_language,waray_dialect	루마이	樓梅	누매	phase1_to_5_retained		retained_previous	Lumay		
+Lumaya	female_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	루마야	樓麻耶	누마야	creative_phonetic		added	Lumaya		
+Lumi	female_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	루미	樓美	누미	creative_phonetic		added	Lumi		
+Luningning	female_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	루닝닝	樓寧寧	누녕녕	creative_phonetic		added	Luningning		
+Lunti	male_names	bikol_language,cebuano_dialect,hiligaynon_dialect,ilocano_language,kapampangan_language,palawanic_dialect,southern_visayan_dialect,tagalog_language,visayan_language,waray_dialect	룬티	倫帝	윤제	phase1_to_5_retained		retained_previous	Lunti		
+Luntian	male_names	bikol_language,cebuano_dialect,hiligaynon_dialect,ilocano_language,kapampangan_language,palawanic_dialect,southern_visayan_dialect,tagalog_language,visayan_language,waray_dialect	룬티안	倫帝安	윤제안	phase1_to_5_retained		retained_previous	Luntian		
+Maabtik	male_names	hiligaynon_dialect	마압틱	麻阿卜帝克	마아복제극	creative_phonetic		added	Maabtik		
+Maaram	male_names	hiligaynon_dialect	마아람	麻阿覽	마아람	creative_phonetic		vanilla_equal			
+Maaya	female_names	bikol_language,cebuano_dialect,hiligaynon_dialect,ilocano_language,kapampangan_language,palawanic_dialect,southern_visayan_dialect,tagalog_language,visayan_language,waray_dialect	마아야	麻阿耶	마아야	creative_phonetic		vanilla_equal			
+Maayo	female_names	cebuano_dialect,hiligaynon_dialect,palawanic_dialect,southern_visayan_dialect,visayan_language,waray_dialect	마아요	麻阿要	마아요	creative_phonetic		vanilla_equal			
+Mabilog	dynasty_names,lowborn	hiligaynon_dialect	마빌록	麻比祿	마비녹	creative_phonetic		added	Mabilog		
+Mabunay	dynasty_names,lowborn	hiligaynon_dialect	마부나이	麻夫乃	마부내	creative_phonetic		added	Mabunay		
+Macacuna	male_names	danao_dialect,danao_language,manobo_dialect,subanon_dialect	마카쿠나	麻加久那	마가구나	creative_phonetic		added	Macacuna		
+Macairan	dynasty_names,lowborn	hiligaynon_dialect	마카이란	麻加伊蘭	마가이란	creative_phonetic		added	Macairan		
+Madako	male_names	hiligaynon_dialect	마다코	麻多古	마다고	creative_phonetic		added	Madako		
+Madasig	male_names	hiligaynon_dialect	마다식	麻多失克	마다실극	creative_phonetic		added	Madasig		
+Magahum	dynasty_names,lowborn	hiligaynon_dialect	마가훔	麻加含	마가함	creative_phonetic		added	Magahum		
+Magbanua	dynasty_names,lowborn	hiligaynon_dialect	막바누아	麻克班奴阿	마극반노아	creative_phonetic		added	Magbanua		
+Magiting	male_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	마기팅	麻吉廷	마길정	creative_phonetic		added	Magiting		
+Magtanggol	male_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	마그탕골	麻克唐骨	마극당골	phase1_to_5_retained		retained_previous	Magtanggol		
+Mahalina	female_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	마할리나	麻河利那	마하리나	creative_phonetic		added	Mahalina		
+Maharlika	female_names,male_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	마할리카	麻河勒利加	마하늑리가	creative_phonetic		added	Maharlika		
+Mahinay	dynasty_names,lowborn	hiligaynon_dialect	마히나이	麻喜乃	마희내	creative_phonetic		added	Mahinay		
+Mahinhin	female_names	bikol_language,cebuano_dialect,hiligaynon_dialect,ilocano_language,kapampangan_language,palawanic_dialect,southern_visayan_dialect,tagalog_language,visayan_language,waray_dialect	마힌힌	麻欣欣	마흔흔	creative_phonetic		added	Mahinhin		
+Mailom	male_names	hiligaynon_dialect	마일롬	麻伊林	마이림	creative_phonetic		added	Mailom		
+Maisog	male_names	hiligaynon_dialect	마이속	麻伊束	마이속	creative_phonetic		vanilla_equal			
+Maiza	female_names	ilocano_language	마이자	麻伊子	마이자	creative_phonetic		vanilla_equal			
+Maka_alang	male_names	danao_dialect,danao_language,manobo_dialect,subanon_dialect	마카알랑	麻加 阿郞	마가 아랑	creative_phonetic		added	Maka_alang		
+Makasta	female_names	ilocano_language	마카스타	麻加斯多	마가사다	creative_phonetic		added	Makasta		
+Makiling	female_names,male_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	마킬링	麻吉靈	마길령	phase1_to_5_retained		retained_previous	Makiling		
+Makisig	male_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	마키시그	麻吉失克	마길실극	creative_phonetic		added	Makisig		
+Makusug	male_names	hiligaynon_dialect	마쿠숙	麻久束	마구속	creative_phonetic		added	Makusug		
+Malabor	dynasty_names,lowborn	hiligaynon_dialect	말라보르	麻羅保里	마라보리	creative_phonetic		added	Malabor		
+Malacaman	dynasty_names,lowborn	hiligaynon_dialect	말라카만	麻羅加滿	마라가만	creative_phonetic		added	Malacaman		
+Malaki	male_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	말라키	麻羅吉	마라길	phase1_to_5_retained		retained_previous	Malaki		
+Malambing	female_names,male_names	bikol_language,cebuano_dialect,hiligaynon_dialect,ilocano_language,kapampangan_language,palawanic_dialect,southern_visayan_dialect,tagalog_language,visayan_language,waray_dialect	말람빙	麻蘭氷	마란빙	phase1_to_5_retained		retained_previous	Malambing		
+Malapsi	male_names	hiligaynon_dialect	말랍시	麻羅卜施	마라복시	creative_phonetic		added	Malapsi		
+Malaya	female_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	말라야	麻羅耶	마라야	creative_phonetic		added	Malaya		
+Mamalu	male_names	danao_dialect,danao_language,manobo_dialect,subanon_dialect	마말루	麻麻樓	마마루	creative_phonetic		added	Mamalu		
+Maningning	female_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	마닝닝	麻寧寧	마녕녕	creative_phonetic		added	Maningning		
+Maraos	male_names	formosan_language	마라오스	麻羅午斯	마라오사	creative_phonetic		added	Maraos		
+Marikit	female_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	마리킷	麻利吉特	마리길특	creative_phonetic		added	Marikit		
+Marilag	female_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	마릴라그	麻利落	마리락	creative_phonetic		added	Marilag		
+Masadyahon	female_names	hiligaynon_dialect	마사디야혼	麻沙地耶漢	마사지야한	creative_phonetic		added	Masadyahon		
+Mataas	male_names	hiligaynon_dialect	마타아스	麻多阿斯	마다아사	creative_phonetic		added	Mataas		
+Matahom	female_names	hiligaynon_dialect	마타홈	麻多含	마다함	creative_phonetic		added	Matahom		
+Matahum	female_names	cebuano_dialect,hiligaynon_dialect,palawanic_dialect,southern_visayan_dialect,visayan_language,waray_dialect	마타훔	麻多訓	마다훈	creative_phonetic		added	Matahum		
+Matikas	male_names	bikol_language,cebuano_dialect,hiligaynon_dialect,ilocano_language,kapampangan_language,palawanic_dialect,southern_visayan_dialect,tagalog_language,visayan_language,waray_dialect	마티카스	麻帝加斯	마제가사	creative_phonetic		added	Matikas		
+Mavivo	female_names	formosan_language	마비보	麻比保	마비보	creative_phonetic		vanilla_equal			
+Mayumi	female_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	마유미	麻由美	마유미	creative_phonetic		vanilla_equal			
+Misuari	male_names	danao_dialect,danao_language,manobo_dialect,subanon_dialect	미수아리	美須阿里	미수아리	creative_phonetic		vanilla_equal			
+Muda	male_names	danao_dialect,danao_language,manobo_dialect,subanon_dialect	무다	茂多	무다	creative_phonetic		protected_shared		pahari_language	Global bare key shared outside current scope: pahari_language
+Mussah	female_names	cebuano_dialect,hiligaynon_dialect,palawanic_dialect,southern_visayan_dialect,visayan_language,waray_dialect	무사	茂沙	무사	creative_phonetic		vanilla_equal			
+Mutya	female_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	무트야	茂特耶	무특야	creative_phonetic		added	Mutya		
+Namnama	female_names	ilocano_language	남나마	南那麻	남나마	creative_phonetic		vanilla_equal			
+Nasudi	male_names	ilocano_language	나수디	那須地	나수지	creative_phonetic		added	Nasudi		
+Nene	female_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	네네	乃乃	내내	creative_phonetic		added	Nene		
+Neneng	female_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	느넹	乃寧	느넹	creative_phonetic		protected_shared		sundanese_language	Global bare key shared outside current scope: sundanese_language
+Ngiti	female_names	formosan_language	응이티	兀吉帝	올길제	creative_phonetic		added	Ngiti		
+Ningning	female_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	닝닝	寧寧	영녕	creative_phonetic		added	Ningning		
+Olaeij	female_names	formosan_language	올라이잉	烏羅伊之	오라이지	creative_phonetic		added	Olaeij		
+Omodam	male_names	hiligaynon_dialect	오모담	烏毛談	오모담	creative_phonetic		vanilla_equal			
+Owada	male_names	hiligaynon_dialect	오와다	烏和多	오화다	creative_phonetic		added	Owada		
+Pabulangan	female_names	hiligaynon_dialect	파불랑간	波夫郞安	파부랑안	creative_phonetic		added	Pabulangan		
+Pacidal	female_names	formosan_language	파치달	波施達	파시달	creative_phonetic		added	Pacidal		
+Padohinog	male_names	cebuano_dialect,hiligaynon_dialect,palawanic_dialect,southern_visayan_dialect,visayan_language,waray_dialect	파도히녹	波都喜諾	파도희낙	creative_phonetic		added	Padohinog		
+Padojinog	dynasty_names,lowborn	hiligaynon_dialect	파도지녹	波都之諾	파도지낙	creative_phonetic		added	Padojinog		
+Paelabang	male_names	formosan_language	파엘라방	波伊羅邦	파이라방	creative_phonetic		added	Paelabang		
+Paguian_Goan	female_names	danao_dialect,danao_language,manobo_dialect,subanon_dialect	파구안 고안	波吉安 古安	파길안 고안	creative_phonetic		added	Paguian_Goan		
+Paiburong	dynasty_names,lowborn,male_names	cebuano_dialect,hiligaynon_dialect,palawanic_dialect,southern_visayan_dialect,visayan_language,waray_dialect	파이부롱	巴伊夫龍	파이부룡	phase1_to_5_retained		retained_previous	Paiburong		
+Paicu	female_names	formosan_language	파이쿠	波伊久	파이구	creative_phonetic		added	Paicu		
+Pangako	female_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	팡아코	邦阿古	방아고	creative_phonetic		added	Pangako		
+Pangayam	male_names	hiligaynon_dialect	팡아얌	邦阿延	방아연	creative_phonetic		added	Pangayam		
+Paraaway	male_names	hiligaynon_dialect	파라아와이	波羅阿和伊	파라아화이	creative_phonetic		added	Paraaway		
+Paraluman	female_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	파랄루만	波羅樓滿	파라루만	creative_phonetic		added	Paraluman		
+Parang	male_names	cebuano_dialect,hiligaynon_dialect,palawanic_dialect,southern_visayan_dialect,visayan_language,waray_dialect	파랑	波郞	파랑	creative_phonetic		vanilla_equal			
+Pinagpangan	female_names	hiligaynon_dialect	피낙팡안	比那克邦安	비나극방안	creative_phonetic		added	Pinagpangan		
+Puti	dynasty_names,lowborn,male_names	cebuano_dialect,hiligaynon_dialect,palawanic_dialect,southern_visayan_dialect,visayan_language,waray_dialect	푸티	夫帝	부제	phase1_to_5_retained		retained_previous	Puti		
+Putlih	female_names	cebuano_dialect,hiligaynon_dialect,palawanic_dialect,southern_visayan_dialect,visayan_language,waray_dialect	푸틀리	夫特利	부특리	creative_phonetic		added	Putlih		
+Putri_Mampey	female_names	danao_dialect,danao_language,manobo_dialect,subanon_dialect	푸트리 맘페이	夫特利 滿倍	부특리 만배	creative_phonetic		added	Putri_Mampey		
+Rapongan	male_names	formosan_language	라퐁안	藍波安	남파안	modern_name_reference	https://kfa.kcg.gov.tw/tw/movies-content/29328fDBaade	added	Rapongan		
+Rayna	female_names	cebuano_dialect,hiligaynon_dialect,palawanic_dialect,southern_visayan_dialect,visayan_language,waray_dialect	라이나	羅伊那	나이나	phase1_to_5_retained		retained_previous	Rayna		
+Regta	female_names	ilocano_language	레그타	禮克多	예극다	creative_phonetic		added	Regta		
+Ribongsapay	female_names	hiligaynon_dialect	리봉사파이	利邦沙倍	이방사배	creative_phonetic		added	Ribongsapay		
+Sadire	male_names	ilocano_language	사디레	沙地禮	사지례	creative_phonetic		added	Sadire		
+Sahaya	female_names	cebuano_dialect,hiligaynon_dialect,palawanic_dialect,southern_visayan_dialect,visayan_language,waray_dialect	사하야	沙河耶	사하야	creative_phonetic		vanilla_equal			
+Salikula	male_names	danao_dialect,danao_language,manobo_dialect,subanon_dialect	살리쿨라	沙利久羅	사리구라	creative_phonetic		added	Salikula		
+Salipada	male_names	danao_dialect,danao_language,manobo_dialect,subanon_dialect	살리파다	沙利波多	사리파다	creative_phonetic		added	Salipada		
+Saniata	female_names	ilocano_language	사니아타	沙尼阿多	사니아다	creative_phonetic		added	Saniata		
+Saraij	male_names	formosan_language	사라이즈	沙羅伊之	사라이지	creative_phonetic		added	Saraij		
+Sarighani	female_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	사리가니	沙利加尼	사리가니	creative_phonetic		vanilla_equal			
+Siagu	male_names	cebuano_dialect,hiligaynon_dialect,palawanic_dialect,southern_visayan_dialect,visayan_language,waray_dialect	시아구	施阿久	시아구	creative_phonetic		vanilla_equal			
+Sigla	female_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	시글라	施克羅	시극라	creative_phonetic		added	Sigla		
+Silongan	male_names	cebuano_dialect,hiligaynon_dialect,palawanic_dialect,southern_visayan_dialect,visayan_language,waray_dialect	실롱안	施龍安	시룡안	phase1_to_5_retained		retained_previous	Silongan		
+Sinangtala	female_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	시낭탈라	施那多羅	시나다라	creative_phonetic		added	Sinangtala		
+Sinta	female_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	신타	辛多	신다	creative_phonetic		added	Sinta		
+Sitrina	female_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	시트리나	施特利那	시특리나	creative_phonetic		added	Sitrina		
+Sitti	female_names	danao_dialect,danao_language,manobo_dialect,subanon_dialect	시티	施帝	시티	creative_phonetic		protected_shared		lampung_language,malay_language	Global bare key shared outside current scope: lampung_language,malay_language
+Sittie	female_names	danao_dialect,danao_language,manobo_dialect,subanon_dialect	시티	施地	시지	creative_phonetic		added	Sittie		
+Solangaon	female_names	hiligaynon_dialect	솔랑가온	蘇郞阿溫	소랑아온	creative_phonetic		added	Solangaon		
+Somogod	dynasty_names,lowborn	hiligaynon_dialect	소모고	蘇毛古德	소모고덕	creative_phonetic		added	Somogod		
+Sorong	female_names,male_names	formosan_language	소롱	蘇龍	소룡	creative_phonetic		added	Sorong		
+Sudi	male_names	ilocano_language	수디	須地	수지	creative_phonetic		added	Sudi		
+Sumakwel	dynasty_names,lowborn,male_names	cebuano_dialect,hiligaynon_dialect,palawanic_dialect,southern_visayan_dialect,visayan_language,waray_dialect	수마크웰	須麻厥	수마궐	phase1_to_5_retained		retained_previous	Sumakwel		
+Sumilhig	dynasty_names,lowborn	hiligaynon_dialect	수밀힉	須密喜克	수밀희극	creative_phonetic		added	Sumilhig		
+Sumogat	dynasty_names,lowborn	hiligaynon_dialect	수모갓	須毛葛	수모갈	creative_phonetic		added	Sumogat		
+Tabunaway	male_names	danao_dialect,danao_language,manobo_dialect,subanon_dialect	타부나웨이	多夫那和伊	다부나화이	creative_phonetic		added	Tabunaway		
+Taer	male_names	ilocano_language	타에르	多伊里	다이리	creative_phonetic		added	Taer		
+Taguatal	female_names	formosan_language	타구아탈	多久阿達	다구아달	creative_phonetic		added	Taguatal		
+Tagumpay	male_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	타굼파이	多甘倍	다감배	creative_phonetic		added	Tagumpay		
+Tahas	male_names	formosan_language	타하스	多河斯	다하사	creative_phonetic		added	Tahas		
+Taiban	male_names	formosan_language	타이반	太班	태반	creative_phonetic		added	Taiban		
+Takada	female_names	formosan_language	타카다	多加多	다가다	creative_phonetic		added	Takada		
+Takalang	male_names	formosan_language	타칼랑	多加郞	다가랑	creative_phonetic		added	Takalang		
+Talna	female_names	ilocano_language	탈나	達那	달나	creative_phonetic		added	Talna		
+Talum	male_names	hiligaynon_dialect	탈룸	多林	다림	creative_phonetic		added	Talum		
+Tananyon	male_names	cebuano_dialect,hiligaynon_dialect,palawanic_dialect,southern_visayan_dialect,visayan_language,waray_dialect	타나뇬	多那年	다나년	creative_phonetic		added	Tananyon		
+Tanayon	female_names	hiligaynon_dialect	타나욘	多那延	다나연	creative_phonetic		added	Tanayon		
+Tanyag	male_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	타냐그	多尼岳	다니악	creative_phonetic		added	Tanyag		
+Taraki	male_names	ilocano_language	타라키	多羅吉	다라길	creative_phonetic		added	Taraki		
+Tegunuko	male_names	hiligaynon_dialect	테구누코	帝久奴古	제구노고	creative_phonetic		added	Tegunuko		
+Tidulay	male_names	danao_dialect,danao_language,manobo_dialect,subanon_dialect	티둘라이	帝都來	제도래	creative_phonetic		added	Tidulay		
+Tiyaga	female_names	bikol_language,cebuano_dialect,hiligaynon_dialect,ilocano_language,kapampangan_language,palawanic_dialect,southern_visayan_dialect,tagalog_language,visayan_language,waray_dialect	티야가	帝耶加	제야가	phase1_to_5_retained		retained_previous	Tiyaga		
+Tonghili	female_names	formosan_language	통힐리	通喜利	통희리	creative_phonetic		added	Tonghili		
+Tonghiti	female_names	formosan_language	통히티	通喜帝	통희제	creative_phonetic		added	Tonghiti		
+Ulan	female_names,male_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	울란	宇蘭	울란	phase1_to_5_retained		restored_shared		kipchak_language	Global bare key shared outside current scope: kipchak_language
+Una	female_names	bikol_language,cebuano_dialect,hiligaynon_dialect,ilocano_language,kapampangan_language,palawanic_dialect,southern_visayan_dialect,tagalog_language,visayan_language,waray_dialect	우나	宇那	우나	creative_phonetic		vanilla_equal			
+Uyongu	male_names	formosan_language	우용우	宇龍宇	우룡우	creative_phonetic		added	Uyongu		
+Wa_li_ssu	male_names	formosan_language	왈리쑤	和利斯	화리사	creative_phonetic		added	Wa_li_ssu		
+Walis	male_names	formosan_language	왈리스	瓦歷斯	와력사	modern_name_reference	https://www.tlm.taichung.gov.tw/tour/Details.aspx?Parser=13%2C8%2C85%2C95%2C%2C%2C56	added	Walis		
+Yu_kan	male_names	formosan_language	유간	由干	유간	creative_phonetic		vanilla_equal			
+Yumi	female_names	bikol_language,ilocano_language,kapampangan_language,tagalog_language	유미	由美	유미	creative_phonetic		protected_shared		japanese_language,korean_language	Global bare key shared outside current scope: japanese_language,korean_language
+Yungai	female_names	formosan_language	융아이	融加伊	융가이	creative_phonetic		added	Yungai		
+name_hari	male_names	bikol_language,cebuano_dialect,hiligaynon_dialect,ilocano_language,kapampangan_language,palawanic_dialect,southern_visayan_dialect,tagalog_language,visayan_language,waray_dialect	하리	河利	하리	creative_phonetic		vanilla_equal		kashmiri_language,north_dravidian_language,pahari_language,punjabi_language,sanskrit_language	Shared base key preserved; targeted language suffix only if needed
+name_pelin	male_names	formosan_language	펠린	貝林	패림	modern_name_reference	https://www.ly.gov.tw/Pages/List.aspx?nodeid=700	added	name_pelin.formosan_language	sanskrit_language	Shared base key preserved; targeted language suffix only if needed

@@ -119,3 +119,9 @@ Windows에서 저장소를 복제한 뒤 저장소 폴더의 PowerShell에서 `.
 원본 생성 목록 106개(남성 63, 여성 15, 마오리 가문 28)와 역사 인물/가문 및 변형 38개를 대조했다. 개인명 78개는 게임의 태평양 언어 66개에서 공용한다. 신규 71개, 기존 영어·쿠르드어 공유 override 2개 복원, 순증 69개. 산스크리트어 공유 Turi도 유지한다. 전체 인명 2,975개(일반 1,249, 동적 1,525, 가문 201), 지명 661개 포함 3,636개. 기존 세이브의 대상 언어 인물 128명 중 124명 개인명에 override가 대응하고, 나머지 4명은 동일 표기 또는 보호 키이다. 신규 인물도 같은 키 사용 시 적용될 것으로 예상되나 실제 게임 검증은 남아 있다. 원본 생성 목록 및 세이브는 변경하지 않았다.
 
 [5차 보고서](docs/pacific_names_2026-12-12.md) · [전수 대조표](data/pacific_names_audit.tsv) · [변경 내역](data/pacific_names_revision.tsv) · [세이브 키 집계](data/pacific_names_save_coverage.tsv).
+
+## 2026-12-12 고려식 인명 6차 — 대만·필리핀
+
+대만·필리핀 15개 언어/방언, 41개 문화 정의의 전체 생성 목록(고유 키 248개)을 검토했다. 신규 169개, 기존 36개 유지, 바닐라 동일 35개, 공유 키 보호 5개 및 기존 공유 키 복원 3개. Alon·Datu·Ulan의 전역 override를 제거하고 Anang은 원본 로컬라이제이션 부재로 유지했다. name_pelin.formosan_language만 별도 지정하여 공용 기본 키는 보존한다. 현재 세이브 대상 인물 31명 중 21명 개인명에 override가 대응하고, 2명은 바닐라 동일, 8명은 공유 키 보호/복원 대상이다. 인명 3,141개(일반 1,414, 동적 1,526, 가문 201), 지명 661개 포함 총 3,802개. 지명, 가문 파일, 설치 스크립트와 원본 세이브는 변경하지 않았다. 역사적 기록과 창작 음차를 구분하며 실제 게임 적용은 미검증이다.
+
+[6차 보고서](docs/taiwan_philippines_names_2026-12-12.md) · [전체 생성 목록 감사표](data/taiwan_philippines_names_audit.tsv) · [변경 내역](data/taiwan_philippines_names_revision.tsv) · [공유 키](data/taiwan_philippines_shared_keys.tsv) · [세이브 집계](data/taiwan_philippines_save_coverage.tsv).

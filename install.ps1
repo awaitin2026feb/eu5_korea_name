@@ -23,7 +23,7 @@ foreach ($relative in $relativePaths) {
     $count = 0
     foreach ($line in ($lines | Select-Object -Skip 1)) {
         if (!$line.Trim() -or $line.TrimStart().StartsWith('#')) { continue }
-        if ($line -cnotmatch '^ +([A-Za-z0-9_.-]+):\s+"(?:[^"\\]|\\.)+"\s*(?:#.*)?$') { throw "Invalid localization in $($relative): $line" }
+        if ($line -cnotmatch '^ +([A-Za-z0-9_.''-]+):\s+"(?:[^"\\]|\\.)+"\s*(?:#.*)?$') { throw "Invalid localization in $($relative): $line" }
         $key = $Matches[1]
         if ($relative -eq $relativePaths[0] -and $key -cnotmatch '^[a-z0-9_]+\.korean_language$') { throw "Invalid location key: $key" }
         if (!$keys.Add($key)) { throw "Duplicate key: $key" }

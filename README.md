@@ -155,3 +155,7 @@ Windows에서 저장소를 복제한 뒤 저장소 폴더의 PowerShell에서 `.
 ## 2026-12-12 고려식 인명 10차 — 아메리카·호주·시베리아·뉴기니
 
 203개 언어/방언 및 연결 문화 934개(실제 점령 문화 수가 아님), 고유 생성 풀 4,066개와 역사 인물의 풀 밖 개인명 35개 포함 총 4,101개 검토. 신규 3178개(그중 제공 원본 인명 번역에 없던 키 439개), 기존 override 보존. 처리 상태 {"add":3178,"same":428,"protect":337,"existing_protected":140,"existing":11,"missing":7}. 인명 14014개(일반 7505, 동적 6292, 가문 217), 지명 661개 포함 14675개. 이전 세이브 분석의 지역 범위 기준으로 선별했으며 지점별 문화 분포 재해독은 하지 않았다. 신규 표기는 창작 근사 음차이고 게임 적용 및 미정의 키 조회는 미검증. [10차 보고서](docs/american_pacific_names_2026-12-12.md) · [전체 감사표](data/american_pacific_names_audit.tsv) · [변경 내역](data/american_pacific_names_revision.tsv) · [문화권 범위](data/american_pacific_names_scope.tsv) · [공유 키](data/american_pacific_names_shared_keys.tsv) · [역사 인물](data/american_pacific_names_history.tsv) · [세이브 집계](data/american_pacific_names_save_coverage.tsv).
+
+## 2026-12-12 Phase 11-A — 정적 통합 감사
+
+제공 원본 인명 56,648개, 언어/방언 640개, 목표 366개 및 역사 인물/가문 참조를 최신 모드와 다시 대조. 신규 41개(가문 전용 생성 풀 35개 포함), 기존 키 3개 수정. 인명 14055개 + 지명 661개 = 14716개. BOM·문법·모드 중복 PASS; 한국어 및 지정 유럽계 생성 풀 직접 영향 추정 0건. 전체 설치판 바닐라 충돌·신규 키 조회·인게임 검증 미완료. [11-A 감사 보고서](docs/phase11_static_audit_2026-12-12.md) · [수정 내역](data/phase11_revision.tsv) · [이름 풀 대조](data/phase11_pool_coverage.tsv) · [예외](data/phase11_pool_exceptions.tsv) · [인게임 시험 명세](data/phase11_runtime_test_cases.tsv).

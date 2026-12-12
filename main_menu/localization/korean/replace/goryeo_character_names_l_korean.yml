@@ -1313,7 +1313,7 @@
  iwayama: "암산" # 岩山
  katou_surname: "가등" # 加藤
  kimura: "목촌" # 木村
- kinomoto: "목본" # 木本
+ kinomoto: "목지본" # 木之本
  kinoshita: "목하" # 木下
  kiyama: "목산" # 木山
  kobayashi: "소림" # 小林
@@ -3528,7 +3528,7 @@
  Hiav: "회아오" # 回阿烏
  Hijam: "회잠" # 回箴
  Hka: "가" # 加
- Hkan_Hpa: "간파" # 干巴
+ Hkan_Hpa: "가법" # 可法
  Hkrap: "괴락" # 槐洛
  Hkuntang: "군당" # 君唐
  Hkying: "침" # 沈
@@ -7514,3 +7514,44 @@
  Zzana: "자나" # 子那
  owenisham: "오왜니사음" # 烏倭尼沙音
  wakcexina: "악체시나" # 岳體施那
+
+ # Phase 11-A: source audit corrections and dynasty-specific pools
+ Hso_Hkan_Hpa: "사가법" # 思可法
+ Hso_Pem_Hpa: "사평법" # 思平法
+ Hso_Wan_Hpa: "사완법" # 思完法
+ Hso_Sung_Hpa: "사숭법" # 思崇法
+ Hso_Hom_Hpa: "사홍법" # 思弘法
+ Hso_Yep_Hpa: "사엽법" # 思葉法
+ Hso_Hung_Hpa: "사흥법" # 思興法
+ Hso_Wat_Hpa: "사와특법" # 思瓦特法
+ Hso_Wai_Hpa: "사화이법" # 思和伊法
+ Hso_Kem_Hpa: "사검법" # 思劍法
+ Hso_Pan_Hpa: "사반법" # 思潘法
+ Hso_Pek_Hpa: "사백법" # 思伯法
+ Hso_Paw_Hpa: "사파우법" # 思波宇法
+ Hso_Peng_Hpa: "사팽법" # 思彭法
+ Hso_Saw_Hpa: "사사우법" # 思沙宇法
+ Hso_Um_Hpa: "사음법" # 思音法
+ Hso_Hat_Hpa: "사합특법" # 思合特法
+ Hso_Kat_Hpa: "사가특법" # 思加特法
+ Hso_Htam_Hpa: "사탐법" # 思耽法
+ Hso_Mawk_Hpa: "사마욱법" # 思麻旭法
+ Hso_Sum_Hpa: "사순법" # 思順法
+ Hso_Sam_Hpa: "사삼법" # 思三法
+ Hso_Rit_Hpa: "사리특법" # 思利特法
+ Hso_Hsawng_Hpa: "사상법" # 思祥法
+ Hso_Han_Hpa: "사한법" # 思韓法
+ Hso_Naw_Hpa: "사나우법" # 思那宇法
+ Hso_Kan_Hpa: "사간법" # 思干法
+ Hso_Hkai_Hpa: "사개법" # 思開法
+ Hso_Long_Hpa: "사륜발" # 思倫發
+ Hso_Hsi_Hpa: "사서법" # 思西法
+ Hso_Ngan_Hpa: "사안법" # 思顏法
+ Hso_Kawn_hpa: "사가운법" # 思加雲法
+ Hso_Ka_Hpa: "사가법" # 思加法
+ Hso_Kyem_Hpa: "사겸법" # 思謙法
+ Hso_Hsen_Hpa: "사선법" # 思先法
+ Atahualpa: "아다화팔파" # 阿多和八波
+ Huascar: "화사갈" # 和沙葛
+ Tapa: "타파" # 他波
+ Lach'n: "나극언" # 羅克言

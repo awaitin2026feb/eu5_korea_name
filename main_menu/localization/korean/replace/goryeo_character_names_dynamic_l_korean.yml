@@ -6295,3 +6295,6 @@
  name_lu.kachinic_language: "루" # 樓
  name_tashi.kachinic_language: "찰서" # 扎西
  name_tashi.tibetan_language: "찰서" # 扎西
+
+ # Phase 11-A: source audit corrections and dynasty-specific pools
+ name_bahadur.mongolian_language: "팔도아" # 八都兒

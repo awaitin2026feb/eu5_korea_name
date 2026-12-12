@@ -1,0 +1,103 @@
+﻿dynasty_id	language	role	pool_key	status	estimated_output	note
+shishman_dynasty	kipchak_language	male_names	name_john.name_stephen	vanilla	요한스테판	가문 전용 목록; 서구/종교 공용은 원문 유지
+shishman_dynasty	kipchak_language	male_names	name_joseph	vanilla	유수프	가문 전용 목록; 서구/종교 공용은 원문 유지
+shishman_dynasty	kipchak_language	male_names	name_louis	vanilla	루이	가문 전용 목록; 서구/종교 공용은 원문 유지
+shishman_dynasty	kipchak_language	male_names	name_michael	vanilla	미하엘	가문 전용 목록; 서구/종교 공용은 원문 유지
+shishman_dynasty	kipchak_language	male_names	name_shishman	vanilla	시슈만	가문 전용 목록; 서구/종교 공용은 원문 유지
+shishman_dynasty	kipchak_language	female_names	name_keratsa	vanilla	케라차	가문 전용 목록; 서구/종교 공용은 원문 유지
+terter_dynasty	kipchak_language	male_names	name_george	vanilla	조지	가문 전용 목록; 서구/종교 공용은 원문 유지
+terter_dynasty	kipchak_language	male_names	name_john	vanilla	요한	가문 전용 목록; 서구/종교 공용은 원문 유지
+terter_dynasty	kipchak_language	male_names	name_theodore.name_svyatoslav	vanilla	테오도어스뱌토슬라프	가문 전용 목록; 서구/종교 공용은 원문 유지
+terter_dynasty	kipchak_language	female_names	name_anna	vanilla	애나	가문 전용 목록; 서구/종교 공용은 원문 유지
+terter_dynasty	kipchak_language	female_names	name_helen	vanilla	헬렌	가문 전용 목록; 서구/종교 공용은 원문 유지
+yamato_dynasty	japanese_language	male_names	name_shirakabe	all_override	백벽	가문 전용 목록; 서구/종교 공용은 원문 유지
+yamato_dynasty	japanese_language	male_names	name_yamabe	all_override	산부	가문 전용 목록; 서구/종교 공용은 원문 유지
+yamato_dynasty	japanese_language	male_names	name_ate	all_override	안전	가문 전용 목록; 서구/종교 공용은 원문 유지
+yamato_dynasty	japanese_language	male_names	name_kamino	all_override	신야	가문 전용 목록; 서구/종교 공용은 원문 유지
+yamato_dynasty	japanese_language	male_names	name_ootomo	all_override	대우	가문 전용 목록; 서구/종교 공용은 원문 유지
+yamato_dynasty	japanese_language	male_names	name_michiyasu	all_override	도강	가문 전용 목록; 서구/종교 공용은 원문 유지
+yamato_dynasty	japanese_language	male_names	name_korehito	all_override	유인	가문 전용 목록; 서구/종교 공용은 원문 유지
+yamato_dynasty	japanese_language	male_names	name_sadaakira	all_override	정명	가문 전용 목록; 서구/종교 공용은 원문 유지
+yamato_dynasty	japanese_language	male_names	name_tokiyasu	all_override	시강	가문 전용 목록; 서구/종교 공용은 원문 유지
+yamato_dynasty	japanese_language	male_names	name_sadami	all_override	정성	가문 전용 목록; 서구/종교 공용은 원문 유지
+yamato_dynasty	japanese_language	male_names	name_atsuhito	all_override	돈인	가문 전용 목록; 서구/종교 공용은 원문 유지
+yamato_dynasty	japanese_language	male_names	name_yutaakira	all_override	관명	가문 전용 목록; 서구/종교 공용은 원문 유지
+yamato_dynasty	japanese_language	male_names	name_nariakira	all_override	성명	가문 전용 목록; 서구/종교 공용은 원문 유지
+yamato_dynasty	japanese_language	male_names	name_norihira	all_override	헌평	가문 전용 목록; 서구/종교 공용은 원문 유지
+yamato_dynasty	japanese_language	male_names	name_morihira	all_override	수평	가문 전용 목록; 서구/종교 공용은 원문 유지
+yamato_dynasty	japanese_language	male_names	name_kanehito	all_override	회인	가문 전용 목록; 서구/종교 공용은 원문 유지
+yamato_dynasty	japanese_language	male_names	name_okisada	all_override	거정	가문 전용 목록; 서구/종교 공용은 원문 유지
+yamato_dynasty	japanese_language	male_names	name_atsuhira	all_override	돈성	가문 전용 목록; 서구/종교 공용은 원문 유지
+yamato_dynasty	japanese_language	male_names	name_atsunaga	all_override	돈량	가문 전용 목록; 서구/종교 공용은 원문 유지
+yamato_dynasty	japanese_language	male_names	name_chikahito	all_override	친인	가문 전용 목록; 서구/종교 공용은 원문 유지
+yamato_dynasty	japanese_language	male_names	name_takahito	all_override	존인	가문 전용 목록; 서구/종교 공용은 원문 유지
+yamato_dynasty	japanese_language	male_names	name_sadahito	all_override	정인	가문 전용 목록; 서구/종교 공용은 원문 유지
+yamato_dynasty	japanese_language	male_names	name_taruhito	all_override	선인	가문 전용 목록; 서구/종교 공용은 원문 유지
+yamato_dynasty	japanese_language	male_names	name_munehito	all_override	종인	가문 전용 목록; 서구/종교 공용은 원문 유지
+yamato_dynasty	japanese_language	male_names	name_akihito	all_override	현인	가문 전용 목록; 서구/종교 공용은 원문 유지
+yamato_dynasty	japanese_language	male_names	name_narihito	all_override	체인	가문 전용 목록; 서구/종교 공용은 원문 유지
+yamato_dynasty	japanese_language	male_names	name_masahito	all_override	아인	가문 전용 목록; 서구/종교 공용은 원문 유지
+yamato_dynasty	japanese_language	male_names	name_morihito	all_override	수인	가문 전용 목록; 서구/종교 공용은 원문 유지
+yamato_dynasty	japanese_language	male_names	name_nobuhito	all_override	순인	가문 전용 목록; 서구/종교 공용은 원문 유지
+yamato_dynasty	japanese_language	male_names	name_norihito	all_override	헌인	가문 전용 목록; 서구/종교 공용은 원문 유지
+yamato_dynasty	japanese_language	male_names	name_tokihito	all_override	언인	가문 전용 목록; 서구/종교 공용은 원문 유지
+yamato_dynasty	japanese_language	male_names	name_takahira	all_override	존성	가문 전용 목록; 서구/종교 공용은 원문 유지
+yamato_dynasty	japanese_language	male_names	name_tamehito	all_override	위인	가문 전용 목록; 서구/종교 공용은 원문 유지
+yamato_dynasty	japanese_language	male_names	name_morinari	all_override	수성	가문 전용 목록; 서구/종교 공용은 원문 유지
+yamato_dynasty	japanese_language	male_names	name_kanenari	all_override	회성	가문 전용 목록; 서구/종교 공용은 원문 유지
+yamato_dynasty	japanese_language	male_names	name_morisada	all_override	수정	가문 전용 목록; 서구/종교 공용은 원문 유지
+yamato_dynasty	japanese_language	male_names	name_toyohito	all_override	무인	가문 전용 목록; 서구/종교 공용은 원문 유지
+yamato_dynasty	japanese_language	male_names	name_mitsuhito	all_override	수인	가문 전용 목록; 서구/종교 공용은 원문 유지
+yamato_dynasty	japanese_language	male_names	name_kunihito	all_override	방인	가문 전용 목록; 서구/종교 공용은 원문 유지
+yamato_dynasty	japanese_language	male_names	name_hisahito	all_override	구인	가문 전용 목록; 서구/종교 공용은 원문 유지
+yamato_dynasty	japanese_language	male_names	name_tsunehito	all_override	항인	가문 전용 목록; 서구/종교 공용은 원문 유지
+yamato_dynasty	japanese_language	male_names	name_yohito	all_override	세인	가문 전용 목록; 서구/종교 공용은 원문 유지
+yamato_dynasty	japanese_language	male_names	name_hirohito	all_override	희인	가문 전용 목록; 서구/종교 공용은 원문 유지
+yamato_dynasty	japanese_language	male_names	name_tanehito	all_override	윤인	가문 전용 목록; 서구/종교 공용은 원문 유지
+yamato_dynasty	japanese_language	male_names	name_kuniharu	all_override	방치	가문 전용 목록; 서구/종교 공용은 원문 유지
+yamato_dynasty	japanese_language	male_names	name_tomihito	all_override	부인	가문 전용 목록; 서구/종교 공용은 원문 유지
+yamato_dynasty	japanese_language	male_names	name_takaharu	all_override	존치	가문 전용 목록; 서구/종교 공용은 원문 유지
+yamato_dynasty	japanese_language	male_names	name_noriyoshi	all_override	의량	가문 전용 목록; 서구/종교 공용은 원문 유지
+yamato_dynasty	japanese_language	male_names	name_kazuhito	all_override	양인	가문 전용 목록; 서구/종교 공용은 원문 유지
+yamato_dynasty	japanese_language	male_names	name_yutahito	all_override	풍인	가문 전용 목록; 서구/종교 공용은 원문 유지
+yamato_dynasty	japanese_language	male_names	name_okihito	all_override	흥인	가문 전용 목록; 서구/종교 공용은 원문 유지
+yamato_dynasty	japanese_language	male_names	name_nariyoshi	all_override	성량	가문 전용 목록; 서구/종교 공용은 원문 유지
+yamato_dynasty	japanese_language	male_names	name_tsuneyoshi	all_override	항량	가문 전용 목록; 서구/종교 공용은 원문 유지
+yamato_dynasty	japanese_language	male_names	name_muneyoshi	all_override	종량	가문 전용 목록; 서구/종교 공용은 원문 유지
+yamato_dynasty	japanese_language	male_names	name_kaneyoshi	all_override	회량	가문 전용 목록; 서구/종교 공용은 원문 유지
+yamato_dynasty	japanese_language	male_names	name_sadazumi	all_override	정순	가문 전용 목록; 서구/종교 공용은 원문 유지
+hso_dynasty	dai_dialect	male_names	Hso_Hkan_Hpa	all_override	사가법	Phase 11-A 보완
+hso_dynasty	dai_dialect	male_names	Hso_Pem_Hpa	all_override	사평법	Phase 11-A 보완
+hso_dynasty	dai_dialect	male_names	Hso_Wan_Hpa	all_override	사완법	Phase 11-A 보완
+hso_dynasty	dai_dialect	male_names	Hso_Sung_Hpa	all_override	사숭법	Phase 11-A 보완
+hso_dynasty	dai_dialect	male_names	Hso_Hom_Hpa	all_override	사홍법	Phase 11-A 보완
+hso_dynasty	dai_dialect	male_names	Hso_Yep_Hpa	all_override	사엽법	Phase 11-A 보완
+hso_dynasty	dai_dialect	male_names	Hso_Hung_Hpa	all_override	사흥법	Phase 11-A 보완
+hso_dynasty	dai_dialect	male_names	Hso_Wat_Hpa	all_override	사와특법	Phase 11-A 보완
+hso_dynasty	dai_dialect	male_names	Hso_Wai_Hpa	all_override	사화이법	Phase 11-A 보완
+hso_dynasty	dai_dialect	male_names	Hso_Kem_Hpa	all_override	사검법	Phase 11-A 보완
+hso_dynasty	dai_dialect	male_names	Hso_Pan_Hpa	all_override	사반법	Phase 11-A 보완
+hso_dynasty	dai_dialect	male_names	Hso_Pek_Hpa	all_override	사백법	Phase 11-A 보완
+hso_dynasty	dai_dialect	male_names	Hso_Paw_Hpa	all_override	사파우법	Phase 11-A 보완
+hso_dynasty	dai_dialect	male_names	Hso_Peng_Hpa	all_override	사팽법	Phase 11-A 보완
+hso_dynasty	dai_dialect	male_names	Hso_Saw_Hpa	all_override	사사우법	Phase 11-A 보완
+hso_dynasty	dai_dialect	male_names	Hso_Um_Hpa	all_override	사음법	Phase 11-A 보완
+hso_dynasty	dai_dialect	male_names	Hso_Hat_Hpa	all_override	사합특법	Phase 11-A 보완
+hso_dynasty	dai_dialect	male_names	Hso_Kat_Hpa	all_override	사가특법	Phase 11-A 보완
+hso_dynasty	dai_dialect	male_names	Hso_Htam_Hpa	all_override	사탐법	Phase 11-A 보완
+hso_dynasty	dai_dialect	male_names	Hso_Mawk_Hpa	all_override	사마욱법	Phase 11-A 보완
+hso_dynasty	dai_dialect	male_names	Hso_Sum_Hpa	all_override	사순법	Phase 11-A 보완
+hso_dynasty	dai_dialect	male_names	Hso_Sam_Hpa	all_override	사삼법	Phase 11-A 보완
+hso_dynasty	dai_dialect	male_names	Hso_Rit_Hpa	all_override	사리특법	Phase 11-A 보완
+hso_dynasty	dai_dialect	male_names	Hso_Hsawng_Hpa	all_override	사상법	Phase 11-A 보완
+hso_dynasty	dai_dialect	male_names	Hso_Han_Hpa	all_override	사한법	Phase 11-A 보완
+hso_dynasty	dai_dialect	male_names	Hso_Naw_Hpa	all_override	사나우법	Phase 11-A 보완
+hso_dynasty	dai_dialect	male_names	Hso_Kan_Hpa	all_override	사간법	Phase 11-A 보완
+hso_dynasty	dai_dialect	male_names	Hso_Hkai_Hpa	all_override	사개법	Phase 11-A 보완
+hso_dynasty	dai_dialect	male_names	Hso_Long_Hpa	all_override	사륜발	Phase 11-A 보완
+hso_dynasty	dai_dialect	male_names	Hso_Hsi_Hpa	all_override	사서법	Phase 11-A 보완
+hso_dynasty	dai_dialect	male_names	Hso_Ngan_Hpa	all_override	사안법	Phase 11-A 보완
+hso_dynasty	dai_dialect	male_names	Hso_Kawn_hpa	all_override	사가운법	Phase 11-A 보완
+hso_dynasty	dai_dialect	male_names	Hso_Ka_Hpa	all_override	사가법	Phase 11-A 보완
+hso_dynasty	dai_dialect	male_names	Hso_Kyem_Hpa	all_override	사겸법	Phase 11-A 보완
+hso_dynasty	dai_dialect	male_names	Hso_Hsen_Hpa	all_override	사선법	Phase 11-A 보완

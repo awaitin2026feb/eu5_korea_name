@@ -147,7 +147,7 @@
  sagara_dynasty: "상량" # 相良
  sahara_dynasty: "좌원" # 佐原
  saitou_dynasty: "재등" # 斎藤
- sasaki_dynasty: "좌좌목" # 佐々木
+ sasaki_dynasty: "좌좌목" # 佐佐木
  satake_dynasty: "좌죽" # 佐竹
  satomi_dynasty: "이견" # 里見
  seiwa_genji_dynasty: "원" # 源
@@ -222,3 +222,6 @@
  Yarramundi: "야라면다" # 耶羅綿多
  Yindi: "인다" # 仁多
  Yookun: "유군" # 由君
+
+ # Phase 11-A: source audit corrections and dynasty-specific pools
+ hso_dynasty: "사" # 思

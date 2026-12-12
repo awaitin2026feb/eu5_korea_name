@@ -1,0 +1,45 @@
+﻿key	old	new	hanja	action	reason
+kinomoto	목본	목지본	木之本	revise	원본 한·일 로컬라이제이션 주석 木之本 우선; 일본어 출력 木本과 불일치하므로 선택 기록
+sasaki_dynasty	좌좌목	좌좌목	佐佐木	revise	반복 문자 々 정규화; 표시값 유지
+Hkan_Hpa	간파	가법	可法	revise	역사 인물 Hso Hkan Hpa = 思可法; 가문 키와 분리된 개인명
+hso_dynasty	쇼	사	思	add	사료의 思可法/思倫發 등 Hso 계열 한자 음차; 게임 가문명으로 채택
+Hso_Hkan_Hpa	쏘 칸 파	사가법	思可法	add	사료 표기 확인; 이름 조합 시험 필요
+Hso_Pem_Hpa	쏘 펨 파	사평법	思平法	add	Hso 가문 전용 원본 생성 풀; 창작 음차
+Hso_Wan_Hpa	쏘 완 파	사완법	思完法	add	Hso 가문 전용 원본 생성 풀; 창작 음차
+Hso_Sung_Hpa	쏘 숭 파	사숭법	思崇法	add	Hso 가문 전용 원본 생성 풀; 창작 음차
+Hso_Hom_Hpa	쏘 홈 파	사홍법	思弘法	add	Hso 가문 전용 원본 생성 풀; 창작 음차
+Hso_Yep_Hpa	쏘 옙 파	사엽법	思葉法	add	Hso 가문 전용 원본 생성 풀; 창작 음차
+Hso_Hung_Hpa	쏘 훙 파	사흥법	思興法	add	Hso 가문 전용 원본 생성 풀; 창작 음차
+Hso_Wat_Hpa	쏘 왓 파	사와특법	思瓦特法	add	Hso 가문 전용 원본 생성 풀; 창작 음차
+Hso_Wai_Hpa	쏘 와이 파	사화이법	思和伊法	add	Hso 가문 전용 원본 생성 풀; 창작 음차
+Hso_Kem_Hpa	쏘 켐 파	사검법	思劍法	add	Hso 가문 전용 원본 생성 풀; 창작 음차
+Hso_Pan_Hpa	쏘 판 파	사반법	思潘法	add	Hso 가문 전용 원본 생성 풀; 창작 음차
+Hso_Pek_Hpa	쏘 펙 파	사백법	思伯法	add	Hso 가문 전용 원본 생성 풀; 창작 음차
+Hso_Paw_Hpa	쏘 파우 파	사파우법	思波宇法	add	Hso 가문 전용 원본 생성 풀; 창작 음차
+Hso_Peng_Hpa	쏘 펭 파	사팽법	思彭法	add	Hso 가문 전용 원본 생성 풀; 창작 음차
+Hso_Saw_Hpa	쏘 사우 파	사사우법	思沙宇法	add	Hso 가문 전용 원본 생성 풀; 창작 음차
+Hso_Um_Hpa	쏘 움 파	사음법	思音法	add	Hso 가문 전용 원본 생성 풀; 창작 음차
+Hso_Hat_Hpa	쏘 핫 파	사합특법	思合特法	add	Hso 가문 전용 원본 생성 풀; 창작 음차
+Hso_Kat_Hpa	쏘 캇 파	사가특법	思加特法	add	Hso 가문 전용 원본 생성 풀; 창작 음차
+Hso_Htam_Hpa	쏘 탐 파	사탐법	思耽法	add	Hso 가문 전용 원본 생성 풀; 창작 음차
+Hso_Mawk_Hpa	쏘 마욱 파	사마욱법	思麻旭法	add	Hso 가문 전용 원본 생성 풀; 창작 음차
+Hso_Sum_Hpa	쏘 숨 파	사순법	思順法	add	Hso 가문 전용 원본 생성 풀; 창작 음차
+Hso_Sam_Hpa	쏘 삼 파	사삼법	思三法	add	Hso 가문 전용 원본 생성 풀; 창작 음차
+Hso_Rit_Hpa	쏘 릿 파	사리특법	思利特法	add	Hso 가문 전용 원본 생성 풀; 창작 음차
+Hso_Hsawng_Hpa	쏘 싸웅 파	사상법	思祥法	add	Hso 가문 전용 원본 생성 풀; 창작 음차
+Hso_Han_Hpa	쏘 한 파	사한법	思韓法	add	Hso 가문 전용 원본 생성 풀; 창작 음차
+Hso_Naw_Hpa	쏘 나우 파	사나우법	思那宇法	add	Hso 가문 전용 원본 생성 풀; 창작 음차
+Hso_Kan_Hpa	쏘 칸 파	사간법	思干法	add	Hso 가문 전용 원본 생성 풀; 창작 음차
+Hso_Hkai_Hpa	쏘 카이 파	사개법	思開法	add	Hso 가문 전용 원본 생성 풀; 창작 음차
+Hso_Long_Hpa	쏘 롱 파	사륜발	思倫發	add	사료 표기 확인; 이름 조합 시험 필요
+Hso_Hsi_Hpa	쏘 씨 파	사서법	思西法	add	Hso 가문 전용 원본 생성 풀; 창작 음차
+Hso_Ngan_Hpa	쏘 응안 파	사안법	思顏法	add	Hso 가문 전용 원본 생성 풀; 창작 음차
+Hso_Kawn_hpa	쏘 카운 파	사가운법	思加雲法	add	Hso 가문 전용 원본 생성 풀; 창작 음차
+Hso_Ka_Hpa	쏘 카 파	사가법	思加法	add	Hso 가문 전용 원본 생성 풀; 창작 음차
+Hso_Kyem_Hpa	쏘 쳄 파	사겸법	思謙法	add	Hso 가문 전용 원본 생성 풀; 창작 음차
+Hso_Hsen_Hpa	쏘 쎈 파	사선법	思先法	add	Hso 가문 전용 원본 생성 풀; 창작 음차
+Atahualpa	아타우알파	아다화팔파	阿多和八波	add	이전 Phase 10 수동 후보; 비대상 케추아 공용 원주민 문화에도 적용
+Huascar	우아스카르	화사갈	和沙葛	add	이전 Phase 10 수동 후보; 비대상 케추아 공용 원주민 문화에도 적용
+Tapa		타파	他波	add	원본 생성 풀 키; 제공 인명 번역 부재; 아니시나베·우루 공용 원주민 키
+Lach'n	라크언	나극언	羅克言	add	원본 인명 YML에 실제 존재하는 아포스트로피 키; 창작 음차
+name_bahadur.mongolian_language		팔도아	八都兒	add	몽골 공용 접미 이름형; 다른 문화권 기본 키 보호; Baba.name_bahadur 시험

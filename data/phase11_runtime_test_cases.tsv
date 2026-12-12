@@ -1,0 +1,34 @@
+﻿type	language	source_key	vanilla_estimate	selected_mod_or_vanilla_key	expected_components	static_status	runtime_assertion
+existing	japanese_language	name_nobunaga	노부나가	name_nobunaga	신장	all_override	게임 실제 키 조회 및 출력 대조
+future	japanese_language	Toshikatsu	토시카츠	Toshikatsu	이승	all_override	게임 실제 키 조회 및 출력 대조
+future	japanese_language	kinomoto	키노모토	kinomoto	목지본	all_override	게임 실제 키 조회 및 출력 대조
+future	jurchen_language	name_dodo	도도	name_dodo.jurchen_language	다탁	all_override	게임 실제 키 조회 및 출력 대조
+future	ainu_language	Kamui	카무이	Kamui	가무이	all_override	게임 실제 키 조회 및 출력 대조
+future	mongolian_language	Temujin	테무진	Temujin	철목진	all_override	게임 실제 키 조회 및 출력 대조
+compound	mongolian_language	Baba.name_bahadur	바바 | 바하두르	Baba | name_bahadur.mongolian_language	바바 | 팔도아	partial_override	전체 조합과 중복 성씨 확인
+future	olelo_hawaii_language	Matakerepo	마타케레포	Matakerepo	마다개례보	all_override	게임 실제 키 조회 및 출력 대조
+future	formosan_language	name_pelin	펠린	name_pelin.formosan_language	패림	all_override	게임 실제 키 조회 및 출력 대조
+future	tagalog_language	Magtanggol	마그탕골	Magtanggol	마극당골	all_override	게임 실제 키 조회 및 출력 대조
+future	malagasy_language	Hamisoa	하미수아	Hamisoa	하미소아	all_override	게임 실제 키 조회 및 출력 대조
+future	javanese_language	Raden_Wijaya	라덴 위자야	Raden_Wijaya	토한필도야	all_override	게임 실제 키 조회 및 출력 대조
+future	sinhala_language	Kassapa	카사파	Kassapa	가섭	all_override	게임 실제 키 조회 및 출력 대조
+dynamic	mandarin_language	name_jin	진	name_jin.mandarin_language	금	all_override	게임 실제 키 조회 및 출력 대조
+dynamic	yue_language	name_jin	감	name_jin.yue_language	금	all_override	게임 실제 키 조회 및 출력 대조
+dynamic	classical_chinese_language	name_ming	밍	name_ming.classical_chinese_language	명	all_override	게임 실제 키 조회 및 출력 대조
+compound	mandarin_language	name_yi1.name_ming	이 | 밍	name_yi1.mandarin_language | name_ming.mandarin_language	일 | 명	all_override	전체 조합과 중복 성씨 확인
+future	tibetan_language	Dorje	도르제	Dorje	다길	all_override	게임 실제 키 조회 및 출력 대조
+family	dai_dialect	Hso_Hkan_Hpa	쏘 칸 파	Hso_Hkan_Hpa	사가법	all_override	전체 조합과 중복 성씨 확인
+family	dai_dialect	Hso_Long_Hpa	쏘 롱 파	Hso_Long_Hpa	사륜발	all_override	전체 조합과 중복 성씨 확인
+family	dai_dialect	hso_dynasty	쇼	hso_dynasty	사	all_override	전체 조합과 중복 성씨 확인
+history	dai_dialect	Hkan_Hpa	칸 파	Hkan_Hpa	가법	all_override	게임 실제 키 조회 및 출력 대조
+existing	corachol_language	Xiwtekuhtli	시우테쿠틀리	Xiwtekuhtli	시우제구특리	all_override	게임 실제 키 조회 및 출력 대조
+future	quechuan_language	Atahualpa	아타우알파	Atahualpa	아다화팔파	all_override	게임 실제 키 조회 및 출력 대조
+future	cherokee_language	Lach'n	라크언	Lach'n	나극언	all_override	게임 실제 키 조회 및 출력 대조
+new_key	anishinabe_language	Tapa		Tapa	타파	all_override	게임 실제 키 조회 및 출력 대조
+future	pama_nyungan_language	Balun	발룬	Balun	발륜	all_override	게임 실제 키 조회 및 출력 대조
+future	biak_language	Wamoka	와모카	Wamoka	와모가	all_override	게임 실제 키 조회 및 출력 대조
+future	yukaghir_language	Nutenli	누테늘리	Nutenli	누태밀리	all_override	게임 실제 키 조회 및 출력 대조
+control	korean_language	name_jin	진	name_jin	진	vanilla	바닐라 실제 출력과 동일
+control	korean_language	name_hua	하나	name_hua.korean_language	하나	vanilla	바닐라 실제 출력과 동일
+control	english_language	name_john	존	name_john.english_language	존	vanilla	바닐라 실제 출력과 동일
+control	english_language	Hare	하레	Hare	하레	vanilla	바닐라 실제 출력과 동일

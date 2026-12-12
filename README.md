@@ -92,3 +92,18 @@ Windows에서 저장소를 복제한 뒤 저장소 폴더의 PowerShell에서 `.
 [개정 보고서](docs/east_asia_revision_2026-12-12.md) · [전수 대조표](data/east_asia_full_audit.tsv) · [실제 변경 내역](data/east_asia_revision.tsv) · [예외 및 보류](data/east_asia_exceptions.tsv).
 
 한국어와 동일한 공유 키 3개는 원본을 유지한다. 역사 인물 주석과 공용 인명 키가 충돌하는 24건은 보류했다. 한자 원문이 없는 이름의 창작안은 예외표에 표시했으며 사료 고증을 완료한 것으로 간주하지 않는다. 기존 세이브에서의 표시, 새 언어별 키 우선순위, 누락 성씨 키의 다른 바닐라 로컬라이제이션 충돌 검사는 아직 미검증이다. 설치 절차 및 모드 ID는 기존과 같다.
+
+## 2026-12-12 고려식 인명 3차 — 아이누·만주·아무르 원주민
+
+아이누·니브흐·에벤키·나나이·우데게·라무트의 게임 원본 인명 목록 338개 언어별 항목(중복 제거 후 227개 키)을 대조하고 한자 후보를 작성했다. 문헌/사전 기록형 4개, 후대/2차 표기 참고형 4개, 창작 음차 219개. 신규 216개, 기존 코샤마인 표기 1개 교정, 기존 출력과 같은 10개는 감사표에만 기록했다.
+
+| 게임용 인명 파일 | 현재 키 수 |
+| --- | ---: |
+| goryeo_character_names_l_korean.yml | 941 |
+| goryeo_character_names_dynamic_l_korean.yml | 1483 |
+| goryeo_dynasty_names_l_korean.yml | 196 |
+| 합계 | 2620 |
+
+기존 지명 661개를 포함한 전체 로컬라이제이션 키는 3,281개. 한국어 언어 풀과 공유되는 대상 키는 발견되지 않았지만 대상 외 언어 공유 키 29개 중 28개가 실제 변경된다. 다우르의 공용 몽골어 전체 인명 풀은 별도 범위로 남겼다. 게임 실행 및 기존 세이브는 미검증이다.
+
+[3차 보고서](docs/northern_names_2026-12-12.md) · [전수 대조표](data/northern_names_audit.tsv) · [변경 내역](data/northern_names_revision.tsv) · [공유 키](data/northern_names_shared_keys.tsv).

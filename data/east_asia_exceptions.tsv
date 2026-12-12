@@ -1,0 +1,73 @@
+﻿language	source_key	decision	hanja	evidence_or_other_languages
+japanese_language	Aina	draft	愛奈	kipchak_language,malagasy_language,nigerian_language
+japanese_language	Ina	draft	稲	pahari_language
+japanese_language	Rina	draft	梨奈	javanese_language,nepali_language
+japanese_language	Teru	draft	照	ethiopic_language,geez_language,north_ethiopic_language
+jurchen_language	Lung	draft	隆	hmong_language,west_himalayic_language
+ryukyu_language	Tai	draft	泰	sindhi_language
+ryukyu_language	Otoko	draft	乙子	
+japanese_language	iwai	new bare key; base game location collision not tested	岩井	
+japanese_language	miyagi	new bare key; base game location collision not tested	宮城	
+japanese_language	miyazaki	new bare key; base game location collision not tested	宮崎	
+japanese_language	takata	new bare key; base game location collision not tested	高田	
+japanese_language	yamamoto	new bare key; base game location collision not tested	山本	
+japanese_language	Cho	unresolved static key shared with Korean; keep vanilla	喬	japanese_language,korean_language,seeptsa_language
+japanese_language	Sora	unresolved static key shared with Korean; keep vanilla	空	japanese_language,korean_language
+ryukyu_language	Shin	unresolved static key shared with Korean; keep vanilla	眞	kashmiri_language,korean_language,ryukyu_language
+japanese_language	name_abe	historical given name and generated surname use same key; keep historical source, direct sakai handled separately	阿倍/阿部/安倍	
+japanese_language	name_sakai	historical given name and generated surname use same key; keep historical source, direct sakai handled separately	榮/酒井/堺	
+japanese_language	sanjou_dynasty	resolved via name_sanjou display alias	三條	04_dynasties.txt
+japanese_language	name_hideyuki	resolved from unique historical definition	宗秀	jap_naganuma_hideyuki
+japanese_language	name_kanetoki	resolved from unique historical definition	兼季	jap_masuda_kanetoki
+japanese_language	name_kaneyoshi	historical comment differs; shared localization retained	懐良	懐良(1); 兼能(1)
+japanese_language	name_masahira	historical comment differs; shared localization retained	正衡	正衡(1); 雅平(1)
+japanese_language	name_michitoshi	resolved from unique historical definition	通久	jap_tokuno_michitoshi
+japanese_language	name_mitsuyuki_alternative2	resolved from unique historical definition	光重	jap_oogo_mitsuyuki
+japanese_language	name_noriyoshi	historical comment differs; shared localization retained	義良	義良(1); 憲義(1)
+japanese_language	name_sadahira	historical comment differs; shared localization retained	貞衡	貞衡(1); 貞平(1)
+japanese_language	name_sadazumi	historical comment differs; shared localization retained	貞純	貞純(1); 貞澄(1)
+japanese_language	name_shigeuji	historical comment differs; shared localization retained	繁氏	繁氏(1); 茂氏(1)
+japanese_language	name_suemoto	historical comment differs; shared localization retained	孝幹	孝幹(1); 光幹(1)
+japanese_language	name_sukemune	historical comment differs; shared localization retained	祐宗	祐宗(1); 資宗(1)
+japanese_language	name_takamori_alternative	resolved from unique historical definition	種盛	jap_nagano_takamori
+japanese_language	name_takanaga	historical comment differs; shared localization retained	隆長	隆長(1); 隆重(1)
+japanese_language	name_takasuke_alternative	resolved from unique historical definition	隆実	jap_shijou_takasuke
+japanese_language	name_tomohira	historical comment differs; shared localization retained	具平	具平(1); 朝平(1)
+japanese_language	name_tomoie	historical comment differs; shared localization retained	共家	共家(1); 知家(1)
+japanese_language	name_tomomune	historical comment differs; shared localization retained	朝宗	朝宗(3); 共宗(1)
+japanese_language	name_tomosuke	historical comment differs; shared localization retained	朝祐	朝祐(1); 共資(1)
+japanese_language	name_toshimune	historical comment differs; shared localization retained	俊宗	能俊(1)
+japanese_language	name_tsunekane_alternative	resolved from unique historical definition	経任	jap_kikkawa_tsunekane
+japanese_language	name_tsunenaga	historical comment differs; shared localization retained	常長	常長(1); 経長(1)
+japanese_language	name_tsuneyoshi	historical comment differs; shared localization retained	恒良	恒良(1); 経義(1)
+japanese_language	name_ujimichi	historical comment differs; shared localization retained	氏道	氏道(1); 氏尚(1)
+japanese_language	name_ujiyuki	historical comment differs; shared localization retained	氏幸	氏幸(1); 氏勝(1)
+japanese_language	name_yasushi	historical comment differs; shared localization retained	泰	泰(1); 安(1)
+japanese_language	name_yoritoshi	historical comment differs; shared localization retained	頼俊	頼俊(1); 頼宗(1)
+japanese_language	name_yoritsuna	historical comment differs; shared localization retained	頼綱	頼綱(4); 時信(1)
+japanese_language	name_yoshimune	historical comment differs; shared localization retained	義宗	義宗(2); 良宗(1)
+japanese_language	name_yoshitada	historical comment differs; shared localization retained	義理	義理(1); 義忠(1)
+japanese_language	name_yoshitoshi_alternative	historical comment differs; shared localization retained	能俊	能俊(1); 憲俊(1)
+japanese_language	name_sen	draft scoped kana spelling	千	No historical kanji in supplied files
+japanese_language	name_sakura	draft scoped kana spelling	櫻	No historical kanji in supplied files
+japanese_language	Aina	global static/base key also used outside target	愛奈	kipchak_language,malagasy_language,nigerian_language
+jurchen_language	Ayan	global static/base key also used outside target	阿顔	lule_language,sanskrit_language
+japanese_language	Chou	global static/base key also used outside target	蝶	burmese_language
+ryukyu_language	Ei	global static/base key also used outside target	英	burmese_language
+ryukyu_language	Eki	global static/base key also used outside target	益	sanskrit_language
+ryukyu_language	En	global static/base key also used outside target	円	palaungic_language
+japanese_language	Ina	global static/base key also used outside target	稲	pahari_language
+jurchen_language	Lung	global static/base key also used outside target	隆	hmong_language,west_himalayic_language
+japanese_language	Mai	global static/base key also used outside target	舞	vietnamese_language
+jurchen_language	Mergen	global static/base key also used outside target	墨爾根	turkmen_dialect
+japanese_language	Moe	global static/base key also used outside target	萌	burmese_language
+japanese_language	Rina	global static/base key also used outside target	梨奈	javanese_language,nepali_language
+ryukyu_language	Tai	global static/base key also used outside target	泰	sindhi_language
+japanese_language	Tama	global static/base key also used outside target	珠	sanskrit_language
+japanese_language	Teru	global static/base key also used outside target	照	ethiopic_language,geez_language,north_ethiopic_language
+japanese_language	Sai	rare Japanese glyph; conventional table reading, not separately historically attested	冴	
+japanese_language	Saki	rare Japanese glyph; conventional table reading, not separately historically attested	咲希	
+japanese_language	Misaki	rare Japanese glyph; conventional table reading, not separately historically attested	美咲	
+japanese_language	hatakeyama_dynasty	rare Japanese glyph; conventional table reading, not separately historically attested	畠山	
+japanese_language	kitabatake_dynasty	rare Japanese glyph; conventional table reading, not separately historically attested	北畠	
+japanese_language	togashi_dynasty	rare Japanese glyph; conventional table reading, not separately historically attested	富樫	

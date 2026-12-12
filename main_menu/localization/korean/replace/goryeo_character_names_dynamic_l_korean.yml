@@ -1,5 +1,6 @@
 ﻿l_korean:
  name_abe: "아배" # 阿倍
+ name_ai.japanese_language: "애" # 愛
  name_akifusa: "현방" # 顕房
  name_akiharu: "전춘" # 詮春
  name_akihito: "현인" # 顕仁
@@ -58,9 +59,11 @@
  name_chikazane: "친진" # 親真
  name_chinu: "모정" # 茅渟
  name_chitsune: "천상" # 千常
+ name_dodo.jurchen_language: "다탁" # 多鐸
  name_douyo: "도예" # 道誉
  name_douyo.japanese_language: "당용" # 堂用
  name_eiso: "영조" # 英祖
+ name_fen.jurchen_language: "분" # 芬
  name_fuhito: "부비등" # 不比等
  name_fujifusa: "등방" # 藤房
  name_fujinari: "등성" # 藤成
@@ -95,7 +98,7 @@
  name_hidetoo.japanese_language: "수임" # 秀任
  name_hidetsuna: "수강" # 秀綱
  name_hideyoshi: "수의" # 秀義
- name_hideyuki: "수행" # 秀行
+ name_hideyuki: "종수" # 宗秀
  name_hirohide: "희수" # 熈秀
  name_hirohide_alternative: "홍준" # 弘俊
  name_hirohito: "희인" # 熈仁
@@ -163,6 +166,7 @@
  name_isamu: "용" # 勇
  name_isobe: "의부" # 礒部
  name_iwami: "석견" # 石見
+ name_jian.jurchen_language: "간" # 簡
  name_jirou: "차랑" # 次郎
  name_jirou.japanese_language: "차랑" # 次郎
  name_jitou: "지통" # 持統
@@ -225,7 +229,7 @@
  name_kanetaka: "겸륭" # 兼隆
  name_kanetaka_alternative: "겸고" # 兼高
  name_kanetane: "겸윤" # 兼胤
- name_kanetoki: "겸시" # 兼時
+ name_kanetoki: "겸계" # 兼季
  name_kanetoshi: "겸준" # 兼俊
  name_kanetsune: "겸경" # 兼経
  name_kaneyo: "겸세" # 兼世
@@ -233,7 +237,7 @@
  name_kaneyoshi: "회량" # 懐良
  name_kaneyuki: "겸행" # 兼行
  name_kanezane: "겸실" # 兼実
- name_karage: "닉" # 搦
+ name_karage: "익" # 搦
  name_katashi: "고" # 固
  name_katashi_alternative: "견" # 堅
  name_katsukuni: "승국" # 勝国
@@ -263,7 +267,7 @@
  name_kinsuke: "공좌" # 公佐
  name_kinsuke_alternative: "공부" # 公扶
  name_kintou: "공임" # 公任
- name_kintou.japanese_language: "김등" # 金藤
+ name_kintou.japanese_language: "금등" # 金藤
  name_kintsuna: "공강" # 公綱
  name_kintsura: "공관" # 公貫
  name_kinuji: "공씨" # 公氏
@@ -283,6 +287,7 @@
  name_kiyotsune: "청경" # 清経
  name_kiyouji: "청씨" # 清氏
  name_kiyozumi: "청순" # 清純
+ name_ko.ryukyu_language: "호" # 灝
  name_koreaki: "유장" # 惟章
  name_korechiyo: "유기" # 維幾
  name_korehira: "유형" # 維衡
@@ -349,7 +354,7 @@
  name_kusakabe: "초벽" # 草壁
  name_kuwata: "상전" # 桑田
  name_managa: "진영" # 真永
- name_mao: "모" # 毛
+ name_mao.japanese_language: "진앙" # 眞央
  name_masaaki: "창명" # 昌明
  name_masahira: "정형" # 正衡
  name_masahira_alternative2: "정평" # 政平
@@ -396,6 +401,7 @@
  name_masayuki: "정행" # 政行
  name_masazane: "아실" # 雅実
  name_matate: "진순" # 真楯
+ name_mei.japanese_language: "명" # 鳴
  name_michiari: "통유" # 通有
  name_michichika: "통친" # 通親
  name_michifusa: "통방" # 通房
@@ -416,7 +422,7 @@
  name_michinobu: "통신" # 通信
  name_michitaka: "도륭" # 道隆
  name_michitomo: "통조" # 通朝
- name_michitoshi: "통준" # 通俊
+ name_michitoshi: "통구" # 通久
  name_michitou: "통임" # 通任
  name_michitou.japanese_language: "도임" # 道任
  name_michitsugu: "통계" # 通継
@@ -457,7 +463,7 @@
  name_mitsuyoshi_alternative2: "만쾌" # 満快
  name_mitsuyuki: "광행" # 光行
  name_mitsuyuki_alternative: "만행" # 満幸
- name_mitsuyuki_alternative2: "광지" # 光之
+ name_mitsuyuki_alternative2: "광중" # 光重
  name_mitsuzumi: "만징" # 満澄
  name_mochi: "지" # 持
  name_mochihira: "용평" # 用平
@@ -725,6 +731,7 @@
  name_otomaro: "을마려" # 乙麻呂
  name_otomo: "웅우" # 雄友
  name_otosada: "제정" # 弟貞
+ name_ren.japanese_language: "연" # 蓮
  name_renshi: "염자" # 廉子
  name_sadaakira: "정명" # 貞明
  name_sadachika: "정친" # 貞親
@@ -771,6 +778,7 @@
  name_sadayuki: "정행" # 貞行
  name_sadazumi: "정순" # 貞純
  name_sakai: "영" # 栄
+ name_sakura.japanese_language: "앵" # 櫻
  name_sanefusa: "실방" # 実房
  name_sanehira: "실평" # 実平
  name_sanehisa: "실구" # 実久
@@ -796,6 +804,7 @@
  name_sanjou: "삼조" # 三条
  name_sanjou.japanese_language: "삼조" # 三条
  name_sazuke: "수" # 授
+ name_sen.japanese_language: "천" # 千
  name_senka: "선화" # 宣化
  name_shigeaki: "중현" # 重顕
  name_shigefusa: "중방" # 重房
@@ -839,6 +848,7 @@
  name_shirakabe: "백벽" # 白壁
  name_shoumu: "성무" # 聖武
  name_shoumu.japanese_language: "성무" # 聖武
+ name_shun.japanese_language: "준" # 駿
  name_souen: "종원" # 宗円
  name_souen.japanese_language: "종원" # 宗円
  name_suefusa: "계방" # 季房
@@ -962,7 +972,7 @@
  name_takamitsu: "고광" # 高光
  name_takamochi: "고망" # 高望
  name_takamori: "융성" # 隆盛
- name_takamori_alternative: "고성" # 高盛
+ name_takamori_alternative: "종성" # 種盛
  name_takamoto: "고기" # 高基
  name_takamoto_alternative: "고간" # 高幹
  name_takamune: "융종" # 隆宗
@@ -976,7 +986,7 @@
  name_takasato: "융향" # 隆郷
  name_takasue: "융계" # 隆季
  name_takasuke: "고부" # 高扶
- name_takasuke_alternative: "융자" # 隆資
+ name_takasuke_alternative: "융실" # 隆実
  name_takatoki: "고시" # 高時
  name_takatoshi: "융준" # 隆俊
  name_takatsugu: "고계" # 高継
@@ -1133,7 +1143,7 @@
  name_tomotsugu: "조계" # 朝継
  name_tomotsugu_alternative: "조차" # 朝次
  name_tomotsuna: "조강" # 朝綱
- name_tomotsuna_alternative: "륜강" # 綸綱
+ name_tomotsuna_alternative: "윤강" # 綸綱
  name_tomotsune: "조경" # 朝経
  name_tomouji: "조씨" # 朝氏
  name_tomoyasu: "공보" # 共保
@@ -1184,7 +1194,7 @@
  name_tsuneie: "경가" # 経家
  name_tsuneie_alternative: "상가" # 常家
  name_tsunekane: "상겸" # 常兼
- name_tsunekane_alternative: "경겸" # 経兼
+ name_tsunekane_alternative: "경임" # 経任
  name_tsunekata: "경방" # 経方
  name_tsunemasa: "상장" # 常将
  name_tsunemichi: "경통" # 経通
@@ -1262,6 +1272,7 @@
  name_ujiyuki: "씨행" # 氏幸
  name_uona: "어명" # 魚名
  name_washitori: "취취" # 鷲取
+ name_wen.jurchen_language: "문" # 文
  name_yabezenni: "시부선니" # 矢部禅尼
  name_yamabe: "산부" # 山部
  name_yamakage: "산음" # 山蔭
@@ -1302,60 +1313,60 @@
  name_yasuyoshi: "태의" # 泰義
  name_yohito: "세인" # 世仁
  name_yoichi: "여일" # 与一
- name_yoriaki: "뢰장" # 頼章
- name_yoriaki_alternative: "뢰명" # 頼明
- name_yoriari: "뢰유" # 頼有
- name_yoriatsu: "뢰후" # 頼厚
- name_yorichika: "뢰친" # 頼親
- name_yorifusa: "뢰방" # 頼房
- name_yoriharu: "뢰춘" # 頼春
- name_yorihira: "뢰평" # 頼平
- name_yorihiro: "뢰관" # 頼寛
- name_yorihiro_alternative: "뢰광" # 頼広
- name_yorihisa: "뢰상" # 頼尚
- name_yorihisa_alternative: "뢰구" # 頼久
- name_yoriie: "뢰가" # 頼家
- name_yorikage: "뢰경" # 頼景
- name_yorikane: "뢰겸" # 頼兼
- name_yorikatsu: "뢰승" # 頼勝
- name_yorikatsu_alternative: "뢰웅" # 頼雄
- name_yorikiyo: "뢰청" # 頼清
- name_yorikuni: "뢰국" # 頼国
- name_yorimichi: "뢰통" # 頼通
- name_yorimitsu: "뢰광" # 頼光
- name_yorimori: "뢰성" # 頼盛
- name_yorimoto: "뢰기" # 頼基
- name_yorimune: "뢰종" # 頼宗
- name_yorimura: "뢰촌" # 頼村
- name_yorinaga: "뢰장" # 頼長
- name_yorinao: "뢰직" # 頼直
- name_yorinari: "뢰성" # 頼成
- name_yorinobu: "뢰신" # 頼信
- name_yorinori: "뢰칙" # 頼則
- name_yorisada: "뢰정" # 頼貞
- name_yorishige: "뢰중" # 頼重
- name_yorishige_alternative: "뢰무" # 頼茂
- name_yorishige_alternative2: "뢰번" # 頼繁
- name_yorisuke: "뢰자" # 頼資
- name_yoritada: "뢰충" # 頼忠
- name_yoritaka: "뢰륭" # 頼隆
- name_yoritaka_alternative: "뢰존" # 頼尊
- name_yoritane: "뢰윤" # 頼胤
- name_yoritoo: "뢰원" # 頼遠
- name_yoritoo.japanese_language: "뢰등" # 頼登
- name_yoritoshi: "뢰준" # 頼俊
- name_yoritou: "뢰임" # 頼任
- name_yoritou.japanese_language: "뢰임" # 頼任
- name_yoritsugu: "뢰차" # 頼次
- name_yoritsugu_alternative: "뢰사" # 頼嗣
- name_yoritsuna: "뢰강" # 頼綱
- name_yoriuji: "뢰씨" # 頼氏
- name_yoriyasu: "뢰강" # 頼康
- name_yoriyasu_alternative: "뢰태" # 頼泰
- name_yoriyoshi: "뢰의" # 頼義
- name_yoriyuki: "뢰지" # 頼之
- name_yoriyuki_alternative: "뢰행" # 頼行
- name_yoriyuki_alternative2: "뢰행" # 頼幸
+ name_yoriaki: "뇌장" # 頼章
+ name_yoriaki_alternative: "뇌명" # 頼明
+ name_yoriari: "뇌유" # 頼有
+ name_yoriatsu: "뇌후" # 頼厚
+ name_yorichika: "뇌친" # 頼親
+ name_yorifusa: "뇌방" # 頼房
+ name_yoriharu: "뇌춘" # 頼春
+ name_yorihira: "뇌평" # 頼平
+ name_yorihiro: "뇌관" # 頼寛
+ name_yorihiro_alternative: "뇌광" # 頼広
+ name_yorihisa: "뇌상" # 頼尚
+ name_yorihisa_alternative: "뇌구" # 頼久
+ name_yoriie: "뇌가" # 頼家
+ name_yorikage: "뇌경" # 頼景
+ name_yorikane: "뇌겸" # 頼兼
+ name_yorikatsu: "뇌승" # 頼勝
+ name_yorikatsu_alternative: "뇌웅" # 頼雄
+ name_yorikiyo: "뇌청" # 頼清
+ name_yorikuni: "뇌국" # 頼国
+ name_yorimichi: "뇌통" # 頼通
+ name_yorimitsu: "뇌광" # 頼光
+ name_yorimori: "뇌성" # 頼盛
+ name_yorimoto: "뇌기" # 頼基
+ name_yorimune: "뇌종" # 頼宗
+ name_yorimura: "뇌촌" # 頼村
+ name_yorinaga: "뇌장" # 頼長
+ name_yorinao: "뇌직" # 頼直
+ name_yorinari: "뇌성" # 頼成
+ name_yorinobu: "뇌신" # 頼信
+ name_yorinori: "뇌칙" # 頼則
+ name_yorisada: "뇌정" # 頼貞
+ name_yorishige: "뇌중" # 頼重
+ name_yorishige_alternative: "뇌무" # 頼茂
+ name_yorishige_alternative2: "뇌번" # 頼繁
+ name_yorisuke: "뇌자" # 頼資
+ name_yoritada: "뇌충" # 頼忠
+ name_yoritaka: "뇌륭" # 頼隆
+ name_yoritaka_alternative: "뇌존" # 頼尊
+ name_yoritane: "뇌윤" # 頼胤
+ name_yoritoo: "뇌원" # 頼遠
+ name_yoritoo.japanese_language: "뇌등" # 頼登
+ name_yoritoshi: "뇌준" # 頼俊
+ name_yoritou: "뇌임" # 頼任
+ name_yoritou.japanese_language: "뇌임" # 頼任
+ name_yoritsugu: "뇌차" # 頼次
+ name_yoritsugu_alternative: "뇌사" # 頼嗣
+ name_yoritsuna: "뇌강" # 頼綱
+ name_yoriuji: "뇌씨" # 頼氏
+ name_yoriyasu: "뇌강" # 頼康
+ name_yoriyasu_alternative: "뇌태" # 頼泰
+ name_yoriyoshi: "뇌의" # 頼義
+ name_yoriyuki: "뇌지" # 頼之
+ name_yoriyuki_alternative: "뇌행" # 頼行
+ name_yoriyuki_alternative2: "뇌행" # 頼幸
  name_yoshiaki: "의현" # 義顕
  name_yoshiaki_alternative: "의명" # 義明
  name_yoshiakira: "의전" # 義詮

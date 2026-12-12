@@ -2,13 +2,16 @@
  Abahai: "아파해" # 阿巴亥
  Abatai: "아파태" # 阿巴泰
  Adhika: "아지가" # 阿地加
+ Ai: "애" # 愛
  Aiko: "애자" # 愛子
  Aimi: "애미" # 愛美
+ Aina: "애나" # 愛奈
  Airi: "애리" # 愛里
  Ajige: "아제격" # 阿済格
  Akane: "천" # 茜
  Akemi: "명미" # 明美
  Aki: "추" # 秋
+ Akifusa: "현방" # 顕房
  Akiko: "추자" # 秋子
  Akira: "황" # 晃
  Akitsura: "감련" # 鑑連
@@ -24,6 +27,7 @@
  Ayaka: "채화" # 彩花
  Ayako: "채자" # 彩子
  Ayame: "창포" # 菖蒲
+ Ayan: "아안" # 阿顔
  Ayane: "채음" # 彩音
  Ayano: "채내" # 彩乃
  Baigaku: "매악" # 梅岳
@@ -46,6 +50,7 @@
  Chinatsu: "천하" # 千夏
  Chiyo: "천대" # 千代
  Chiyoko: "천대자" # 千代子
+ Chou: "접" # 蝶
  Chuu: "충" # 忠
  Cungsan: "충선" # 充善
  Daisan: "대선" # 代善
@@ -53,13 +58,17 @@
  Dorgide: "다이제덕" # 多爾済徳
  Dorgon: "다이곤" # 多爾袞
  Dudu_Mengtemu: "도독맹특목" # 都督孟特穆
+ Ei: "영" # 英
  Eiji: "영자" # 英慈
  Eishin: "영신" # 英信
  Eje: "액철" # 額哲
+ Eki: "익" # 益
  Emi: "혜미" # 恵美
+ En: "원" # 円
  Encehen: "은자신" # 恩慈申
  Etsuko: "열자" # 悦子
  Fanca: "범찰" # 范察
+ Fen: "분" # 芬
  Fisin: "비신" # 費辛
  Fujiko: "등자" # 藤子
  Fujinaga: "등장" # 藤長
@@ -87,21 +96,25 @@
  Hananchi: "반안지" # 攀安知
  Haniji: "파니지" # 怕尼芝
  Haru: "춘" # 春
+ Haruhisa: "청구" # 晴久
  Haruka: "춘향" # 春香
  Harukage: "청경" # 晴景
  Haruko: "춘자" # 春子
- Haruna: "춘내" # 春奈
+ Haruna: "춘나" # 春奈
  Harunobu: "춘신" # 春信
  Hashi: "파지" # 巴志
  Hejia: "화가" # 和嘉
  Hejing: "화경" # 和敬
  Hexiao: "화효" # 和孝
+ Hideaki: "수명" # 秀明
  Hideharu: "수치" # 秀治
  Hidekane: "수겸" # 秀兼
  Hidekiyo: "수청" # 秀清
+ Hidenaga: "수장" # 秀長
  Hidetada: "수충" # 秀忠
  Hideyasu: "수안" # 秀安
  Hideyori: "수뢰" # 秀頼
+ Hideyoshi: "수길" # 秀吉
  Hikari: "광명" # 光明
  Hikaru: "광" # 光
  Hina: "양채" # 陽菜
@@ -109,7 +122,9 @@
  Hinata: "향일규" # 向日葵
  Hiowan_Yei: "현엽" # 玄燁
  Hirobumi: "박문" # 博文
+ Hiroie: "광가" # 広家
  Hiroko: "양자" # 洋子
+ Hiroshi: "광" # 広
  Hiroyoshi: "광의" # 広義
  Hisahide: "구수" # 久秀
  Hisamasa: "구정" # 久政
@@ -128,27 +143,36 @@
  Hung_Li: "홍력" # 弘暦
  Hurong: "호용" # 乎容
  Ichirou: "일랑" # 一郎
+ Ienao: "가직" # 家直
+ Ietada: "가충" # 家忠
+ Ieyasu: "가강" # 家康
  Ihenga: "이현가" # 伊玄加
  Iku: "육" # 育
  In_Jen: "윤진" # 胤禛
+ Ina: "도" # 稲
  Isshi: "일지" # 一枝
  Izumi: "천" # 泉
  Jabsan: "찰포선" # 紮布善
  Jakdan: "찰극단" # 札克丹
+ Jian: "간" # 簡
  Junko: "순자" # 順子
+ Juntoku: "순덕" # 順徳
  Kaalam: "가아람" # 加阿覽
  Kaede: "풍" # 楓
  Kagekatsu: "경승" # 景勝
  Kagemori: "경성" # 景盛
  Kagenobu: "경신" # 景信
  Kagetora: "경호" # 景虎
+ Kagetsuna: "경강" # 景綱
  Kageyu: "감해유" # 勘解由
  Kaho: "화유" # 花囿
  Kahumatamomoe: "가후마다모이" # 加厚麻多毛伊
  Kahungunu: "가홍구노" # 加洪久奴
  Kakeroa: "가개라아" # 加介羅阿
  Kanbei: "관병위" # 官兵衛
+ Kanehira: "겸평" # 兼平
  Kanetsugu: "겸속" # 兼続
+ Kaneyoshi: "방량" # 房良
  Kanon: "화음" # 花音
  Kansuke: "감조" # 勘助
  Kaori: "향직" # 香織
@@ -177,13 +201,15 @@
  Kenzaburo: "건삼랑" # 健三郎
  Kihei: "희병위" # 喜兵衛
  Kiku: "국" # 菊
- Kinpuku: "김복" # 金福
+ Kinpuku: "금복" # 金福
  Kiyohide: "청수" # 清秀
  Kiyokazu: "청원" # 清員
  Kiyomasa: "청정" # 清正
+ Kiyomori: "청성" # 清盛
  Kiyooki: "청흥" # 清興
  Kiyotaka: "청륭" # 清隆
  Kiyotsuna: "청강" # 清綱
+ Ko: "호" # 灝
  Kohaku: "호박" # 琥珀
  Koharu: "소춘" # 小春
  Kojirou: "소차랑" # 小次郎
@@ -201,42 +227,52 @@
  Laya: "나야" # 羅耶
  Leli: "늑례" # 勒礼
  Ligaya: "이가야" # 利伽耶
- Liyi: "악의" # 楽儀
+ Liyi: "낙의" # 樂儀
  Lubay: "누배" # 樓拜
  Lumay: "누매" # 樓梅
+ Lung: "융" # 隆
  Lunti: "윤제" # 倫帝
  Madoka: "원" # 円
  Mahanga: "마한가" # 麻漢加
+ Mai: "무" # 舞
  Makoare: "마고아례" # 麻古阿禮
  Makoto: "성" # 誠
  Mami: "진실" # 眞実
  Manaia: "마내야" # 麻乃耶
  Manami: "애미" # 愛美
+ Mao: "진앙" # 真央
  Mariko: "진리자" # 真理子
  Masaga: "정하" # 正賀
  Masahide: "정수" # 政秀
+ Masaie: "정가" # 政家
  Masakado: "장문" # 将門
  Masakage: "정경" # 政景
+ Masakatsu: "정승" # 政勝
  Masako: "정자" # 政子
  Masami: "정미" # 正美
  Masamune: "정종" # 政宗
+ Masanori: "정칙" # 正則
+ Masashige: "정중" # 政重
  Masatoshi: "정준" # 正俊
  Masayasu: "정강" # 正康
+ Masayuki: "창행" # 昌幸
  Masuyo: "익세" # 益世
  Mataroria: "마다라리아" # 麻多羅利阿
  Matenga: "마제나" # 麻帝那
  Matsu: "송" # 松
  Mayu: "견" # 繭
  Megumi: "혜" # 恵
+ Mei: "명" # 鳴
+ Mergen: "묵이근" # 墨爾根
  Michi: "도" # 道
  Michiharu: "통치" # 通治
  Michiko: "도자" # 道子
- Midori: "록" # 緑
+ Midori: "녹" # 緑
  Mika: "미향" # 美香
  Miki: "미기" # 美紀
  Miku: "미구" # 美久
  Min_Ning: "민녕" # 旻寧
- Minako: "미내자" # 美奈子
+ Minako: "미나자" # 美奈子
  Minato: "주" # 湊
  Mio: "미앵" # 美桜
  Misaki: "미소" # 美咲
@@ -244,31 +280,45 @@
  Mitsuhide: "광수" # 光秀
  Mitsuko: "광자" # 光子
  Mitsumasa: "광정" # 光政
+ Mitsunaka: "광중" # 光仲
  Mitsunari: "삼성" # 三成
+ Mitsuyoshi: "광경" # 光慶
  Miyako: "도" # 都
  Miyu: "미우" # 美優
  Mizuki: "서희" # 瑞希
  Moctezuma: "목특수마" # 穆特須摩
+ Moe: "맹" # 萌
  Momoka: "백화" # 百花
  Momoko: "도자" # 桃子
  Morichika: "성친" # 盛親
  Moriko: "삼자" # 森子
  Morimasa: "성정" # 盛政
+ Morinari: "수취" # 守就
  Moriyata: "성강" # 盛康
  Motiti: "모제제" # 毛帝帝
  Motochika: "원친" # 元親
+ Motokiyo: "원청" # 元清
  Motonari: "원취" # 元就
  Mototada: "원충" # 元忠
+ Mototsuna: "원강" # 元綱
  Motoyasu: "원강" # 元康
  Muduri: "목로적" # 穆魯迪
- Mujin: "목김" # 穆金
+ Mujin: "목금" # 穆金
  Munenori: "종뢰" # 宗頼
+ Muneshige: "종중" # 宗重
  Murashige: "촌중" # 村重
  Muratsugu: "촌차" # 村次
  Mutanga: "무다나" # 茂多那
  Muturangi: "무도라이" # 茂都羅伊
  Nagaharu: "장치" # 長治
+ Nagahide: "장수" # 長秀
+ Nagamasa: "장정" # 長政
+ Nagamoto: "장원" # 長元
+ Nagasada: "장정" # 長定
+ Nagashide: "장수" # 長秀
+ Nagatane: "장윤" # 長胤
  Nagayasu: "장강" # 長康
+ Nagayoshi: "장의" # 長義
  Nagayuki: "장지" # 長之
  Nagisa: "저" # 渚
  Nanami: "칠해" # 七海
@@ -277,12 +327,15 @@
  Naoko: "직자" # 直子
  Naomasa: "직정" # 直政
  Naomi: "직미" # 直美
+ Naomori: "직성" # 直盛
  Naonaka: "직중" # 直中
  Naosuke: "직필" # 直弼
+ Naotomo: "직조" # 直朝
  Naotora: "직호" # 直虎
  Naotsune: "직경" # 直経
  Naoyuki: "직지" # 直之
  Naozane: "직실" # 直実
+ Naozumi: "직순" # 直純
  Nariaki: "제소" # 斉昭
  Narimasa: "성정" # 成政
  Narinaga: "성장" # 成長
@@ -290,27 +343,34 @@
  Natsuki: "하희" # 夏希
  Natsuko: "하자" # 夏子
  Natsumi: "하미" # 夏美
- Nei: "영" # 寧
+ Nei: "녕" # 寧
  Ngahue: "나후이" # 那厚伊
  Ninshitsu: "인실" # 仁室
  Nishiki: "금" # 錦
  Noa: "내애" # 乃愛
  Nobuchika: "신친" # 信親
+ Nobufusa: "신방" # 信房
+ Nobuhide: "신수" # 信秀
  Nobukata: "신방" # 信方
  Nobukatsu: "신승" # 信勝
  Nobukiyo: "신청" # 信清
  Nobumori: "신성" # 信盛
+ Nobunaga: "신장" # 信長
  Nobushige: "신무" # 信茂
  Nobutada: "신충" # 信忠
  Nobutane: "신윤" # 信胤
  Nobutomo: "신우" # 信友
+ Nobutsuna: "신강" # 信綱
  Nobuyasu: "신강" # 信康
+ Nobuyuki: "신행" # 信行
  Noriko: "법자" # 法子
+ Noriyori: "범뢰" # 範頼
  Nozomi: "희" # 希
  Nurhachi: "노이합적" # 努爾哈赤
  Okiie: "흥가" # 興家
  Okimoto: "흥기" # 興基
  Oori: "알리" # 斡里
+ Otoko: "을자" # 乙子
  Oueishi: "왕영자" # 汪英紫
  Ououso: "왕응조" # 汪応祖
  Pachacuti: "파차구치" # 巴車久致
@@ -325,10 +385,12 @@
  Rankei: "난규" # 蘭閨
  Rayna: "나이나" # 羅伊那
  Rei: "여" # 麗
+ Ren: "연" # 蓮
  Reretua: "예례도아" # 禮禮都阿
  Rewa: "예화" # 禮和
  Riko: "이자" # 里子
- Rin: "름" # 凛
+ Rin: "늠" # 凜
+ Rina: "이나" # 梨奈
  Rio: "이앙" # 理央
  Riparo: "이파라" # 利波羅
  Ritua: "이도아" # 利都阿
@@ -337,10 +399,13 @@
  Ruatara: "유아다라" # 留阿多羅
  Ruiha: "유이하" # 留伊河
  Ryouchoku: "양직" # 亮直
- Ryougetsu: "량월" # 涼月
+ Ryougetsu: "양월" # 涼月
  Sachiko: "행자" # 幸子
  Sadakatsu: "정승" # 定勝
  Sadako: "정자" # 定子
+ Sadamitsu: "정만" # 定満
+ Sadanobu: "정신" # 定信
+ Sadayori: "정뢰" # 定頼
  Sai: "호" # 冴
  Saki: "소희" # 咲希
  Sakurako: "앵자" # 桜子
@@ -356,9 +421,12 @@
  Setsurei: "설령" # 雪嶺
  Shigeharu: "중치" # 重治
  Shigenaga: "중장" # 重長
+ Shigenobu: "중신" # 重信
+ Shigetane: "중윤" # 重胤
  Shigetomo: "중우" # 重友
  Shigetsugu: "중차" # 重次
  Shigetsuna: "중강" # 重綱
+ Shigezane: "중실" # 重実
  Shingen: "신현" # 信玄
  Shinju: "진주" # 真珠
  Shinobu: "지내무" # 志乃舞
@@ -371,47 +439,69 @@
  Shizuka: "정" # 静
  Shouko: "상자" # 祥子
  Shukutoku: "숙덕" # 淑徳
+ Shun: "준" # 駿
  Shunbajunki: "순마순희" # 舜馬順煕
  Shunten: "순천" # 舜天
  Sibeoci_Fiyanggu: "석보제편고" # 錫宝斉篇古
  Silongan: "시룡안" # 施龍安
+ Sukemasa: "양정" # 亮政
+ Sukenaga: "자장" # 資長
  Sumakwel: "수마궐" # 須麻厥
  Sumiko: "징자" # 澄子
  Suzu: "영" # 鈴
  Suzume: "작" # 雀
+ Tadaaki: "충명" # 忠明
  Tadaharu: "충치" # 忠治
+ Tadahisa: "충구" # 忠久
+ Tadakatsu: "충승" # 忠勝
  Tadakiyo: "충청" # 忠清
+ Tadakuni: "충국" # 忠国
+ Tadamasa: "충정" # 忠政
  Tadamoto: "충기" # 忠基
  Tadaoki: "충흥" # 忠興
+ Tadashige: "충중" # 忠重
+ Tadasuke: "충상" # 忠相
  Tadasumi: "충순" # 忠純
  Tadatomo: "충조" # 忠朝
  Tadatsugu: "충차" # 忠次
+ Tadatsune: "충경" # 忠経
  Tadayo: "충세" # 忠世
  Tafuchi: "달발기" # 達勃期
+ Tai: "태" # 泰
  Taikyuu: "태구" # 泰久
  Taisei: "대성" # 大成
  Takaakira: "고명" # 高明
  Takahisa: "귀구" # 貴久
+ Takakage: "고경" # 高景
  Takako: "효자" # 孝子
+ Takamori: "융성" # 隆盛
+ Takamoto: "융원" # 隆元
+ Takanobu: "융신" # 隆信
+ Takara: "보" # 宝
  Takashi: "융" # 隆
  Takatoyo: "고풍" # 高豊
+ Takayoshi: "고의" # 高義
  Takeaki: "무양" # 武揚
  Taketou: "무임" # 武任
  Taksi: "탑극세" # 塔克世
- Talman: "탑늑만" # 塔勒満
+ Talman: "탑륵만" # 塔勒満
+ Tama: "주" # 珠
  Tamagusuku: "옥성" # 玉城
  Tamanend: "다마년덕" # 多麻年德
  Tamatea: "다마제아" # 多麻帝阿
  Tamekage: "위경" # 為景
+ Tameyoshi: "위의" # 為義
  Tamiko: "민자" # 民子
  Taraia: "다라이아" # 多羅伊阿
  Taromai: "타로매" # 他魯毎
  Tautoki: "다우도길" # 多宇都吉
  Tei: "태" # 泰
+ Teru: "조" # 照
  Terukage: "휘경" # 輝景
  Terumoto: "휘원" # 輝元
  Tetsutarou: "철태랑" # 鉄太郎
  Tiyaga: "제야가" # 帝耶加
+ Tokimune: "시종" # 時宗
  Toku: "덕" # 徳
  Tokutaku: "덕택" # 徳沢
  Tolo: "타라" # 妥羅
@@ -425,7 +515,9 @@
  Toshikatsu: "이승" # 利勝
  Toshimasa: "이정" # 利政
  Toshimichi: "이통" # 利通
+ Toshimune: "이종" # 利宗
  Toshinaga: "이장" # 利長
+ Toshitsune: "이상" # 利常
  Toshizo: "세삼" # 歳三
  Toto: "도도" # 都都
  Toyoharu: "풍치" # 豊治
@@ -434,13 +526,16 @@
  Tsubame: "연" # 燕
  Tsubasa: "익" # 翼
  Tsukiko: "월자" # 月子
+ Tsunenaga: "상장" # 常長
  Tsuneoki: "항흥" # 恒興
  Tuhikura: "도비구라" # 都比久羅
  Turakautahi: "도라가우다비" # 都羅加宇多比
  Turikatuku: "도리가도구" # 都利加都久
  Uenuku: "우이노구" # 宇伊奴久
  Ufusato: "승찰도" # 承察度
+ Ujimasa: "씨정" # 氏政
  Ujisato: "씨향" # 氏郷
+ Ujiyasu: "씨강" # 氏康
  Ujizane: "씨진" # 氏真
  Ulhichun: "오랍희춘" # 烏拉熙春
  Ume: "매" # 梅
@@ -448,9 +543,12 @@
  Waipuna: "화이부나" # 和伊夫那
  Wakana: "약채" # 若菜
  Wehe: "왜화" # 倭和
+ Wen: "문" # 文
  Whaitiri: "화이제리" # 和伊帝利
  Whatonga: "화도나" # 和都那
  Yasu: "안" # 安
+ Yasumasa: "강정" # 康政
+ Yasumori: "태성" # 泰盛
  Yelu: "야로" # 耶魯
  Yinreng: "윤잉" # 胤礽
  Yinsi: "윤사" # 胤禩
@@ -462,20 +560,42 @@
  Yong_Yan: "옹염" # 顒琰
  Yongqi: "영기" # 永琪
  Yongyi: "영일" # 永逸
- Yorimasa: "뢰정" # 頼政
- Yoritomo: "뢰조" # 頼朝
+ Yorimasa: "뇌정" # 頼政
+ Yorimitsu: "뇌광" # 頼光
+ Yorinari: "뇌성" # 頼成
+ Yoritomo: "뇌조" # 頼朝
  Yoshi: "양" # 良
  Yoshifuru: "호고" # 好古
+ Yoshiharu: "의치" # 義治
+ Yoshihiro: "의홍" # 義弘
+ Yoshihisa: "의구" # 義久
+ Yoshiie: "의가" # 義家
  Yoshikage: "의경" # 義景
+ Yoshikatsu: "의승" # 義勝
  Yoshiko: "가자" # 佳子
+ Yoshimichi: "의도" # 義道
+ Yoshimitsu: "의광" # 義光
+ Yoshimoto: "의원" # 義元
  Yoshinaka: "의중" # 義仲
+ Yoshinao: "의직" # 義直
+ Yoshinari: "의성" # 義成
+ Yoshinobu: "의신" # 義信
+ Yoshishige: "의중" # 義重
+ Yoshitaka: "의륭" # 義隆
  Yoshitatsu: "의진" # 義辰
+ Yoshitomo: "의조" # 義朝
+ Yoshitsugu: "의계" # 義継
+ Yoshitsune: "의경" # 義経
+ Yoshiyasu: "의강" # 義康
  Youko: "양자" # 陽子
  Yua: "결애" # 結愛
  Yui: "결" # 結
  Yuina: "유채" # 唯菜
  Yuki: "설" # 雪
  Yukiko: "설자" # 雪子
+ Yukimori: "행성" # 幸盛
+ Yukimura: "행촌" # 幸村
+ Yukinaga: "행장" # 幸長
  Yuko: "유자" # 裕子
  Yumiko: "궁자" # 弓子
  Yuri: "백합" # 百合
@@ -483,7 +603,7 @@
  Yuuka: "석화" # 夕花
  Yuuki: "석희" # 夕希
  Yuuko: "유자" # 裕子
- Yuuna: "결내" # 結奈
+ Yuuna: "결나" # 結奈
  Yuzuki: "유월" # 柚月
  Zhanhung: "장격" # 章格
  Zhenghu: "정호" # 正琥
@@ -521,6 +641,7 @@
  ishimoto: "석본" # 石本
  ishiyama: "석산" # 石山
  ishizaki: "석기" # 石崎
+ iwai: "암정" # 岩井
  iwamoto: "암본" # 岩本
  iwasaki: "암기" # 岩崎
  iwata: "암전" # 岩田
@@ -542,12 +663,15 @@
  matsushita: "송하" # 松下
  matsuyama: "송산" # 松山
  matsuzaki: "송기" # 松崎
+ miyagi: "궁성" # 宮城
  miyamoto: "궁본" # 宮本
+ miyazaki: "궁기" # 宮崎
  mori_surname: "삼" # 森
  morii: "삼정" # 森井
  morishita: "삼하" # 森下
  morita: "삼전" # 森田
  moriyama: "삼산" # 森山
+ murao: "촌미" # 村尾
  murata: "촌전" # 村田
  nakagawa: "중천" # 中川
  nakai: "중정" # 中井
@@ -568,6 +692,7 @@
  oono: "대야" # 大野
  oota: "태전" # 太田
  ootsuka: "대총" # 大塚
+ sakai: "주정" # 酒井
  sakamoto: "판본" # 坂本
  sakurai: "앵정" # 桜井
  sano: "좌야" # 佐野
@@ -583,6 +708,7 @@
  suzuki: "영목" # 鈴木
  takagi: "고목" # 高木
  takahashi: "고교" # 高橋
+ takata: "고전" # 高田
  takeuchi: "죽내" # 竹内
  tanaka: "전중" # 田中
  taniguchi: "곡구" # 谷口
@@ -593,6 +719,7 @@
  wada: "화전" # 和田
  watanabe: "도변" # 渡辺
  yamada: "산전" # 山田
+ yamamoto: "산본" # 山本
  yamashita: "산하" # 山下
  yamazaki: "산기" # 山崎
  yokoyama: "횡산" # 横山

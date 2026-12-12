@@ -1,0 +1,220 @@
+﻿language	file	key	phase1_or_vanilla	phase2	old_hanja	new_hanja	reason
+japanese_language	character_names	Ai	아이	애		愛	regional static localization line 12865; direct/event key
+japanese_language	character_names	Aina	아이나	애나		愛奈	draft kana spelling
+japanese_language	character_names	Akifusa	아키후사	현방		顕房	regional static localization line 13134; direct/event key
+jurchen_language	character_names	Ayan	아얀	아안		阿顔	regional static localization line 12815; direct/event key
+japanese_language	character_names	Chou	쵸우	접		蝶	regional static localization line 12888; direct/event key
+ryukyu_language	character_names	Ei	에이	영		英	regional static localization line 13396; direct/event key
+ryukyu_language	character_names	Eki	에키	익		益	regional static localization line 13401; direct/event key
+ryukyu_language	character_names	En	엔	원		円	regional static localization line 13392; direct/event key
+jurchen_language	character_names	Fen	펀	분		芬	regional static localization line 12851; direct/event key
+japanese_language	character_names	Haruhisa	하루히사	청구		晴久	regional static localization line 13030; direct/event key
+japanese_language	character_names	Haruna	춘내	춘나	春奈	春奈	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names	Hideaki	히데아키	수명		秀明	regional static localization line 13117; direct/event key
+japanese_language	character_names	Hidenaga	히데나가	수장		秀長	regional static localization line 13247; direct/event key
+japanese_language	character_names	Hideyoshi	히데요시	수길		秀吉	regional static localization line 13248; direct/event key
+japanese_language	character_names	Hiroie	히로이에	광가		広家	regional static localization line 13114; direct/event key
+japanese_language	character_names	Hiroshi	히로시	광		広	regional static localization line 13264; direct/event key
+japanese_language	character_names	Ienao	이에나오	가직		家直	regional static localization line 13091; direct/event key
+japanese_language	character_names	Ietada	이에타다	가충		家忠	regional static localization line 13106; direct/event key
+japanese_language	character_names	Ieyasu	이에야스	가강		家康	regional static localization line 13242; direct/event key
+japanese_language	character_names	Ina	이나	도		稲	draft kana spelling
+jurchen_language	character_names	Jian	젠	간		簡	regional static localization line 12852; direct/event key
+ryukyu_language	character_names	Juntoku	준토쿠	순덕		順徳	regional static localization line 13423; direct/event key
+japanese_language	character_names	Kagetsuna	카게츠나	경강		景綱	regional static localization line 13108; direct/event key
+japanese_language	character_names	Kanehira	카네히라	겸평		兼平	regional static localization line 13096; direct/event key
+japanese_language	character_names	Kaneyoshi	카네요시	방량		房良	regional static localization line 13193; direct/event key
+ryukyu_language	character_names	Kinpuku	김복	금복	金福	金福	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names	Kiyomori	키요모리	청성		清盛	regional static localization line 13230; direct/event key
+ryukyu_language	character_names	Ko	코	호		灝	regional static localization line 13404; direct/event key
+jurchen_language	character_names	Liyi	악의	낙의	楽儀	樂儀	conventional reading / historical form
+jurchen_language	character_names	Lung	룽	융		隆	draft phonetic candidate; original Hanzi unknown
+japanese_language	character_names	Mai	마이	무		舞	regional static localization line 12924; direct/event key
+japanese_language	character_names	Mao	마오	진앙		真央	regional static localization line 12928; direct/event key
+japanese_language	character_names	Masaie	마사이에	정가		政家	regional static localization line 13195; direct/event key
+japanese_language	character_names	Masakatsu	마사카츠	정승		政勝	regional static localization line 13022; direct/event key
+japanese_language	character_names	Masanori	마사노리	정칙		正則	regional static localization line 13061; direct/event key
+japanese_language	character_names	Masashige	마사시게	정중		政重	regional static localization line 13124; direct/event key
+japanese_language	character_names	Masayuki	마사유키	창행		昌幸	regional static localization line 13214; direct/event key
+japanese_language	character_names	Mei	메이	명		鳴	regional static localization line 12934; direct/event key
+jurchen_language	character_names	Mergen	머르건	묵이근		墨爾根	regional static localization line 12830; direct/event key
+japanese_language	character_names	Midori	록	녹	緑	緑	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names	Minako	미내자	미나자	美奈子	美奈子	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names	Mitsunaka	미츠나카	광중		光仲	regional static localization line 13142; direct/event key
+japanese_language	character_names	Mitsuyoshi	미츠요시	광경		光慶	regional static localization line 13259; direct/event key
+japanese_language	character_names	Moe	모에	맹		萌	regional static localization line 12950; direct/event key
+japanese_language	character_names	Morinari	모리나리	수취		守就	regional static localization line 13032; direct/event key
+japanese_language	character_names	Motokiyo	모토키요	원청		元清	regional static localization line 13037; direct/event key
+japanese_language	character_names	Mototsuna	모토츠나	원강		元綱	regional static localization line 13025; direct/event key
+jurchen_language	character_names	Mujin	목김	목금	穆金	穆金	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names	Muneshige	무네시게	종중		宗重	regional static localization line 13228; direct/event key
+japanese_language	character_names	Nagahide	나가히데	장수		長秀	regional static localization line 13179; direct/event key
+japanese_language	character_names	Nagamasa	나가마사	장정		長政	regional static localization line 13044; direct/event key
+japanese_language	character_names	Nagamoto	나가모토	장원		長元	regional static localization line 13104; direct/event key
+japanese_language	character_names	Nagasada	나가사다	장정		長定	regional static localization line 13164; direct/event key
+japanese_language	character_names	Nagashide	나가시데	장수		長秀	regional static localization line 13180; direct/event key
+japanese_language	character_names	Nagatane	나가타네	장윤		長胤	regional static localization line 13129; direct/event key
+japanese_language	character_names	Nagayoshi	나가요시	장의		長義	regional static localization line 13154; direct/event key
+japanese_language	character_names	Naomori	나오모리	직성		直盛	regional static localization line 13085; direct/event key
+japanese_language	character_names	Naotomo	나오토모	직조		直朝	regional static localization line 13253; direct/event key
+japanese_language	character_names	Naozumi	나오즈미	직순		直純	regional static localization line 13090; direct/event key
+ryukyu_language	character_names	Nei	영	녕	寧	寧	conventional reading / historical form
+japanese_language	character_names	Nobufusa	노부후사	신방		信房	regional static localization line 13046; direct/event key
+japanese_language	character_names	Nobuhide	노부히데	신수		信秀	regional static localization line 13182; direct/event key
+japanese_language	character_names	Nobunaga	노부나가	신장		信長	regional static localization line 13184; direct/event key
+japanese_language	character_names	Nobutsuna	노부츠나	신강		信綱	regional static localization line 13136; direct/event key
+japanese_language	character_names	Nobuyuki	노부유키	신행		信行	regional static localization line 13215; direct/event key
+japanese_language	character_names	Noriyori	노리요리	범뢰		範頼	regional static localization line 13152; direct/event key
+ryukyu_language	character_names	Otoko	오토코	을자		乙子	draft mixed kana spelling; 子 retained
+japanese_language	character_names	Ren	렌	연		蓮	regional static localization line 12964; direct/event key
+japanese_language	character_names	Rin	름	늠	凛	凜	conventional reading / historical form
+japanese_language	character_names	Rina	리나	이나		梨奈	draft kana spelling
+ryukyu_language	character_names	Ryougetsu	량월	양월	涼月	涼月	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names	Sadamitsu	사다미츠	정만		定満	regional static localization line 13257; direct/event key
+japanese_language	character_names	Sadanobu	사다노부	정신		定信	regional static localization line 13138; direct/event key
+japanese_language	character_names	Sadayori	사다요리	정뢰		定頼	regional static localization line 13198; direct/event key
+jurchen_language	dynasty_names	Sartul	살이도늑	살이도륵	薩爾図勒	薩爾図勒	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names	Shigenobu	시게노부	중신		重信	regional static localization line 13069; direct/event key
+japanese_language	character_names	Shigetane	시게타네	중윤		重胤	regional static localization line 13232; direct/event key
+japanese_language	character_names	Shigezane	시게자네	중실		重実	regional static localization line 13053; direct/event key
+japanese_language	character_names	Shun	슌	준		駿	regional static localization line 12978; direct/event key
+japanese_language	character_names	Sukemasa	스케마사	양정		亮政	regional static localization line 13045; direct/event key
+japanese_language	character_names	Sukenaga	스케나가	자장		資長	regional static localization line 13191; direct/event key
+japanese_language	character_names	Tadaaki	타다아키	충명		忠明	regional static localization line 13092; direct/event key
+japanese_language	character_names	Tadahisa	타다히사	충구		忠久	regional static localization line 13221; direct/event key
+japanese_language	character_names	Tadakatsu	타다카츠	충승		忠勝	regional static localization line 13078; direct/event key
+japanese_language	character_names	Tadakuni	타다쿠니	충국		忠国	regional static localization line 13161; direct/event key
+japanese_language	character_names	Tadamasa	타다마사	충정		忠政	regional static localization line 13168; direct/event key
+japanese_language	character_names	Tadashige	타다시게	충중		忠重	regional static localization line 13208; direct/event key
+japanese_language	character_names	Tadasuke	타다스케	충상		忠相	regional static localization line 13190; direct/event key
+japanese_language	character_names	Tadatsune	타다츠네	충경		忠経	regional static localization line 13222; direct/event key
+ryukyu_language	character_names	Tai	타이	태		泰	draft kana spelling
+japanese_language	character_names	Takakage	타카카게	고경		高景	regional static localization line 13119; direct/event key
+japanese_language	character_names	Takamori	타카모리	융성		隆盛	regional static localization line 13202; direct/event key
+japanese_language	character_names	Takamoto	타카모토	융원		隆元	regional static localization line 13167; direct/event key
+japanese_language	character_names	Takanobu	타카노부	융신		隆信	regional static localization line 13199; direct/event key
+japanese_language	character_names	Takara	타카라	보		宝	regional static localization line 12983; direct/event key
+japanese_language	character_names	Takayoshi	타카요시	고의		高義	regional static localization line 13113; direct/event key
+jurchen_language	character_names	Talman	탑늑만	탑륵만	塔勒満	塔勒満	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names	Tama	타마	주		珠	regional static localization line 12862; direct/event key
+japanese_language	character_names	Tameyoshi	타메요시	위의		為義	regional static localization line 13148; direct/event key
+japanese_language	character_names	Teru	테루	조		照	draft kana spelling
+japanese_language	character_names	Tokimune	도키무네	시종		時宗	regional static localization line 13075; direct/event key
+japanese_language	character_names	Toshimune	토시무네	이종		利宗	regional static localization line 13105; direct/event key
+japanese_language	character_names	Toshitsune	토시츠네	이상		利常	regional static localization line 13132; direct/event key
+japanese_language	character_names	Tsunenaga	츠네나가	상장		常長	regional static localization line 13066; direct/event key
+japanese_language	character_names	Ujimasa	우지마사	씨정		氏政	regional static localization line 13077; direct/event key
+japanese_language	character_names	Ujiyasu	우지야스	씨강		氏康	regional static localization line 13076; direct/event key
+jurchen_language	character_names	Wen	원	문		文	regional static localization line 12853; direct/event key
+japanese_language	character_names	Yasumasa	야스마사	강정		康政	regional static localization line 13211; direct/event key
+japanese_language	character_names	Yasumori	야스모리	태성		泰盛	regional static localization line 13023; direct/event key
+japanese_language	character_names	Yorimasa	뢰정	뇌정	頼政	頼政	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names	Yorimitsu	요리미츠	뇌광		頼光	regional static localization line 13150; direct/event key
+japanese_language	character_names	Yorinari	요리나리	뇌성		頼成	regional static localization line 13241; direct/event key
+japanese_language	character_names	Yoritomo	뢰조	뇌조	頼朝	頼朝	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names	Yoshiharu	요시하루	의치		義治	regional static localization line 13080; direct/event key
+japanese_language	character_names	Yoshihiro	요시히로	의홍		義弘	regional static localization line 13227; direct/event key
+japanese_language	character_names	Yoshihisa	요시히사	의구		義久	regional static localization line 13031; direct/event key
+japanese_language	character_names	Yoshiie	요시이에	의가		義家	regional static localization line 13143; direct/event key
+japanese_language	character_names	Yoshikatsu	요시카츠	의승		義勝	regional static localization line 13203; direct/event key
+japanese_language	character_names	Yoshimichi	요시미치	의도		義道	regional static localization line 13097; direct/event key
+japanese_language	character_names	Yoshimitsu	요시미츠	의광		義光	regional static localization line 13144; direct/event key
+japanese_language	character_names	Yoshimoto	요시모토	의원		義元	regional static localization line 13095; direct/event key
+japanese_language	character_names	Yoshinao	요시나오	의직		義直	regional static localization line 13162; direct/event key
+japanese_language	character_names	Yoshinari	요시나리	의성		義成	regional static localization line 13170; direct/event key
+japanese_language	character_names	Yoshinobu	요시노부	의신		義信	regional static localization line 13245; direct/event key
+japanese_language	character_names	Yoshishige	요시시게	의중		義重	regional static localization line 13192; direct/event key
+japanese_language	character_names	Yoshitaka	요시타카	의륭		義隆	regional static localization line 13196; direct/event key
+japanese_language	character_names	Yoshitomo	요시토모	의조		義朝	regional static localization line 13146; direct/event key
+japanese_language	character_names	Yoshitsugu	요시츠구	의계		義継	regional static localization line 13160; direct/event key
+japanese_language	character_names	Yoshitsune	요시츠네	의경		義経	regional static localization line 13147; direct/event key
+japanese_language	character_names	Yoshiyasu	요시야스	의강		義康	regional static localization line 13270; direct/event key
+japanese_language	character_names	Yukimori	유키모리	행성		幸盛	regional static localization line 13266; direct/event key
+japanese_language	character_names	Yukimura	유키무라	행촌		幸村	regional static localization line 13216; direct/event key
+japanese_language	character_names	Yukinaga	유키나가	행장		幸長	regional static localization line 13120; direct/event key
+japanese_language	character_names	Yuuna	결내	결나	結奈	結奈	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names	iwai		암정		岩井	missing pool key; standard surname spelling; may also be a map key
+japanese_language	dynasty_names	kaneko_dynasty	김자	금자	金子	金子	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names	miyagi		궁성		宮城	missing pool key; standard surname spelling; may also be a map key
+japanese_language	character_names	miyazaki		궁기		宮崎	missing pool key; standard surname spelling; may also be a map key
+japanese_language	character_names	murao	무라오	촌미		村尾	regional static localization line 13324; direct/event key
+japanese_language	character_names_dynamic	name_ai.japanese_language		애		愛	language-specific form; regional static evidence or explicitly selected kana spelling
+jurchen_language	character_names_dynamic	name_dodo.jurchen_language		다탁		多鐸	language-specific form; regional static evidence or explicitly selected kana spelling
+jurchen_language	character_names_dynamic	name_fen.jurchen_language		분		芬	language-specific form; regional static evidence or explicitly selected kana spelling
+japanese_language	character_names_dynamic	name_hideyuki	수행	종수	秀行	宗秀	unique historical character definition comment; no generation-pool use
+jurchen_language	character_names_dynamic	name_jian.jurchen_language		간		簡	language-specific form; regional static evidence or explicitly selected kana spelling
+japanese_language	character_names_dynamic	name_kanetoki	겸시	겸계	兼時	兼季	unique historical character definition comment; no generation-pool use
+japanese_language	character_names_dynamic	name_karage	닉	익	搦	搦	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names_dynamic	name_kintou.japanese_language	김등	금등	金藤	金藤	full character reading audit: normalized traditional glyphs and initial rule
+ryukyu_language	character_names_dynamic	name_ko.ryukyu_language		호		灝	language-specific form; regional static evidence or explicitly selected kana spelling
+japanese_language	character_names_dynamic	name_mao	모	마오	毛		restore base; Japanese form uses new language-specific key
+japanese_language	character_names_dynamic	name_mao.japanese_language		진앙		眞央	language-specific form; regional static evidence or explicitly selected kana spelling
+japanese_language	character_names_dynamic	name_mei.japanese_language		명		鳴	language-specific form; regional static evidence or explicitly selected kana spelling
+japanese_language	character_names_dynamic	name_michitoshi	통준	통구	通俊	通久	unique historical character definition comment; no generation-pool use
+japanese_language	character_names_dynamic	name_mitsuyuki_alternative2	광지	광중	光之	光重	unique historical character definition comment; no generation-pool use
+japanese_language	character_names_dynamic	name_ren.japanese_language		연		蓮	language-specific form; regional static evidence or explicitly selected kana spelling
+japanese_language	character_names_dynamic	name_sakura.japanese_language		앵		櫻	language-specific form; regional static evidence or explicitly selected kana spelling
+japanese_language	character_names_dynamic	name_sen.japanese_language		천		千	language-specific form; regional static evidence or explicitly selected kana spelling
+japanese_language	character_names_dynamic	name_shun.japanese_language		준		駿	language-specific form; regional static evidence or explicitly selected kana spelling
+japanese_language	character_names_dynamic	name_takamori_alternative	고성	종성	高盛	種盛	unique historical character definition comment; no generation-pool use
+japanese_language	character_names_dynamic	name_takasuke_alternative	융자	융실	隆資	隆実	unique historical character definition comment; no generation-pool use
+japanese_language	character_names_dynamic	name_tomotsuna_alternative	륜강	윤강	綸綱	綸綱	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names_dynamic	name_tsunekane_alternative	경겸	경임	経兼	経任	unique historical character definition comment; no generation-pool use
+jurchen_language	character_names_dynamic	name_wen.jurchen_language		문		文	language-specific form; regional static evidence or explicitly selected kana spelling
+japanese_language	character_names_dynamic	name_yoriaki	뢰장	뇌장	頼章	頼章	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names_dynamic	name_yoriaki_alternative	뢰명	뇌명	頼明	頼明	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names_dynamic	name_yoriari	뢰유	뇌유	頼有	頼有	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names_dynamic	name_yoriatsu	뢰후	뇌후	頼厚	頼厚	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names_dynamic	name_yorichika	뢰친	뇌친	頼親	頼親	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names_dynamic	name_yorifusa	뢰방	뇌방	頼房	頼房	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names_dynamic	name_yoriharu	뢰춘	뇌춘	頼春	頼春	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names_dynamic	name_yorihira	뢰평	뇌평	頼平	頼平	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names_dynamic	name_yorihiro	뢰관	뇌관	頼寛	頼寛	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names_dynamic	name_yorihiro_alternative	뢰광	뇌광	頼広	頼広	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names_dynamic	name_yorihisa	뢰상	뇌상	頼尚	頼尚	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names_dynamic	name_yorihisa_alternative	뢰구	뇌구	頼久	頼久	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names_dynamic	name_yoriie	뢰가	뇌가	頼家	頼家	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names_dynamic	name_yorikage	뢰경	뇌경	頼景	頼景	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names_dynamic	name_yorikane	뢰겸	뇌겸	頼兼	頼兼	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names_dynamic	name_yorikatsu	뢰승	뇌승	頼勝	頼勝	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names_dynamic	name_yorikatsu_alternative	뢰웅	뇌웅	頼雄	頼雄	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names_dynamic	name_yorikiyo	뢰청	뇌청	頼清	頼清	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names_dynamic	name_yorikuni	뢰국	뇌국	頼国	頼国	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names_dynamic	name_yorimichi	뢰통	뇌통	頼通	頼通	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names_dynamic	name_yorimitsu	뢰광	뇌광	頼光	頼光	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names_dynamic	name_yorimori	뢰성	뇌성	頼盛	頼盛	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names_dynamic	name_yorimoto	뢰기	뇌기	頼基	頼基	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names_dynamic	name_yorimune	뢰종	뇌종	頼宗	頼宗	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names_dynamic	name_yorimura	뢰촌	뇌촌	頼村	頼村	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names_dynamic	name_yorinaga	뢰장	뇌장	頼長	頼長	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names_dynamic	name_yorinao	뢰직	뇌직	頼直	頼直	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names_dynamic	name_yorinari	뢰성	뇌성	頼成	頼成	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names_dynamic	name_yorinobu	뢰신	뇌신	頼信	頼信	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names_dynamic	name_yorinori	뢰칙	뇌칙	頼則	頼則	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names_dynamic	name_yorisada	뢰정	뇌정	頼貞	頼貞	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names_dynamic	name_yorishige	뢰중	뇌중	頼重	頼重	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names_dynamic	name_yorishige_alternative	뢰무	뇌무	頼茂	頼茂	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names_dynamic	name_yorishige_alternative2	뢰번	뇌번	頼繁	頼繁	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names_dynamic	name_yorisuke	뢰자	뇌자	頼資	頼資	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names_dynamic	name_yoritada	뢰충	뇌충	頼忠	頼忠	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names_dynamic	name_yoritaka	뢰륭	뇌륭	頼隆	頼隆	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names_dynamic	name_yoritaka_alternative	뢰존	뇌존	頼尊	頼尊	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names_dynamic	name_yoritane	뢰윤	뇌윤	頼胤	頼胤	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names_dynamic	name_yoritoo	뢰원	뇌원	頼遠	頼遠	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names_dynamic	name_yoritoo.japanese_language	뢰등	뇌등	頼登	頼登	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names_dynamic	name_yoritoshi	뢰준	뇌준	頼俊	頼俊	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names_dynamic	name_yoritou	뢰임	뇌임	頼任	頼任	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names_dynamic	name_yoritou.japanese_language	뢰임	뇌임	頼任	頼任	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names_dynamic	name_yoritsugu	뢰차	뇌차	頼次	頼次	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names_dynamic	name_yoritsugu_alternative	뢰사	뇌사	頼嗣	頼嗣	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names_dynamic	name_yoritsuna	뢰강	뇌강	頼綱	頼綱	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names_dynamic	name_yoriuji	뢰씨	뇌씨	頼氏	頼氏	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names_dynamic	name_yoriyasu	뢰강	뇌강	頼康	頼康	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names_dynamic	name_yoriyasu_alternative	뢰태	뇌태	頼泰	頼泰	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names_dynamic	name_yoriyoshi	뢰의	뇌의	頼義	頼義	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names_dynamic	name_yoriyuki	뢰지	뇌지	頼之	頼之	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names_dynamic	name_yoriyuki_alternative	뢰행	뇌행	頼行	頼行	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names_dynamic	name_yoriyuki_alternative2	뢰행	뇌행	頼幸	頼幸	full character reading audit: normalized traditional glyphs and initial rule
+japanese_language	character_names	sakai	사카이	주정		酒井	regional static localization line 13344; direct/event key
+japanese_language	character_names	takata		고전		高田	missing pool key; standard surname spelling; may also be a map key
+japanese_language	character_names	yamamoto		산본		山本	missing pool key; standard surname spelling; may also be a map key

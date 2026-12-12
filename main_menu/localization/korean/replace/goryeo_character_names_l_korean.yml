@@ -64,6 +64,7 @@
  Atuy: "아도이" # 阿都伊
  Atvuk: "아올복" # 阿兀卜
  Avarga: "아파아가" # 阿巴兒加
+ Awanuiarangi: "아화노이아란이" # 阿和奴伊阿蘭伊
  Aya: "능" # 綾
  Ayaka: "채화" # 彩花
  Ayako: "채자" # 彩子
@@ -257,7 +258,6 @@
  Haniji: "파니지" # 怕尼芝
  Hantsa: "한찰" # 漢察
  Hapekituaraki: "하배길도아라길" # 河倍吉都阿羅吉
- Hare: "하례" # 河禮
  Harena: "하례나" # 河禮那
  Harou: "하로" # 河老
  Haru: "춘" # 春
@@ -277,7 +277,6 @@
  Herinantenaina: "혜리남제내나" # 兮利南帝乃那
  Herisoa: "혜리소아" # 兮利蘇阿
  Heritanjona: "혜리단조나" # 兮利丹祖那
- Hewa: "혜화" # 兮和
  Hexiao: "화효" # 和孝
  Hideaki: "수명" # 秀明
  Hideharu: "수치" # 秀治
@@ -288,6 +287,7 @@
  Hideyasu: "수안" # 秀安
  Hideyori: "수뢰" # 秀頼
  Hideyoshi: "수길" # 秀吉
+ Hika: "희가" # 喜加
  Hikari: "광명" # 光明
  Hikaru: "광" # 光
  Hikuroroa: "희구라라아" # 喜久羅羅阿
@@ -714,12 +714,14 @@
  Pachacuti: "파차구치" # 巴車久致
  Padita: "파지타" # 波地陀
  Paduma: "파도마" # 波都麻
+ Pahatea: "파하제아" # 波河帝阿
  Paiburong: "파이부룡" # 巴伊夫龍
  Panko: "반고" # 班古
  Parakramabahu: "파라갈라마파후" # 波羅葛羅麻婆厚
  Paraoa: "파라아" # 波羅阿
  Parkizin: "파리길진" # 巴里吉眞
  Pasekur: "파세굴" # 巴世屈
+ Pekitetahua: "배길제다후아" # 倍吉帝多厚阿
  Penriuku: "변리우구" # 邊里宇久
  Petkotan: "필고단" # 必古丹
  Pettennouk: "필천노구" # 必天努久
@@ -882,6 +884,7 @@
  Tahkonanna: "탁곤안나" # 卓昆安那
  Tai: "태" # 泰
  Taikyuu: "태구" # 泰久
+ Tainui: "다이노이" # 多伊奴伊
  Taisei: "대성" # 大成
  Takaakira: "고명" # 高明
  Takahisa: "귀구" # 貴久
@@ -903,6 +906,7 @@
  Tamagusuku: "옥성" # 玉城
  Tamanend: "다마년덕" # 多麻年德
  Tamatea: "다마제아" # 多麻帝阿
+ Tamatekapua: "다마제가부아" # 多麻帝加夫阿
  Tamekage: "위경" # 為景
  Tameyoshi: "위의" # 為義
  Tamiko: "민자" # 民子
@@ -910,11 +914,13 @@
  Tanat: "다납" # 多納
  Tanelankemats: "다내란개말" # 多乃蘭介末
  Taneroroa: "다내라라아" # 多乃羅羅阿
+ Taonui: "다오노이" # 多烏奴伊
  Taraia: "다라이아" # 多羅伊阿
  Tarataraika: "다라다라이가" # 多羅多羅伊加
  Tarikonna: "다리곤나" # 多利昆那
  Taromai: "타로매" # 他魯毎
  Tatuk: "다독" # 多篤
+ Taukau: "다우가우" # 多宇加宇
  Tautoki: "다우도길" # 多宇都吉
  Tavtugin: "다부도근" # 多夫都斤
  Tayisung: "태송" # 台松
@@ -976,6 +982,7 @@
  Tsukiko: "월자" # 月子
  Tsunenaga: "상장" # 常長
  Tsuneoki: "항흥" # 恒興
+ Tuahuriri: "도아후리리" # 都阿厚利利
  Tuguslar: "탈고사늑아" # 脫古思勒兒
  Tuhikura: "도비구라" # 都比久羅
  Tumen: "도문" # 圖們
@@ -1024,6 +1031,7 @@
  Wen: "문" # 文
  Whaitiri: "화이제리" # 和伊帝利
  Whakaaria: "화가아리아" # 和加阿利阿
+ Whakarewa: "화가례화" # 和加禮和
  Whakaturia: "화가도리아" # 和加都利阿
  Whatonga: "화도나" # 和都那
  Wiranto: "위란도" # 威蘭都
@@ -1148,6 +1156,7 @@
  kondou: "근등" # 近藤
  koyama: "소산" # 小山
  maeda: "전전" # 前田
+ maniapoto: "마니아보도" # 麻尼阿保都
  maruyama: "환산" # 丸山
  matsui: "송정" # 松井
  matsumoto: "송본" # 松本
@@ -1165,6 +1174,7 @@
  moriyama: "삼산" # 森山
  murao: "촌미" # 村尾
  murata: "촌전" # 村田
+ muriwhenua: "무리부내우아" # 茂利夫乃宇阿
  nakagawa: "중천" # 中川
  nakai: "중정" # 中井
  nakamori: "중삼" # 中森
@@ -1173,6 +1183,26 @@
  nakao: "중미" # 中尾
  nakata_surname: "중전" # 中田
  nakayama: "중산" # 中山
+ ngai_ta_ki_tamaki: "나이 다이 길 다마길" # 那伊 多伊 吉 多麻吉
+ ngai_takoto: "나이 다고도" # 那伊 多古都
+ ngapuhi: "나부희" # 那夫喜
+ ngati_hine: "나제 희내" # 那帝 喜乃
+ ngati_kahu: "나제 가후" # 那帝 加厚
+ ngati_kuri: "나제 구리" # 那帝 久利
+ ngati_makino: "나제 마길노" # 那帝 麻吉奴
+ ngati_manuhiri: "나제 마노희리" # 那帝 麻奴喜利
+ ngati_maru: "나제 마류" # 那帝 麻留
+ ngati_paoa: "나제 파오아" # 那帝 波烏阿
+ ngati_pikiao: "나제 비길아오" # 那帝 比吉阿烏
+ ngati_pukenga: "나제 부개현가" # 那帝 夫介玄加
+ ngati_rehia: "나제 예희아" # 那帝 禮喜阿
+ ngati_tamaoho: "나제 다마오호" # 那帝 多麻烏好
+ ngati_tamatera: "나제 다마제라" # 那帝 多麻帝羅
+ ngati_te_ata: "나제 제 아다" # 那帝 帝 阿多
+ ngati_te_rangi: "나제 제 난이" # 那帝 帝 蘭伊
+ ngati_toa: "나제 도아" # 那帝 都阿
+ ngati_whanaunga: "나제 화나우나" # 那帝 和那宇那
+ ngati_whatua: "나제 화도아" # 那帝 和都阿
  nishikawa: "서천" # 西川
  nishimura: "서촌" # 西村
  noguchi: "야구" # 野口
@@ -1209,7 +1239,9 @@
  uchida: "내전" # 内田
  ueda: "상전" # 上田
  wada: "화전" # 和田
+ waikato: "화이가도" # 和伊加都
  watanabe: "도변" # 渡辺
+ whaingaroa: "화이나라아" # 和伊那羅阿
  yamada: "산전" # 山田
  yamamoto: "산본" # 山本
  yamashita: "산하" # 山下

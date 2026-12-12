@@ -98,6 +98,7 @@
  masuda_dynasty: "익전" # 益田
  matsuda_dynasty: "송전" # 松田
  matsura_dynasty: "송포" # 松浦
+ maweke_dynasty: "마화개" # 麻和介
  migita_dynasty: "우전" # 右田
  mikamoto_dynasty: "어신본" # 御神本
  minami_dynasty: "남" # 南
@@ -139,6 +140,7 @@
  ootomo_dynasty: "대우" # 大友
  oouchi_dynasty: "대내" # 大内
  oyama_dynasty: "소산" # 小山
+ pili_dynasty: "비리" # 比利
  rokkaku_dynasty: "육각" # 六角
  saga_genji_dynasty: "원" # 源
  sagae_dynasty: "한하강" # 寒河江
@@ -185,6 +187,7 @@
  utsunomiya_dynasty: "우도궁" # 宇都宮
  wachi_dynasty: "화지" # 和智
  waga_dynasty: "화하" # 和賀
+ wakea_dynasty: "화개아" # 和介阿
  washizu_dynasty: "취진" # 鷲津
  watanabe_dynasty: "도변" # 渡辺
  yabe_dynasty: "시부" # 矢部

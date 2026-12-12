@@ -1,0 +1,74 @@
+﻿key	file	before	after	hanja	status	note
+Awanuiarangi	character_names	아와누이아랑이	아화노이아란이	阿和奴伊阿蘭伊	added	
+Hare	character_names	하례	하레	河禮	restored_vanilla_shared	English surname pool shares bare key; restore vanilla globally
+Hewa	character_names	혜화	헤와	兮和	restored_vanilla_shared	Kurdish pool shares bare key; restore vanilla globally
+Hika	character_names	히카	희가	喜加	added	
+Pahatea	character_names	파하테아	파하제아	波河帝阿	added	
+Pekitetahua	character_names	페키테타후아	배길제다후아	倍吉帝多厚阿	added	
+Tainui	character_names	타이누이	다이노이	多伊奴伊	added	
+Tamatekapua	character_names	타마테카푸아	다마제가부아	多麻帝加夫阿	added	
+Taonui	character_names	타오누이	다오노이	多烏奴伊	added	
+Taukau	character_names	타우카우	다우가우	多宇加宇	added	
+Tuahuriri	character_names	투아후리리	도아후리리	都阿厚利利	added	
+Whakarewa	character_names	파카레와	화가례화	和加禮和	added	
+maniapoto	character_names	마니아포토	마니아보도	麻尼阿保都	added	
+muriwhenua	character_names	무리후에누아	무리부내우아	茂利夫乃宇阿	added	
+ngai_ta_ki_tamaki	character_names	응아이 타이 키 타마키	나이 다이 길 다마길	那伊 多伊 吉 多麻吉	added	
+ngai_takoto	character_names	응아이 타코토	나이 다고도	那伊 多古都	added	
+ngapuhi	character_names	응아푸히	나부희	那夫喜	added	
+ngati_hine	character_names	응아티 히네	나제 희내	那帝 喜乃	added	
+ngati_kahu	character_names	응아티 카후	나제 가후	那帝 加厚	added	
+ngati_kuri	character_names	응아티 카후	나제 구리	那帝 久利	added	
+ngati_makino	character_names	응아티 마키노	나제 마길노	那帝 麻吉奴	added	
+ngati_manuhiri	character_names	응아티 마누히리	나제 마노희리	那帝 麻奴喜利	added	
+ngati_maru	character_names	응아티 마루	나제 마류	那帝 麻留	added	
+ngati_paoa	character_names	응아티 파오아	나제 파오아	那帝 波烏阿	added	
+ngati_pikiao	character_names	응아티 피키아오	나제 비길아오	那帝 比吉阿烏	added	
+ngati_pukenga	character_names	응아티 푸켕가	나제 부개현가	那帝 夫介玄加	added	
+ngati_rehia	character_names	나티 레히아	나제 예희아	那帝 禮喜阿	added	
+ngati_tamaoho	character_names	응아티 타마오호	나제 다마오호	那帝 多麻烏好	added	
+ngati_tamatera	character_names	응아티 타마테라	나제 다마제라	那帝 多麻帝羅	added	
+ngati_te_ata	character_names	응아티 테 아타	나제 제 아다	那帝 帝 阿多	added	
+ngati_te_rangi	character_names	응아티 테 랑기	나제 제 난이	那帝 帝 蘭伊	added	
+ngati_toa	character_names	응아티 토아	나제 도아	那帝 都阿	added	
+ngati_whanaunga	character_names	응아티 화나웅가	나제 화나우나	那帝 和那宇那	added	
+ngati_whatua	character_names	응아티 화투아	나제 화도아	那帝 和都阿	added	
+waikato	character_names	와이카토	화이가도	和伊加都	added	
+whaingaroa	character_names	화잉가로아	화이나라아	和伊那羅阿	added	
+name_elepuukahonua	character_names_dynamic	엘레푸우카호누아	이례부우가호노아	伊禮夫宇加好奴阿	added	
+name_hainakolo	character_names_dynamic	하이나콜로	하이나고라	河伊那古羅	added	
+name_hikilena	character_names_dynamic	히킬레나	희길례나	喜吉禮那	added	
+name_hinakeha	character_names_dynamic	히나케하	희나개하	喜那介河	added	
+name_hookamalii	character_names_dynamic	호오카말리이	호오가마리이	好烏加麻利伊	added	
+name_hualani	character_names_dynamic	후아라니	후아란니	厚阿蘭尼	added	
+name_kahai	character_names_dynamic	카하이	가하이	加河伊	added	
+name_kahaimoelea	character_names_dynamic	카하이모엘레아	가하이모이례아	加河伊毛伊禮阿	added	
+name_kahokupohakano	character_names_dynamic	카호쿠포하카노	가호구보하가노	加好久保河加奴	added	
+name_kalanimoeikawaikai	character_names_dynamic	칼라니모에이카와이카이	가란니모이이가화이가이	加蘭尼毛伊伊加和伊加伊	added	
+name_kalapana	character_names_dynamic	칼라파나	가라파나	加羅波那	added	
+name_kalaunuiohua	character_names_dynamic	칼라우누이오후아	가라우노이오후아	加羅宇奴伊烏厚阿	added	
+name_kamauaua	character_names_dynamic	카마우아우아	가마우아우아	加麻宇阿宇阿	added	
+name_kamauliwahine	character_names_dynamic	카마울리와히네	가마우리화희내	加麻宇利和喜乃	added	
+name_kapau	character_names_dynamic	카파우아누아케아	가파우아노아개아	加波宇阿奴阿介阿	added	
+name_kapo	character_names_dynamic	카포	가보	加保	added	
+name_kaumana	character_names_dynamic	카우마나	가우마나	加宇麻那	added	
+name_keaunui	character_names_dynamic	케아우누이	개아우노이	介阿宇奴伊	added	
+name_kekupahaikala	character_names_dynamic	케쿠파하이칼라	개구파하이가라	介久波河伊加羅	added	
+name_keoloewa	character_names_dynamic	케올로에와	개오라이화	介烏羅伊和	added	
+name_kumuhonua	character_names_dynamic	쿠무호누아	구무호노아	久茂好奴阿	added	
+name_laniaiku	character_names_dynamic	라니아이쿠	난니아이구	蘭尼阿伊久	added	
+name_lanileo	character_names_dynamic	라닐레오	난니례오	蘭尼禮烏	added	
+name_luanuu	character_names_dynamic	루아누우	유아노우	留阿奴宇	added	
+name_maihikea	character_names_dynamic	마이히케아	마이희개아	麻伊喜介阿	added	
+name_malamaihanaae	character_names_dynamic	말라마이하나에	마라마이하나아이	麻羅麻伊河那阿伊	added	
+name_maweke	character_names_dynamic	마웨케	마화개	麻和介	added	
+name_moikeha	character_names_dynamic	모이케하	모이개하	毛伊介河	added	
+name_mulielealii	character_names_dynamic	물리엘레알리이	무리이례아리이	茂利伊禮阿利伊	added	
+name_naiolaukea	character_names_dynamic	나이올라우케아	나이오라우개아	那伊烏羅宇介阿	added	
+name_nawele	character_names_dynamic	나웨레	나화례	那和禮	added	
+name_nawele.olelo_hawaii_language	character_names_dynamic	나웨레	나화례	那和禮	added	
+name_nuakea	character_names_dynamic	누아케아	노아개아	奴阿介阿	added	
+name_wehelani	character_names_dynamic	웨헬라니	화혜란니	和兮蘭尼	added	
+maweke_dynasty	dynasty_names	마웨케	마화개	麻和介	added	
+pili_dynasty	dynasty_names	필리	비리	比利	added	
+wakea_dynasty	dynasty_names	와케아	화개아	和介阿	added	

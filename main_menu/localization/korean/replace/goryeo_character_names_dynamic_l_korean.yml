@@ -64,6 +64,7 @@
  name_douyo: "도예" # 道誉
  name_douyo.japanese_language: "당용" # 堂用
  name_eiso: "영조" # 英祖
+ name_elepuukahonua: "이례부우가호노아" # 伊禮夫宇加好奴阿
  name_fen.jurchen_language: "분" # 芬
  name_fuhito: "부비등" # 不比等
  name_fujifusa: "등방" # 藤房
@@ -82,6 +83,7 @@
  name_genshou: "원정" # 元正
  name_genshou.japanese_language: "원정" # 元正
  name_giben: "의변" # 義弁
+ name_hainakolo: "하이나고라" # 河伊那古羅
  name_hanen: "범원" # 範円
  name_haruhisa: "치구" # 治久
  name_hideaki: "수명" # 秀明
@@ -100,6 +102,8 @@
  name_hidetsuna: "수강" # 秀綱
  name_hideyoshi: "수의" # 秀義
  name_hideyuki: "종수" # 宗秀
+ name_hikilena: "희길례나" # 喜吉禮那
+ name_hinakeha: "희나개하" # 喜那介河
  name_hirohide: "희수" # 熈秀
  name_hirohide_alternative: "홍준" # 弘俊
  name_hirohito: "희인" # 熈仁
@@ -133,7 +137,9 @@
  name_hisatsune: "구경" # 久経
  name_honkouin: "본광원" # 本光院
  name_honkouin.japanese_language: "본광원" # 本光院
+ name_hookamalii: "호오가마리이" # 好烏加麻利伊
  name_hua.japanese_language: "화" # 花
+ name_hualani: "후아란니" # 厚阿蘭尼
  name_ieasa: "가조" # 家朝
  name_iechika: "가주" # 家周
  name_iehide: "가수" # 家秀
@@ -202,9 +208,17 @@
  name_kagetsura: "경련" # 景連
  name_kageyori: "경뢰" # 景頼
  name_kageyoshi: "경의" # 景義
+ name_kahai: "가하이" # 加河伊
+ name_kahaimoelea: "가하이모이례아" # 加河伊毛伊禮阿
+ name_kahokupohakano: "가호구보하가노" # 加好久保河加奴
  name_kai_japanese: "해" # 諧
  name_kakoi: "위" # 囲
+ name_kalanimoeikawaikai: "가란니모이이가화이가이" # 加蘭尼毛伊伊加和伊加伊
+ name_kalapana: "가라파나" # 加羅波那
+ name_kalaunuiohua: "가라우노이오후아" # 加羅宇奴伊烏厚阿
  name_kamatari: "겸족" # 鎌足
+ name_kamauaua: "가마우아우아" # 加麻宇阿宇阿
+ name_kamauliwahine: "가마우리화희내" # 加麻宇利和喜乃
  name_kamino: "신야" # 神野
  name_kanefuji: "겸등" # 兼藤
  name_kanefusa: "겸방" # 兼房
@@ -238,17 +252,23 @@
  name_kaneyoshi: "회량" # 懐良
  name_kaneyuki: "겸행" # 兼行
  name_kanezane: "겸실" # 兼実
+ name_kapau: "가파우아노아개아" # 加波宇阿奴阿介阿
+ name_kapo: "가보" # 加保
  name_karage: "익" # 搦
  name_katashi: "고" # 固
  name_katashi_alternative: "견" # 堅
  name_katsukuni: "승국" # 勝国
  name_katsumori: "극성" # 克盛
+ name_kaumana: "가우마나" # 加宇麻那
  name_kazuhito: "양인" # 量仁
  name_kazurawara: "갈원" # 葛原
  name_kazutane: "일윤" # 一胤
  name_kazuuji: "화씨" # 和氏
+ name_keaunui: "개아우노이" # 介阿宇奴伊
  name_keitai: "계체" # 継体
+ name_kekupahaikala: "개구파하이가라" # 介久波河伊加羅
  name_kenkai: "현쾌" # 賢快
+ name_keoloewa: "개오라이화" # 介烏羅伊和
  name_kimifuka: "공심" # 公深
  name_kimihiro: "공광" # 公広
  name_kiminaka: "공중" # 公仲
@@ -339,6 +359,7 @@
  name_koutoku: "효덕" # 孝徳
  name_koutoku.japanese_language: "효덕" # 孝徳
  name_kuginaga: "전영" # 栓永
+ name_kumuhonua: "구무호노아" # 久茂好奴阿
  name_kunifusa: "국방" # 国房
  name_kuniharu: "방치" # 邦治
  name_kunihira: "국평" # 国平
@@ -355,6 +376,11 @@
  name_kuniuji: "국씨" # 国氏
  name_kusakabe: "초벽" # 草壁
  name_kuwata: "상전" # 桑田
+ name_laniaiku: "난니아이구" # 蘭尼阿伊久
+ name_lanileo: "난니례오" # 蘭尼禮烏
+ name_luanuu: "유아노우" # 留阿奴宇
+ name_maihikea: "마이희개아" # 麻伊喜介阿
+ name_malamaihanaae: "마라마이하나아이" # 麻羅麻伊河那阿伊
  name_managa: "진영" # 真永
  name_mao.japanese_language: "진앙" # 眞央
  name_masaaki: "창명" # 昌明
@@ -403,6 +429,7 @@
  name_masayuki: "정행" # 政行
  name_masazane: "아실" # 雅実
  name_matate: "진순" # 真楯
+ name_maweke: "마화개" # 麻和介
  name_mei.japanese_language: "명" # 鳴
  name_michiari: "통유" # 通有
  name_michichika: "통친" # 通親
@@ -471,6 +498,7 @@
  name_mochihira: "용평" # 用平
  name_mochimoto: "지간" # 持幹
  name_mochishige: "무중" # 茂重
+ name_moikeha: "모이개하" # 毛伊介河
  name_mongke.mongolian_language: "몽가" # 蒙哥
  name_monmu: "문무" # 文武
  name_moriakira: "성명" # 盛明
@@ -552,6 +580,7 @@
  name_motouji: "기씨" # 基氏
  name_motoyoshi: "기의" # 基義
  name_muchimaro: "무지마려" # 武智麻呂
+ name_mulielealii: "무리이례아리이" # 茂利伊禮阿利伊
  name_muneatsu: "종돈" # 宗敦
  name_munechika: "종친" # 宗親
  name_munefuji: "종등" # 宗藤
@@ -631,6 +660,7 @@
  name_nagayoshi: "장의" # 長義
  name_nagazumi: "영순" # 永純
  name_nagazumi_alternative: "영징" # 永澄
+ name_naiolaukea: "나이오라우개아" # 那伊烏羅宇介阿
  name_nakaaki: "중추" # 仲秋
  name_nakamasa: "중정" # 中正
  name_nakamasa_alternative: "중정" # 仲政
@@ -663,6 +693,8 @@
  name_nariyori: "성뢰" # 成頼
  name_nariyoshi: "성량" # 成良
  name_nariyuki: "성행" # 成行
+ name_nawele: "나화례" # 那和禮
+ name_nawele.olelo_hawaii_language: "나화례" # 那和禮
  name_nichijou: "일정" # 日静
  name_nichijou.japanese_language: "일승" # 日乗
  name_noboru: "승" # 昇
@@ -722,6 +754,7 @@
  name_noriyori: "범뢰" # 範頼
  name_noriyoshi: "의량" # 義良
  name_noriyuki: "칙행" # 則幸
+ name_nuakea: "노아개아" # 奴阿介阿
  name_oanenokimi: "소자군" # 小姉君
  name_okihito: "흥인" # 興仁
  name_okisada: "거정" # 居貞
@@ -1279,6 +1312,7 @@
  name_ujiyuki: "씨행" # 氏幸
  name_uona: "어명" # 魚名
  name_washitori: "취취" # 鷲取
+ name_wehelani: "화혜란니" # 和兮蘭尼
  name_wen.jurchen_language: "문" # 文
  name_yabezenni: "시부선니" # 矢部禅尼
  name_yamabe: "산부" # 山部

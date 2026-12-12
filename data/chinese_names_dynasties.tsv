@@ -1,0 +1,16 @@
+﻿dynasty_id	name_key	hanja	reading	status
+rtr_tianwan_xu_dynasty	name_xu	徐	서	underlying_name_key_reviewed
+rtr_chen_dynasty	name_chen	陳	진	underlying_name_key_reviewed
+rtr_wu_zhang_dynasty	name_zhang1	張	장	underlying_name_key_reviewed
+rtr_fang_dynasty	name_fang1	方	방	underlying_name_key_reviewed
+rtr_mao_dynasty	name_mao	毛	모	underlying_name_key_reviewed
+rtr_xia_ming_dynasty	name_ming	明	명	underlying_name_key_reviewed
+rtr_guo_dynasty	name_guo	郭	곽	underlying_name_key_reviewed
+rtr_ming_zhu_dynasty	name_zhu	朱	주	underlying_name_key_reviewed
+rtr_nanping_chen_dynasty	name_chen	陳	진	underlying_name_key_reviewed
+rtr_dongguan_he_dynasty	name_he22	何	하	underlying_name_key_reviewed
+rtr_li_dynasty	name_li31	李	이	underlying_name_key_reviewed
+rtr_bayad_dynasty	bayad_dynasty			non_chinese_dynasty_preserved
+rtr_han_dynasty	name_han2	韓	한	underlying_name_key_reviewed
+rtr_li_zicheng_dynasty	name_li31	李	이	underlying_name_key_reviewed
+rtr_ming_ma_dynasty	name_ma	馬	마	underlying_name_key_reviewed

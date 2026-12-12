@@ -6284,3 +6284,14 @@
  name_zu.classical_chinese_language: "조" # 祖
  name_zu.northern_mandarin_dialect: "조" # 祖
  name_zu.southern_mandarin_dialect: "조" # 祖
+
+ # Phase 9b: non-Han Chinese regional and shared name pools
+ name_bayan.turkic_language: "백안" # 伯顔
+ name_bolot.kipchak_language: "보로특" # 保路特
+ name_dolma.tibetan_language: "탁마" # 卓瑪
+ name_kai.kachinic_language: "개" # 介
+ name_ke.hmong_language: "가" # 加
+ name_kim.hmong_language: "금" # 金
+ name_lu.kachinic_language: "루" # 樓
+ name_tashi.kachinic_language: "찰서" # 扎西
+ name_tashi.tibetan_language: "찰서" # 扎西

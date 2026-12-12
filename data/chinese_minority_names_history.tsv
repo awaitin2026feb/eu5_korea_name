@@ -1,0 +1,14 @@
+﻿historical_id	culture	language	first_name_key	output	status	dynasty	dynasty_status
+mma_hkan_hpa	dai_culture	dai_dialect	Hkan_Hpa	간파	add	hso_dynasty	dynasty_not_changed
+cld_duan_guang	bai_culture	bai_language	Guang	광	same	duan_dynasty	add
+ere_eretna	uyghur_culture	turkic_language	name_ala.name_al_din		protect	eretnids_dynasty	dynasty_not_changed
+ere_suli	uyghur_culture	turkic_language	Suli	술리	protect		none
+ere_toga	uyghur_culture	turkic_language	Toga	토가	same		none
+ere_isfahan	uyghur_culture	turkic_language	Isfahan_Shah	이스파한 샤	protect		none
+tib_zangpo_pal	utsang_culture	tibetan_language	Zangpo_Pal	상파팔	add	khon_dynasty	add
+tib_namkha_lekpa	utsang_culture	tibetan_language	Namkha_Lekpa	남가력파	add	khon_dynasty	add
+pur_punyamalla	utsang_culture	tibetan_language	Punyamalla	푸냐말라	protect	purang_dynasty	dynasty_not_changed
+pur_prthivimalla	utsang_culture	tibetan_language	Prthivimalla	프르티비말라	protect	purang_dynasty	dynasty_not_changed
+mar_rinchen	ladakh_culture	tibetan_language	Rinchen	인흠	add	lhachen_dynasty	dynasty_not_changed
+qch_uruktemur	uyghur_culture	turkic_language	Uruktemur	올륵첩목아	add	udan_dynasty	dynasty_not_changed
+mlb_telheipa	meitei_culture	meitei_language	Telheipa	첩해파	add	kangleipak_dynasty	dynasty_not_changed

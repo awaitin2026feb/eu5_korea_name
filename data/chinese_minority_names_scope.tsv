@@ -1,0 +1,19 @@
+﻿language	parent	direct_pool_keys	cultures	culture_count	audit_status	note
+hmong_language		98	hmong_culture,yao_china_culture	2	{"add":75,"same":18,"protect":4,"existing_protected":1}	직접 풀
+yi_language		43	derung_culture,hani_culture,jino_culture,lahu_culture,lisu_culture,nashi_culture,ngacang_culture,nu_culture,pumi_culture,yi_culture	10	{"protect":4,"add":26,"same":13}	직접 풀
+qiangic_language		43	baima_culture,gyalrong_culture,mi_niah_culture,rma_culture	4	{"protect":4,"add":26,"same":13}	직접 풀
+tujia_language		43	tujia_culture	1	{"protect":4,"add":26,"same":13}	직접 풀
+bai_language		43	bai_culture	1	{"protect":4,"add":27,"same":14}	직접 풀
+zhuang_language		356	zhuang_culture	1	{"same":87,"add":245,"protect":24}	직접 풀
+kam_language		356	kam_culture,maonan_culture,mulam_culture,sui_culture	4	{"same":87,"add":245,"protect":24}	직접 풀
+hlai_language		356	hlai_culture	1	{"same":87,"add":245,"protect":24}	직접 풀
+kra_language		356	bo_culture,gelao_culture	2	{"same":87,"add":245,"protect":24}	직접 풀
+dai_dialect	tai_language	0	dai_culture	1	{"add":1}	tai_language 상위 풀 포함
+tai_language		358		0	{"same":87,"add":247,"protect":24}	직접 풀
+palaungic_language		70	blang_culture,lawa_culture,palaung_culture,wa_culture	4	{"protect":58,"add":9,"existing_protected":1,"same":2}	직접 풀
+kachinic_language		148	jingpo_culture,kado_culture	2	{"add":107,"same":36,"protect":5}	직접 풀
+tibetan_language		179	amdowa_culture,balti_culture,changpa_culture,gurung_culture,khampa_culture,kirati_culture,ladakh_culture,limbu_culture,magar_culture,monpa_culture,newar_culture,ngalop_culture,sherpa_culture,sikkim_culture,tamang_culture,tebbu_culture,utsang_culture	17	{"add":139,"same":31,"protect":14}	직접 풀
+turkic_language		332	chelkans_culture,khakas_culture,kumandin_culture,sakha_culture,shor_culture,soyot_culture,tubalar_culture,tuvan_culture,uyghur_culture	9	{"add":226,"same":77,"protect":12,"existing_protected":22}	직접 풀
+kipchak_language		130	astrakhani,balkar_culture,bashkir,crimean,cuman_culture,karachay_culture,kazani,kumyk_culture,kyrgyz_culture,mishar,nogai,telengit_culture,teleut_culture,uzbek_culture,yerle_qaliq_culture	15	{"protect":47,"add":62,"same":20,"existing_protected":1}	직접 풀
+turkmen_dialect	turkish_language	156	qashqai_culture,salar_culture,turkmen_culture,turkoman_culture	4	{"add":99,"protect":43,"same":13,"existing_protected":1}	자체 풀만 검토; turkish_language 상위 풀 미검증
+meitei_language		227	karbi_culture,meitei_culture,mishmi_culture,naga_culture,tani_culture,zo_culture	6	{"add":171,"same":50,"protect":6}	직접 풀

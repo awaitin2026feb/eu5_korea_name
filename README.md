@@ -147,3 +147,7 @@ Windows에서 저장소를 복제한 뒤 저장소 폴더의 PowerShell에서 `.
 ## 2026-12-12 고려식 인명 9차 — 중국어권
 
 중국어족 12개 언어·관화 방언 2개, 문화 정의 64개. 고유 생성 풀 353개(복합 70개), 구성 및 가문·추가 중국어 표기 키 총 336개를 검토. 신규 4757개, 기존 모드 키 0개 교정. 한자 없는 name_bo와 비대상 공유 기본 키 46개 보호. 일반 3192, 동적 6283, 가문 202, 전체 인명 9677개, 지명 661개 포함 10338개. 제공 역사 인물 파일에서 직접 중국어권 문화 ID 참조 없음; rtr 가문 15개의 name 참조 확인. 복합 이름 어중 독음과 엔진 우선순위, 미제공 이벤트 인물 및 실제 세이브 적용은 미검증. 중국 내 비한족은 Phase 9b로 분류. [9차 보고서](docs/chinese_names_2026-12-12.md) · [이름 풀](data/chinese_names_pool.tsv) · [언어별 감사표](data/chinese_names_audit.tsv) · [변경 내역](data/chinese_names_revision.tsv) · [가문 참조](data/chinese_names_dynasties.tsv) · [비한족 범위](data/chinese_minority_scope.tsv).
+
+## 2026-12-12 고려식 인명 9b차 — 중국 내 비한족 및 공유 인명
+
+18개 언어/방언(다이의 상위 tai_language 포함), 연결 문화 정의 84개(중국 밖 공용 사용자 포함). 고유 생성 풀 1,731개, 언어별 변형과 역사 인물을 포함한 감사 행 1,749개. 신규 1159개, 동일 350개, 공유/외래 이름 보호 214개, 기존 보호 override 26개 유지. 대리 단씨(段), 사캬 관씨(款)를 교정하고 티베트 현대 한자 음차를 일부 참고했다. 나머지는 바닐라 한국어 음역을 바탕으로 한 창작 근사 음차. 공용 타이·튀르크·티베트 등은 중국 밖에서도 바뀔 수 있다. 기존 키 보존. 인명 10836개(일반 4340, 동적 6292, 가문 204), 지명 661개 포함 총 11497개. 실제 게임 및 세이브 검증은 남아 있다. [9b 보고서](docs/chinese_minority_names_2026-12-12.md) · [전체 감사표](data/chinese_minority_names_audit.tsv) · [변경 내역](data/chinese_minority_names_revision.tsv) · [범위](data/chinese_minority_names_scope.tsv) · [공유 키](data/chinese_minority_names_shared_keys.tsv) · [역사 인물](data/chinese_minority_names_history.tsv) · [세이브 집계](data/chinese_minority_names_save_coverage.tsv).

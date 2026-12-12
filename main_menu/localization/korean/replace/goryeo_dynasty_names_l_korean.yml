@@ -203,3 +203,7 @@
 
  # Phase 8: Indonesian and Indian Ocean names
  siri_sanga_bo_dynasty: "시리산가보덕이나사특이" # 施利山加保德伊那斯特伊
+
+ # Phase 9b: non-Han Chinese regional and shared name pools
+ duan_dynasty: "단" # 段
+ khon_dynasty: "관" # 款

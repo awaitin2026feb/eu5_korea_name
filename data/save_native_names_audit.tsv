@@ -1,0 +1,553 @@
+﻿culture	language	field	original_key	output_key	korean	status	references
+betsimisaraka_culture	malagasy_language	dynasty	ankazobe	ankazobe		geographic_or_unresolved_dynasty_deferred	4
+betsimisaraka_culture	malagasy_language	first_name	Harena	Harena	하례나	added	1
+betsimisaraka_culture	malagasy_language	first_name	Laingo	Laingo	나이고	added	1
+betsimisaraka_culture	malagasy_language	first_name	Mamisoa	Mamisoa	마미소아	added	1
+betsimisaraka_culture	malagasy_language	first_name	Miahy	Miahy	미아희	added	1
+betsimisaraka_culture	malagasy_language	first_name	Narindra	Narindra	나림다라	added	1
+betsimisaraka_culture	malagasy_language	first_name	Tiavina	Tiavina	제아비나	added	1
+betsimisaraka_culture	malagasy_language	last_name	Andrianantenaina	Andrianantenaina	안지리아남제내나	added	1
+betsimisaraka_culture	malagasy_language	last_name	Rado	Rado	나도	added	1
+betsimisaraka_culture	malagasy_language	last_name	Rakotoarisoa	Rakotoarisoa	나고도아리소아	added	1
+dhivehi_culture	sinhala_language	dynasty	anantapur	anantapur		geographic_or_unresolved_dynasty_deferred	1
+dhivehi_culture	sinhala_language	dynasty	maldives_province	maldives_province		geographic_or_unresolved_dynasty_deferred	3
+dhivehi_culture	sinhala_language	dynasty	rayadurga	rayadurga		geographic_or_unresolved_dynasty_deferred	2
+dhivehi_culture	sinhala_language	first_name	Ayasmantha	Ayasmantha	아야사만타	added	1
+dhivehi_culture	sinhala_language	first_name	Damati	Damati	다마제	added	1
+dhivehi_culture	sinhala_language	first_name	Jhita	Jhita	지타	vanilla_equal	1
+dhivehi_culture	sinhala_language	first_name	Padita	Padita	파지타	added	1
+dhivehi_culture	sinhala_language	first_name	Paduma	Paduma	파도마	added	1
+dhivehi_culture	sinhala_language	first_name	Siriguta	Siriguta	시리구타	vanilla_equal	1
+dhivehi_culture	sinhala_language	first_name	Siripali	Siripali	시리파리	added	1
+dhivehi_culture	sinhala_language	last_name	Atapattu	Atapattu	아다파도	added	1
+evenk_culture	evenk_language	first_name	Temulen	Temulen	첩목륜	previous_mod	1
+evenk_culture	evenk_language	last_name	Giv_ynkeev	Giv_ynkeev	길부인개부	previous_mod	1
+haixi_culture	jurchen_language	dynasty	Ekhirit	Ekhirit	야극흑리특	previous_mod	6
+haixi_culture	jurchen_language	dynasty	baldan_bereeven	baldan_bereeven		geographic_or_unresolved_dynasty_deferred	5
+haixi_culture	jurchen_language	first_name	Bumbutai	Bumbutai	포목포태	previous_mod	1
+haixi_culture	jurchen_language	first_name	Daisan	Daisan	대선	previous_mod	1
+haixi_culture	jurchen_language	first_name	Fulu	Fulu	부록	previous_mod	1
+haixi_culture	jurchen_language	first_name	Hejia	Hejia	화가	previous_mod	2
+haixi_culture	jurchen_language	first_name	Hejing	Hejing	화경	previous_mod	1
+haixi_culture	jurchen_language	first_name	Hongshi	Hongshi	홍시	vanilla_equal	1
+haixi_culture	jurchen_language	first_name	Hooge	Hooge	호격	previous_mod	1
+haixi_culture	jurchen_language	first_name	Hung_Li	Hung_Li	홍력	previous_mod	1
+haixi_culture	jurchen_language	first_name	Yintang	Yintang	윤당	previous_mod	1
+haixi_culture	jurchen_language	first_name	Yinzhi	Yinzhi	윤지	previous_mod	1
+haixi_culture	jurchen_language	first_name	Zhongchun	Zhongchun	중순	previous_mod	1
+haixi_culture	jurchen_language	first_name	Zhongxian	Zhongxian	중헌	previous_mod	2
+haixi_culture	jurchen_language	first_name	name_fen	name_fen.jurchen_language	분	previous_mod	1
+haixi_culture	jurchen_language	last_name	Hoogle	Hoogle	호격이	previous_mod	1
+haixi_culture	jurchen_language	last_name	In_Jen	In_Jen	윤진	previous_mod	1
+haixi_culture	jurchen_language	last_name	Sibeoci_Fiyanggu	Sibeoci_Fiyanggu	석보제편고	previous_mod	1
+haixi_culture	jurchen_language	last_name	Zhongcheng	Zhongcheng	중승	previous_mod	1
+hurga_culture	nanai_language	dynasty	amur_estuary_province	amur_estuary_province		geographic_or_unresolved_dynasty_deferred	3
+hurga_culture	nanai_language	dynasty	simmi	simmi		geographic_or_unresolved_dynasty_deferred	5
+hurga_culture	nanai_language	dynasty	sutara	sutara		geographic_or_unresolved_dynasty_deferred	2
+hurga_culture	nanai_language	dynasty	tumnin_province	tumnin_province		geographic_or_unresolved_dynasty_deferred	6
+hurga_culture	nanai_language	first_name	Aiaan	Aiaan	아이안	previous_mod	1
+hurga_culture	nanai_language	first_name	Aiyyna	Aiyyna	아이나	previous_mod	2
+hurga_culture	nanai_language	first_name	Dygyn	Dygyn	지근	previous_mod	1
+hurga_culture	nanai_language	first_name	Dzeve	Dzeve	제배	previous_mod	2
+hurga_culture	nanai_language	first_name	Giv_ynkeev	Giv_ynkeev	길부인개부	previous_mod	2
+hurga_culture	nanai_language	first_name	Kharyskhan	Kharyskhan	하리사한	previous_mod	2
+hurga_culture	nanai_language	first_name	Kydaana	Kydaana	길다안나	previous_mod	1
+hurga_culture	nanai_language	first_name	Naryiaana	Naryiaana	나리야안나	previous_mod	1
+hurga_culture	nanai_language	first_name	Nute_nli	Nute_nli	노덕은리	previous_mod	1
+hurga_culture	nanai_language	first_name	Singekte	Singekte	신개극덕	previous_mod	2
+hurga_culture	nanai_language	first_name	Sunke	Sunke	손개	previous_mod	1
+hurga_culture	nanai_language	first_name	Tanat	Tanat	다납	previous_mod	1
+hurga_culture	nanai_language	first_name	Tchotghtguerele	Tchotghtguerele	초특구례륵	previous_mod	2
+hurga_culture	nanai_language	last_name	Dersu	Dersu	덕이소	previous_mod	1
+hurga_culture	nanai_language	last_name	Dygyn	Dygyn	지근	previous_mod	1
+hurga_culture	nanai_language	last_name	Kyytymei	Kyytymei	길이제매	previous_mod	1
+hurga_culture	nanai_language	last_name	Tchotghtguerele	Tchotghtguerele	초특구례륵	previous_mod	1
+javanese_culture	javanese_language	first_name	Jayakatwang	Jayakatwang	도야갈왕	added	1
+javanese_culture	javanese_language	first_name	Ratno	Ratno	나특노	added	1
+javanese_culture	javanese_language	first_name	Wiranto	Wiranto	위란도	added	1
+javanese_culture	javanese_language	last_name	Eko	Eko	이고	added	1
+javanese_culture	javanese_language	last_name	Kertanegara	Kertanegara	갈아타내가라	added	1
+javanese_culture	javanese_language	last_name	Suyono	Suyono	수요노	vanilla_equal	1
+jurchen_culture	jurchen_language	dynasty	gaizhou	gaizhou		geographic_or_unresolved_dynasty_deferred	3
+jurchen_culture	jurchen_language	dynasty	noto_ussuri	noto_ussuri		geographic_or_unresolved_dynasty_deferred	4
+jurchen_culture	jurchen_language	first_name	Chengjun	Chengjun	승균	previous_mod	1
+jurchen_culture	jurchen_language	first_name	Fulin	Fulin	복림	previous_mod	1
+jurchen_culture	jurchen_language	first_name	Hexiao	Hexiao	화효	previous_mod	1
+jurchen_culture	jurchen_language	first_name	Yinreng	Yinreng	윤잉	previous_mod	1
+jurchen_culture	jurchen_language	first_name	name_fen	name_fen.jurchen_language	분	previous_mod	2
+jurchen_culture	jurchen_language	first_name	name_jian	name_jian.jurchen_language	간	previous_mod	1
+jurchen_culture	jurchen_language	first_name	name_wen	name_wen.jurchen_language	문	previous_mod	1
+jurchen_culture	jurchen_language	last_name	Fuman	Fuman	복만	previous_mod	1
+kanaka_maoli_culture	olelo_hawaii_language	dynasty	hawaii_province	hawaii_province		geographic_or_unresolved_dynasty_deferred	2
+kanaka_maoli_culture	olelo_hawaii_language	dynasty	ka_u	ka_u		geographic_or_unresolved_dynasty_deferred	3
+kanaka_maoli_culture	olelo_hawaii_language	dynasty	kaua_i	kaua_i		geographic_or_unresolved_dynasty_deferred	4
+kanaka_maoli_culture	olelo_hawaii_language	dynasty	kaukura_atoll	kaukura_atoll		geographic_or_unresolved_dynasty_deferred	1
+kanaka_maoli_culture	olelo_hawaii_language	dynasty	kiritimati	kiritimati		geographic_or_unresolved_dynasty_deferred	5
+kanaka_maoli_culture	olelo_hawaii_language	dynasty	kohala	kohala		geographic_or_unresolved_dynasty_deferred	2
+kanaka_maoli_culture	olelo_hawaii_language	dynasty	kona	kona		geographic_or_unresolved_dynasty_deferred	5
+kanaka_maoli_culture	olelo_hawaii_language	dynasty	lahaina	lahaina		geographic_or_unresolved_dynasty_deferred	4
+kanaka_maoli_culture	olelo_hawaii_language	dynasty	luanuu_dynasty	luanuu_dynasty	유아노우	added	16
+kanaka_maoli_culture	olelo_hawaii_language	dynasty	mangareva	mangareva		geographic_or_unresolved_dynasty_deferred	2
+kanaka_maoli_culture	olelo_hawaii_language	dynasty	manuae_atoll	manuae_atoll		geographic_or_unresolved_dynasty_deferred	3
+kanaka_maoli_culture	olelo_hawaii_language	dynasty	maui	maui		geographic_or_unresolved_dynasty_deferred	12
+kanaka_maoli_culture	olelo_hawaii_language	dynasty	maui_province	maui_province		geographic_or_unresolved_dynasty_deferred	1
+kanaka_maoli_culture	olelo_hawaii_language	dynasty	moloka_i	moloka_i		geographic_or_unresolved_dynasty_deferred	2
+kanaka_maoli_culture	olelo_hawaii_language	dynasty	niue	niue		geographic_or_unresolved_dynasty_deferred	5
+kanaka_maoli_culture	olelo_hawaii_language	dynasty	nuku_hiva	nuku_hiva		geographic_or_unresolved_dynasty_deferred	4
+kanaka_maoli_culture	olelo_hawaii_language	dynasty	nukufetau_atoll	nukufetau_atoll		geographic_or_unresolved_dynasty_deferred	5
+kanaka_maoli_culture	olelo_hawaii_language	dynasty	nukunonu_atoll	nukunonu_atoll		geographic_or_unresolved_dynasty_deferred	4
+kanaka_maoli_culture	olelo_hawaii_language	dynasty	nukutavake	nukutavake		geographic_or_unresolved_dynasty_deferred	3
+kanaka_maoli_culture	olelo_hawaii_language	dynasty	rangiroa_atoll	rangiroa_atoll		geographic_or_unresolved_dynasty_deferred	2
+kanaka_maoli_culture	olelo_hawaii_language	dynasty	rapa_nui	rapa_nui		geographic_or_unresolved_dynasty_deferred	1
+kanaka_maoli_culture	olelo_hawaii_language	dynasty	tabuaeran	tabuaeran		geographic_or_unresolved_dynasty_deferred	3
+kanaka_maoli_culture	olelo_hawaii_language	dynasty	taenga_atoll	taenga_atoll		geographic_or_unresolved_dynasty_deferred	5
+kanaka_maoli_culture	olelo_hawaii_language	dynasty	taungataki_atoll	taungataki_atoll		geographic_or_unresolved_dynasty_deferred	12
+kanaka_maoli_culture	olelo_hawaii_language	dynasty	tikehau_atoll	tikehau_atoll		geographic_or_unresolved_dynasty_deferred	1
+kanaka_maoli_culture	olelo_hawaii_language	dynasty	uvea_atoll	uvea_atoll		geographic_or_unresolved_dynasty_deferred	4
+kanaka_maoli_culture	olelo_hawaii_language	first_name	Aoraki	Aoraki	아오라길	previous_mod	2
+kanaka_maoli_culture	olelo_hawaii_language	first_name	Atuamatua	Atuamatua	아도아마도아	added	2
+kanaka_maoli_culture	olelo_hawaii_language	first_name	Auha	Auha	아우하	vanilla_equal	1
+kanaka_maoli_culture	olelo_hawaii_language	first_name	Hare	Hare	하례	added	1
+kanaka_maoli_culture	olelo_hawaii_language	first_name	Hewa	Hewa	혜화	added	2
+kanaka_maoli_culture	olelo_hawaii_language	first_name	Hikuroroa	Hikuroroa	희구라라아	shared_with_other_target	5
+kanaka_maoli_culture	olelo_hawaii_language	first_name	Hinaki	Hinaki	비나길	previous_mod	1
+kanaka_maoli_culture	olelo_hawaii_language	first_name	Hineraho	Hineraho	희내라호	added	2
+kanaka_maoli_culture	olelo_hawaii_language	first_name	Hotete	Hotete	호제제	previous_mod	2
+kanaka_maoli_culture	olelo_hawaii_language	first_name	Hoturapa	Hoturapa	호도라파	added	1
+kanaka_maoli_culture	olelo_hawaii_language	first_name	Hotuwaipara	Hotuwaipara	호도화이파라	added	7
+kanaka_maoli_culture	olelo_hawaii_language	first_name	Houmaitawhiti	Houmaitawhiti	후마이다우희제	added	2
+kanaka_maoli_culture	olelo_hawaii_language	first_name	Ihenga	Ihenga	이현가	previous_mod	2
+kanaka_maoli_culture	olelo_hawaii_language	first_name	Kahumatamomoe	Kahumatamomoe	가후마다모이	previous_mod	1
+kanaka_maoli_culture	olelo_hawaii_language	first_name	Kahungunu	Kahungunu	가홍구노	previous_mod	1
+kanaka_maoli_culture	olelo_hawaii_language	first_name	Kakeroa	Kakeroa	가개라아	previous_mod	1
+kanaka_maoli_culture	olelo_hawaii_language	first_name	Kupe	Kupe	구배	previous_mod	1
+kanaka_maoli_culture	olelo_hawaii_language	first_name	Kuraimonoa	Kuraimonoa	구라이모노아	added	2
+kanaka_maoli_culture	olelo_hawaii_language	first_name	Kuramarotini	Kuramarotini	구라마라제니	added	3
+kanaka_maoli_culture	olelo_hawaii_language	first_name	Mahanga	Mahanga	마한가	previous_mod	1
+kanaka_maoli_culture	olelo_hawaii_language	first_name	Manaia	Manaia	마내야	previous_mod	2
+kanaka_maoli_culture	olelo_hawaii_language	first_name	Matakerepo	Matakerepo	마다개례보	added	8
+kanaka_maoli_culture	olelo_hawaii_language	first_name	Mataroria	Mataroria	마다라리아	previous_mod	1
+kanaka_maoli_culture	olelo_hawaii_language	first_name	Matenga	Matenga	마제나	previous_mod	3
+kanaka_maoli_culture	olelo_hawaii_language	first_name	Mokotorea	Mokotorea	모고도례아	shared_with_other_target	2
+kanaka_maoli_culture	olelo_hawaii_language	first_name	Motiti	Motiti	모제제	previous_mod	3
+kanaka_maoli_culture	olelo_hawaii_language	first_name	Mutanga	Mutanga	무다나	previous_mod	9
+kanaka_maoli_culture	olelo_hawaii_language	first_name	Muturangi	Muturangi	무도라이	previous_mod	1
+kanaka_maoli_culture	olelo_hawaii_language	first_name	Ngahue	Ngahue	나후이	previous_mod	2
+kanaka_maoli_culture	olelo_hawaii_language	first_name	Ngamautaurua	Ngamautaurua	나마우다우류아	added	1
+kanaka_maoli_culture	olelo_hawaii_language	first_name	Ngatoroirangi	Ngatoroirangi	나도라이란이	added	1
+kanaka_maoli_culture	olelo_hawaii_language	first_name	Ohomairangi	Ohomairangi	오호마이란이	added	1
+kanaka_maoli_culture	olelo_hawaii_language	first_name	Pokaia	Pokaia	보가이아	added	1
+kanaka_maoli_culture	olelo_hawaii_language	first_name	Pokohiwitahi	Pokohiwitahi	보고희우이다희	added	3
+kanaka_maoli_culture	olelo_hawaii_language	first_name	Puketapu	Puketapu	부개다부	added	1
+kanaka_maoli_culture	olelo_hawaii_language	first_name	Rerekitaiari	Rerekitaiari	예례길다이아리	added	5
+kanaka_maoli_culture	olelo_hawaii_language	first_name	Reretua	Reretua	예례도아	previous_mod	5
+kanaka_maoli_culture	olelo_hawaii_language	first_name	Rewa	Rewa	예화	previous_mod	1
+kanaka_maoli_culture	olelo_hawaii_language	first_name	Ritua	Ritua	이도아	previous_mod	1
+kanaka_maoli_culture	olelo_hawaii_language	first_name	Rongokahe	Rongokahe	용고가혜	added	2
+kanaka_maoli_culture	olelo_hawaii_language	first_name	Rongorongo	Rongorongo	용고룡고	previous_mod	4
+kanaka_maoli_culture	olelo_hawaii_language	first_name	Ruatara	Ruatara	유아다라	previous_mod	1
+kanaka_maoli_culture	olelo_hawaii_language	first_name	Ruiha	Ruiha	유이하	previous_mod	4
+kanaka_maoli_culture	olelo_hawaii_language	first_name	Taewhenua	Taewhenua	다이화내우아	added	1
+kanaka_maoli_culture	olelo_hawaii_language	first_name	Taneroroa	Taneroroa	다내라라아	added	3
+kanaka_maoli_culture	olelo_hawaii_language	first_name	Tarataraika	Tarataraika	다라다라이가	added	1
+kanaka_maoli_culture	olelo_hawaii_language	first_name	Tautoki	Tautoki	다우도길	previous_mod	1
+kanaka_maoli_culture	olelo_hawaii_language	first_name	Toto	Toto	도도	previous_mod	1
+kanaka_maoli_culture	olelo_hawaii_language	first_name	Tuhikura	Tuhikura	도비구라	previous_mod	2
+kanaka_maoli_culture	olelo_hawaii_language	first_name	Turakautahi	Turakautahi	도라가우다비	previous_mod	1
+kanaka_maoli_culture	olelo_hawaii_language	first_name	Turikatuku	Turikatuku	도리가도구	previous_mod	2
+kanaka_maoli_culture	olelo_hawaii_language	first_name	Uenuku	Uenuku	우이노구	previous_mod	2
+kanaka_maoli_culture	olelo_hawaii_language	first_name	Waipuna	Waipuna	화이부나	previous_mod	2
+kanaka_maoli_culture	olelo_hawaii_language	first_name	Whaitiri	Whaitiri	화이제리	previous_mod	3
+kanaka_maoli_culture	olelo_hawaii_language	first_name	Whakaaria	Whakaaria	화가아리아	added	1
+kanaka_maoli_culture	olelo_hawaii_language	first_name	Whakaturia	Whakaturia	화가도리아	added	1
+kanaka_maoli_culture	olelo_hawaii_language	last_name	Aperahama	Aperahama	아배라하마	added	1
+kanaka_maoli_culture	olelo_hawaii_language	last_name	Atuamatua	Atuamatua	아도아마도아	added	1
+kanaka_maoli_culture	olelo_hawaii_language	last_name	Hapekituaraki	Hapekituaraki	하배길도아라길	added	1
+kanaka_maoli_culture	olelo_hawaii_language	last_name	Hikuroroa	Hikuroroa	희구라라아	shared_with_other_target	2
+kanaka_maoli_culture	olelo_hawaii_language	last_name	Hineraho	Hineraho	희내라호	added	1
+kanaka_maoli_culture	olelo_hawaii_language	last_name	Hongi	Hongi	홍이	vanilla_equal	1
+kanaka_maoli_culture	olelo_hawaii_language	last_name	Kirikirikatata	Kirikirikatata	길리길리가다다	added	1
+kanaka_maoli_culture	olelo_hawaii_language	last_name	Manaia	Manaia	마내야	previous_mod	1
+kanaka_maoli_culture	olelo_hawaii_language	last_name	Mokotorea	Mokotorea	모고도례아	shared_with_other_target	1
+kanaka_maoli_culture	olelo_hawaii_language	last_name	Muturangi	Muturangi	무도라이	previous_mod	2
+kanaka_maoli_culture	olelo_hawaii_language	last_name	Ngamautaurua	Ngamautaurua	나마우다우류아	added	1
+kanaka_maoli_culture	olelo_hawaii_language	last_name	Nukutawhiti	Nukutawhiti	노구다우희제	added	1
+kanaka_maoli_culture	olelo_hawaii_language	last_name	Paraoa	Paraoa	파라아	previous_mod	1
+kanaka_maoli_culture	olelo_hawaii_language	last_name	Pokohiwitahi	Pokohiwitahi	보고희우이다희	added	1
+kanaka_maoli_culture	olelo_hawaii_language	last_name	Puketapu	Puketapu	부개다부	added	1
+kanaka_maoli_culture	olelo_hawaii_language	last_name	Rangitihi	Rangitihi	나이제비	previous_mod	1
+kanaka_maoli_culture	olelo_hawaii_language	last_name	Ritua	Ritua	이도아	previous_mod	1
+kanaka_maoli_culture	olelo_hawaii_language	last_name	Ruanui	Ruanui	유아노이	previous_mod	1
+kanaka_maoli_culture	olelo_hawaii_language	last_name	Tautoki	Tautoki	다우도길	previous_mod	1
+kanaka_maoli_culture	olelo_hawaii_language	last_name	Toto	Toto	도도	previous_mod	1
+kanaka_maoli_culture	olelo_hawaii_language	last_name	Whatonga	Whatonga	화도나	previous_mod	2
+kyushu_culture	japanese_language	dynasty	So	So	종	added	2
+kyushu_culture	japanese_language	dynasty	ashikita	ashikita		geographic_or_unresolved_dynasty_deferred	2
+kyushu_culture	japanese_language	dynasty	gujou	gujou		geographic_or_unresolved_dynasty_deferred	5
+kyushu_culture	japanese_language	dynasty	hata_dynasty	hata_dynasty	파다	previous_mod	1
+kyushu_culture	japanese_language	dynasty	hayami	hayami		geographic_or_unresolved_dynasty_deferred	6
+kyushu_culture	japanese_language	dynasty	kuma	kuma		geographic_or_unresolved_dynasty_deferred	1
+kyushu_culture	japanese_language	dynasty	matsumoto	matsumoto	송본	previous_mod	5
+kyushu_culture	japanese_language	dynasty	minamimorokata	minamimorokata		geographic_or_unresolved_dynasty_deferred	1
+kyushu_culture	japanese_language	dynasty	satsuma	satsuma		geographic_or_unresolved_dynasty_deferred	5
+kyushu_culture	japanese_language	dynasty	satsuma_province	satsuma_province		geographic_or_unresolved_dynasty_deferred	1
+kyushu_culture	japanese_language	dynasty	sou_dynasty	sou_dynasty	종	previous_mod	2
+kyushu_culture	japanese_language	dynasty	takata	takata	고전	previous_mod	1
+kyushu_culture	japanese_language	dynasty	yosa	yosa		geographic_or_unresolved_dynasty_deferred	3
+kyushu_culture	japanese_language	first_name	Chikako	Chikako	천향자	previous_mod	1
+kyushu_culture	japanese_language	first_name	Fusahide	Fusahide	방수	previous_mod	1
+kyushu_culture	japanese_language	first_name	Haruna	Haruna	춘나	previous_mod	1
+kyushu_culture	japanese_language	first_name	Hirobumi	Hirobumi	박문	previous_mod	1
+kyushu_culture	japanese_language	first_name	Hitomi	Hitomi	동	previous_mod	1
+kyushu_culture	japanese_language	first_name	Honoka	Honoka	측향	previous_mod	1
+kyushu_culture	japanese_language	first_name	Keiji	Keiji	경차	previous_mod	1
+kyushu_culture	japanese_language	first_name	Kiyotsuna	Kiyotsuna	청강	previous_mod	1
+kyushu_culture	japanese_language	first_name	Madoka	Madoka	원	previous_mod	1
+kyushu_culture	japanese_language	first_name	Mitsuharu	Mitsuharu	광치	previous_mod	1
+kyushu_culture	japanese_language	first_name	Miu	Miu	미우	vanilla_equal	1
+kyushu_culture	japanese_language	first_name	Moriko	Moriko	삼자	previous_mod	1
+kyushu_culture	japanese_language	first_name	Mototada	Mototada	원충	previous_mod	1
+kyushu_culture	japanese_language	first_name	Naoyuki	Naoyuki	직지	previous_mod	1
+kyushu_culture	japanese_language	first_name	Narinaga	Narinaga	성장	previous_mod	1
+kyushu_culture	japanese_language	first_name	Nobutane	Nobutane	신윤	previous_mod	1
+kyushu_culture	japanese_language	first_name	Nobuyasu	Nobuyasu	신강	previous_mod	1
+kyushu_culture	japanese_language	first_name	Rei	Rei	여	previous_mod	1
+kyushu_culture	japanese_language	first_name	Sanosuke	Sanosuke	좌지조	previous_mod	1
+kyushu_culture	japanese_language	first_name	Sayuri	Sayuri	소백합	previous_mod	1
+kyushu_culture	japanese_language	first_name	Shinobu	Shinobu	지내무	previous_mod	1
+kyushu_culture	japanese_language	first_name	Shinsaku	Shinsaku	진작	previous_mod	1
+kyushu_culture	japanese_language	first_name	Shiori	Shiori	시직	previous_mod	1
+kyushu_culture	japanese_language	first_name	Terukage	Terukage	휘경	previous_mod	1
+kyushu_culture	japanese_language	first_name	Toku	Toku	덕	previous_mod	1
+kyushu_culture	japanese_language	first_name	Yoshifuru	Yoshifuru	호고	previous_mod	1
+kyushu_culture	japanese_language	first_name	name_hua	name_hua.japanese_language	화	previous_mod	1
+kyushu_culture	japanese_language	first_name	name_naomori	name_naomori	직성	previous_mod	1
+kyushu_culture	japanese_language	first_name	name_nobunaga	name_nobunaga	신장	previous_mod	1
+kyushu_culture	japanese_language	first_name	name_nobuyuki	name_nobuyuki	수행	previous_mod	1
+kyushu_culture	japanese_language	first_name	name_shigetane	name_shigetane	중윤	previous_mod	1
+kyushu_culture	japanese_language	first_name	name_takara	name_takara	보	previous_mod	2
+kyushu_culture	japanese_language	first_name	name_toshitsune	name_toshitsune	준경	previous_mod	1
+kyushu_culture	japanese_language	first_name	name_yoshihisa	name_yoshihisa	능구	previous_mod	1
+kyushu_culture	japanese_language	first_name	name_yoshiyasu	name_yoshiyasu	의강	previous_mod	1
+kyushu_culture	japanese_language	last_name	iwamoto	iwamoto	암본	previous_mod	1
+maori_culture	maori_language	first_name	Ihenga	Ihenga	이현가	previous_mod	1
+maori_culture	maori_language	first_name	Mataroria	Mataroria	마다라리아	previous_mod	1
+maori_culture	maori_language	first_name	Muturangi	Muturangi	무도라이	previous_mod	1
+maori_culture	maori_language	first_name	Rangitihi	Rangitihi	나이제비	previous_mod	1
+maori_culture	maori_language	last_name	Hikuroroa	Hikuroroa	희구라라아	added	1
+maori_culture	maori_language	last_name	Mokotorea	Mokotorea	모고도례아	added	1
+maori_culture	maori_language	last_name	Taraia	Taraia	다라이아	previous_mod	1
+maori_culture	maori_language	last_name	Whatonga	Whatonga	화도나	previous_mod	1
+mongolian_culture	mongolian_language	dynasty	alasha_province	alasha_province		geographic_or_unresolved_dynasty_deferred	2
+mongolian_culture	mongolian_language	dynasty	balasagun	balasagun		geographic_or_unresolved_dynasty_deferred	1
+mongolian_culture	mongolian_language	dynasty	barun_xiabaer	barun_xiabaer		geographic_or_unresolved_dynasty_deferred	1
+mongolian_culture	mongolian_language	dynasty	bolshoye_murashkino	bolshoye_murashkino		geographic_or_unresolved_dynasty_deferred	1
+mongolian_culture	mongolian_language	dynasty	borjigin_dynasty	borjigin_dynasty	패아지근	added	13
+mongolian_culture	mongolian_language	dynasty	buir_nuur	buir_nuur		geographic_or_unresolved_dynasty_deferred	2
+mongolian_culture	mongolian_language	dynasty	chol_province	chol_province		geographic_or_unresolved_dynasty_deferred	3
+mongolian_culture	mongolian_language	dynasty	dalai_nuur	dalai_nuur		geographic_or_unresolved_dynasty_deferred	1
+mongolian_culture	mongolian_language	dynasty	dobkuri	dobkuri		geographic_or_unresolved_dynasty_deferred	1
+mongolian_culture	mongolian_language	dynasty	doloodyn_gobi	doloodyn_gobi		geographic_or_unresolved_dynasty_deferred	2
+mongolian_culture	mongolian_language	dynasty	fangzhou_province	fangzhou_province		geographic_or_unresolved_dynasty_deferred	1
+mongolian_culture	mongolian_language	dynasty	feihu	feihu		geographic_or_unresolved_dynasty_deferred	1
+mongolian_culture	mongolian_language	dynasty	izeh	izeh		geographic_or_unresolved_dynasty_deferred	1
+mongolian_culture	mongolian_language	dynasty	jinchang	jinchang		geographic_or_unresolved_dynasty_deferred	1
+mongolian_culture	mongolian_language	dynasty	kazerun_province	kazerun_province		geographic_or_unresolved_dynasty_deferred	1
+mongolian_culture	mongolian_language	dynasty	kherlen	kherlen		geographic_or_unresolved_dynasty_deferred	1
+mongolian_culture	mongolian_language	dynasty	khoja_idat_kala	khoja_idat_kala		geographic_or_unresolved_dynasty_deferred	1
+mongolian_culture	mongolian_language	dynasty	matad	matad		geographic_or_unresolved_dynasty_deferred	2
+mongolian_culture	mongolian_language	dynasty	pangu	pangu		geographic_or_unresolved_dynasty_deferred	2
+mongolian_culture	mongolian_language	dynasty	pingdisonglin	pingdisonglin		geographic_or_unresolved_dynasty_deferred	2
+mongolian_culture	mongolian_language	dynasty	quanning	quanning		geographic_or_unresolved_dynasty_deferred	2
+mongolian_culture	mongolian_language	dynasty	sharga_uul	sharga_uul		geographic_or_unresolved_dynasty_deferred	5
+mongolian_culture	mongolian_language	dynasty	simbirsk_province	simbirsk_province		geographic_or_unresolved_dynasty_deferred	1
+mongolian_culture	mongolian_language	dynasty	smolenskoye	smolenskoye		geographic_or_unresolved_dynasty_deferred	4
+mongolian_culture	mongolian_language	dynasty	suzhou_gansu	suzhou_gansu		geographic_or_unresolved_dynasty_deferred	1
+mongolian_culture	mongolian_language	dynasty	taizhou_jurchen	taizhou_jurchen		geographic_or_unresolved_dynasty_deferred	5
+mongolian_culture	mongolian_language	dynasty	tamsabulag	tamsabulag		geographic_or_unresolved_dynasty_deferred	6
+mongolian_culture	mongolian_language	dynasty	tuliemao	tuliemao		geographic_or_unresolved_dynasty_deferred	3
+mongolian_culture	mongolian_language	dynasty	vanak	vanak		geographic_or_unresolved_dynasty_deferred	1
+mongolian_culture	mongolian_language	dynasty	yingchang	yingchang		geographic_or_unresolved_dynasty_deferred	3
+mongolian_culture	mongolian_language	first_name	Adai	Adai	아대	added	1
+mongolian_culture	mongolian_language	first_name	Aduuchin	Aduuchin	아도적	added	2
+mongolian_culture	mongolian_language	first_name	Altanchimeg	Altanchimeg	아늑탄적묵	added	1
+mongolian_culture	mongolian_language	first_name	Altantsetseg	Altantsetseg	아늑탄찰찰극	added	1
+mongolian_culture	mongolian_language	first_name	Ankhbayar	Ankhbayar	안홀백아아	added	2
+mongolian_culture	mongolian_language	first_name	Ariun	Ariun	아리온	added	1
+mongolian_culture	mongolian_language	first_name	Bajgalmaa	Bajgalmaa	파지갈늑마	added	1
+mongolian_culture	mongolian_language	first_name	Bars	Bars	파아사	added	1
+mongolian_culture	mongolian_language	first_name	Batbayar	Batbayar	파특백아아	added	2
+mongolian_culture	mongolian_language	first_name	Batjargal	Batjargal	파특찰아갈늑	added	2
+mongolian_culture	mongolian_language	first_name	Batukhan	Batukhan	발도한	added	1
+mongolian_culture	mongolian_language	first_name	Bayar	Bayar	백아아	added	2
+mongolian_culture	mongolian_language	first_name	Bayartsetseg	Bayartsetseg	백아아찰찰극	added	2
+mongolian_culture	mongolian_language	first_name	Bodi	Bodi	복적	added	1
+mongolian_culture	mongolian_language	first_name	Bolortsetseg	Bolortsetseg	패라아찰찰극	added	1
+mongolian_culture	mongolian_language	first_name	Borte	Borte	패아첩	already_modded	1
+mongolian_culture	mongolian_language	first_name	Buyantsetseg	Buyantsetseg	복언찰찰극	added	1
+mongolian_culture	mongolian_language	first_name	Chimeg	Chimeg	적묵	added	1
+mongolian_culture	mongolian_language	first_name	Conchaka	Conchaka	활찰합	added	1
+mongolian_culture	mongolian_language	first_name	Delbeg	Delbeg	답리파	added	1
+mongolian_culture	mongolian_language	first_name	Dolgoon	Dolgoon	도늑곤	added	1
+mongolian_culture	mongolian_language	first_name	Doquez_khatum	Doquez_khatum	탈고사가돈	added	1
+mongolian_culture	mongolian_language	first_name	Eljigidei	Eljigidei	야리지길대	added	2
+mongolian_culture	mongolian_language	first_name	Engke	Engke	은극	added	1
+mongolian_culture	mongolian_language	first_name	Enguun	Enguun	은곤	added	1
+mongolian_culture	mongolian_language	first_name	Enkhtuyaa	Enkhtuyaa	은극도아	added	1
+mongolian_culture	mongolian_language	first_name	Eyeldeg	Eyeldeg	액야늑덕극	added	3
+mongolian_culture	mongolian_language	first_name	Gantulga	Gantulga	간도늑가	added	1
+mongolian_culture	mongolian_language	first_name	Joichi	Joichi	술적	added	3
+mongolian_culture	mongolian_language	first_name	Khair	Khair	해아	added	1
+mongolian_culture	mongolian_language	first_name	Khultulun	Khultulun	홀독륜	added	1
+mongolian_culture	mongolian_language	first_name	Kublai	Kublai	홀필렬	added	1
+mongolian_culture	mongolian_language	first_name	Lkhagvasuren	Lkhagvasuren	납합와소륜	added	2
+mongolian_culture	mongolian_language	first_name	Maral	Maral	마랄늑	added	2
+mongolian_culture	mongolian_language	first_name	Monkhtsetseg	Monkhtsetseg	몽극찰찰극	added	1
+mongolian_culture	mongolian_language	first_name	Mulan	Mulan	목란	added	3
+mongolian_culture	mongolian_language	first_name	Muunokhoi	Muunokhoi	목나해	added	1
+mongolian_culture	mongolian_language	first_name	Naranchimeg	Naranchimeg	나란적묵	added	2
+mongolian_culture	mongolian_language	first_name	Oghul	Oghul	올홀늑	added	1
+mongolian_culture	mongolian_language	first_name	Oyon	Oyon	알연	added	1
+mongolian_culture	mongolian_language	first_name	Purevsuren	Purevsuren	보렬복소륜	added	1
+mongolian_culture	mongolian_language	first_name	Qayshan	Qayshan	해산	added	1
+mongolian_culture	mongolian_language	first_name	Qoshila	Qoshila	화세랄	added	1
+mongolian_culture	mongolian_language	first_name	Salongo	Salongo	살룡고	added	2
+mongolian_culture	mongolian_language	first_name	Sarangerel	Sarangerel	살란격렬늑	added	1
+mongolian_culture	mongolian_language	first_name	Sarnai	Sarnai	살아내	added	2
+mongolian_culture	mongolian_language	first_name	Shaazan	Shaazan	사찬	added	1
+mongolian_culture	mongolian_language	first_name	Sukhbaatar	Sukhbaatar	소혁팔도아	added	3
+mongolian_culture	mongolian_language	first_name	Tayisung	Tayisung	태송	added	1
+mongolian_culture	mongolian_language	first_name	Temuulen	Temuulen	첩목올륜	added	1
+mongolian_culture	mongolian_language	first_name	Toghun	Toghun	탈환	added	2
+mongolian_culture	mongolian_language	first_name	Togoldor	Togoldor	탈고늑타아	added	1
+mongolian_culture	mongolian_language	first_name	Tomorbaatar	Tomorbaatar	철목아팔도아	added	1
+mongolian_culture	mongolian_language	first_name	Toq	Toq	탈극	added	1
+mongolian_culture	mongolian_language	first_name	Toregene	Toregene	탈렬가나	added	2
+mongolian_culture	mongolian_language	first_name	Tsatspal	Tsatspal	찰사팔늑	added	1
+mongolian_culture	mongolian_language	first_name	Tuguslar	Tuguslar	탈고사늑아	added	1
+mongolian_culture	mongolian_language	first_name	Uskhal	Uskhal	올사합늑	added	1
+mongolian_culture	mongolian_language	first_name	name_oljetei	name_oljetei.mongolian_language	완자태	added	1
+mongolian_culture	mongolian_language	first_name	name_temur	name_temur.mongolian_language	첩목아	added	1
+mongolian_culture	mongolian_language	last_name	Adai	Adai	아대	added	2
+mongolian_culture	mongolian_language	last_name	Bars	Bars	파아사	added	2
+mongolian_culture	mongolian_language	last_name	Batkhaan	Batkhaan	파특한	added	1
+mongolian_culture	mongolian_language	last_name	Bek	Bek	백극	added	1
+mongolian_culture	mongolian_language	last_name	Borkhuu	Borkhuu	패아홀	added	1
+mongolian_culture	mongolian_language	last_name	Chingis	Chingis	성길사	added	1
+mongolian_culture	mongolian_language	last_name	Dolgoon	Dolgoon	도늑곤	added	1
+mongolian_culture	mongolian_language	last_name	Elbeg	Elbeg	액늑백극	added	1
+mongolian_culture	mongolian_language	last_name	Gulichi	Gulichi	귀력적	added	1
+mongolian_culture	mongolian_language	last_name	Gun	Gun	곤	added	1
+mongolian_culture	mongolian_language	last_name	Kublai	Kublai	홀필렬	added	1
+mongolian_culture	mongolian_language	last_name	Ligdan	Ligdan	임단	added	1
+mongolian_culture	mongolian_language	last_name	Markorgis	Markorgis	마아고아길사	added	1
+mongolian_culture	mongolian_language	last_name	Monkhbat	Monkhbat	몽극파특	added	1
+mongolian_culture	mongolian_language	last_name	Sayn	Sayn	새인	added	1
+mongolian_culture	mongolian_language	last_name	Tayisung	Tayisung	태송	added	1
+mongolian_culture	mongolian_language	last_name	Temujin	Temujin	철목진	added	1
+mongolian_culture	mongolian_language	last_name	name_orug	name_orug.mongolian_language	알로극	added	1
+oroqen_culture	evenk_language	first_name	Kharyskhan	Kharyskhan	하리사한	previous_mod	1
+oroqen_culture	evenk_language	last_name	Manchaary	Manchaary	만차리	previous_mod	1
+pangasinan_culture	ilocano_language	dynasty	agno	agno		geographic_or_unresolved_dynasty_deferred	5
+pangasinan_culture	ilocano_language	first_name	Anang	Anang	아남	added	1
+pangasinan_culture	ilocano_language	first_name	Beng	Beng	붕	added	1
+pangasinan_culture	ilocano_language	first_name	Busilak	Busilak	부시락	added	1
+pangasinan_culture	ilocano_language	first_name	Ulan	Ulan	우란	added	1
+pangasinan_culture	ilocano_language	first_name	Yumi	Yumi	유미	protected_korean_shared	1
+ryukyu_culture	ryukyu_language	dynasty	Eiji	Eiji	영자	previous_mod	3
+ryukyu_culture	ryukyu_language	dynasty	Shunten	Shunten	순천	previous_mod	2
+ryukyu_culture	ryukyu_language	dynasty	eiso_dynasty	eiso_dynasty	영조	previous_mod	5
+ryukyu_culture	ryukyu_language	dynasty	nakijin	nakijin		geographic_or_unresolved_dynasty_deferred	3
+ryukyu_culture	ryukyu_language	first_name	Baigan	Baigan	매암	previous_mod	1
+ryukyu_culture	ryukyu_language	first_name	Bainan	Bainan	매남	previous_mod	1
+ryukyu_culture	ryukyu_language	first_name	Eiji	Eiji	영자	previous_mod	1
+ryukyu_culture	ryukyu_language	first_name	Kei	Kei	경	previous_mod	1
+ryukyu_culture	ryukyu_language	first_name	Kenshitsu	Kenshitsu	현실	previous_mod	1
+ryukyu_culture	ryukyu_language	first_name	Nei	Nei	녕	previous_mod	1
+ryukyu_culture	ryukyu_language	first_name	On	On	온	vanilla_equal	1
+ryukyu_culture	ryukyu_language	first_name	Oueishi	Oueishi	왕영자	previous_mod	1
+ryukyu_culture	ryukyu_language	first_name	Rankei	Rankei	난규	previous_mod	1
+ryukyu_culture	ryukyu_language	first_name	Sei	Sei	청	previous_mod	1
+ryukyu_culture	ryukyu_language	first_name	Setsurei	Setsurei	설령	previous_mod	1
+ryukyu_culture	ryukyu_language	first_name	Shishou	Shishou	사소	previous_mod	1
+ryukyu_culture	ryukyu_language	first_name	Shitatsu	Shitatsu	사달	previous_mod	1
+ryukyu_culture	ryukyu_language	first_name	Shitsu	Shitsu	질	previous_mod	1
+ryukyu_culture	ryukyu_language	first_name	Shouko	Shouko	상자	previous_mod	1
+ryukyu_culture	ryukyu_language	first_name	Shukutoku	Shukutoku	숙덕	previous_mod	1
+ryukyu_culture	ryukyu_language	first_name	Shunbajunki	Shunbajunki	순마순희	previous_mod	1
+ryukyu_culture	ryukyu_language	first_name	Tafuchi	Tafuchi	달발기	previous_mod	1
+ryukyu_culture	ryukyu_language	first_name	Taromai	Taromai	타로매	previous_mod	1
+ryukyu_culture	ryukyu_language	first_name	Toku	Toku	덕	previous_mod	1
+ryukyu_culture	ryukyu_language	first_name	name_eiso	name_eiso	영조	previous_mod	1
+ryukyu_culture	ryukyu_language	first_name	name_juntoku	name_juntoku	순덕	previous_mod	2
+ryukyu_culture	ryukyu_language	last_name	Eiji	Eiji	영자	previous_mod	1
+ryukyu_culture	ryukyu_language	last_name	Gihon	Gihon	의본	previous_mod	1
+ryukyu_culture	ryukyu_language	last_name	Hashi	Hashi	파지	previous_mod	1
+ryukyu_culture	ryukyu_language	last_name	Satto	Satto	찰도	previous_mod	3
+ryukyu_culture	ryukyu_language	last_name	Seii	Seii	서위	previous_mod	1
+ryukyu_culture	ryukyu_language	last_name	Shishou	Shishou	사소	previous_mod	1
+ryukyu_culture	ryukyu_language	last_name	Shunten	Shunten	순천	previous_mod	1
+ryukyu_culture	ryukyu_language	last_name	Taisei	Taisei	대성	previous_mod	1
+saigoku_culture	japanese_language	dynasty	arai	arai	신정	previous_mod	4
+saigoku_culture	japanese_language	dynasty	bicchuu_province	bicchuu_province		geographic_or_unresolved_dynasty_deferred	1
+saigoku_culture	japanese_language	dynasty	esashi	esashi		geographic_or_unresolved_dynasty_deferred	2
+saigoku_culture	japanese_language	dynasty	iwase	iwase		geographic_or_unresolved_dynasty_deferred	2
+saigoku_culture	japanese_language	dynasty	nagano_dynasty	nagano_dynasty	장야	previous_mod	9
+saigoku_culture	japanese_language	dynasty	seta	seta		geographic_or_unresolved_dynasty_deferred	1
+saigoku_culture	japanese_language	dynasty	shimazu_dynasty	shimazu_dynasty	도진	previous_mod	1
+saigoku_culture	japanese_language	dynasty	tsuruga	tsuruga		geographic_or_unresolved_dynasty_deferred	1
+saigoku_culture	japanese_language	first_name	Aimi	Aimi	애미	previous_mod	1
+saigoku_culture	japanese_language	first_name	Airi	Airi	애리	previous_mod	1
+saigoku_culture	japanese_language	first_name	Akane	Akane	천	previous_mod	1
+saigoku_culture	japanese_language	first_name	Akiko	Akiko	추자	previous_mod	1
+saigoku_culture	japanese_language	first_name	Ina	Ina	도	previous_mod	1
+saigoku_culture	japanese_language	first_name	Kagetora	Kagetora	경호	previous_mod	1
+saigoku_culture	japanese_language	first_name	Madoka	Madoka	원	previous_mod	1
+saigoku_culture	japanese_language	first_name	Mizuki	Mizuki	서희	previous_mod	1
+saigoku_culture	japanese_language	first_name	Momoka	Momoka	백화	previous_mod	1
+saigoku_culture	japanese_language	first_name	Munenori	Munenori	종뢰	previous_mod	1
+saigoku_culture	japanese_language	first_name	Natsuki	Natsuki	하희	previous_mod	1
+saigoku_culture	japanese_language	first_name	Ran	Ran	난	previous_mod	1
+saigoku_culture	japanese_language	first_name	Torozaemon	Torozaemon	호좌위문	previous_mod	1
+saigoku_culture	japanese_language	first_name	Yoshi	Yoshi	양	previous_mod	1
+saigoku_culture	japanese_language	first_name	name_ienao	name_ienao	가직	previous_mod	1
+saigoku_culture	japanese_language	first_name	name_ietada	name_ietada	가충	previous_mod	1
+saigoku_culture	japanese_language	first_name	name_mei	name_mei.japanese_language	명	previous_mod	1
+saigoku_culture	japanese_language	first_name	name_nobufusa	name_nobufusa	신방	previous_mod	1
+saigoku_culture	japanese_language	first_name	name_noriyori	name_noriyori	범뢰	previous_mod	1
+saigoku_culture	japanese_language	first_name	name_yoshikatsu	name_yoshikatsu	의승	previous_mod	1
+saigoku_culture	japanese_language	first_name	name_yoshimitsu	name_yoshimitsu	의광	previous_mod	1
+sibe_culture	jurchen_language	dynasty	chaghankhot	chaghankhot		geographic_or_unresolved_dynasty_deferred	3
+sibe_culture	jurchen_language	dynasty	hurle	hurle		geographic_or_unresolved_dynasty_deferred	2
+sibe_culture	jurchen_language	dynasty	taoer_province	taoer_province		geographic_or_unresolved_dynasty_deferred	3
+sibe_culture	jurchen_language	first_name	Abahai	Abahai	아파해	previous_mod	1
+sibe_culture	jurchen_language	first_name	Bukuri_Yongson	Bukuri_Yongson	포고리옹순	previous_mod	1
+sibe_culture	jurchen_language	first_name	Daisan	Daisan	대선	previous_mod	1
+sibe_culture	jurchen_language	first_name	Hejia	Hejia	화가	previous_mod	1
+sibe_culture	jurchen_language	first_name	Ulhichun	Ulhichun	오랍희춘	previous_mod	1
+sibe_culture	jurchen_language	first_name	Yinti	Yinti	윤제	previous_mod	1
+sibe_culture	jurchen_language	first_name	Yinzhi	Yinzhi	윤지	previous_mod	1
+sibe_culture	jurchen_language	first_name	Zhongchun	Zhongchun	중순	previous_mod	1
+sibe_culture	jurchen_language	first_name	Zhonghu	Zhonghu	중호	previous_mod	1
+sibe_culture	jurchen_language	first_name	Zhongxian	Zhongxian	중헌	previous_mod	1
+sibe_culture	jurchen_language	first_name	name_dodo	name_dodo.jurchen_language	다탁	previous_mod	1
+sibe_culture	jurchen_language	last_name	Bukuri_Yongson	Bukuri_Yongson	포고리옹순	previous_mod	1
+sibe_culture	jurchen_language	last_name	Yintang	Yintang	윤당	previous_mod	1
+sibe_culture	jurchen_language	last_name	Yong_Yan	Yong_Yan	옹염	previous_mod	2
+sinhalese	sinhala_language	dynasty	Rohani	Rohani	나하니	added	11
+sinhalese	sinhala_language	first_name	Bhuvanekabahu	Bhuvanekabahu	부파내가파후	added	1
+sinhalese	sinhala_language	first_name	Jayabahu	Jayabahu	도야파후	added	1
+sinhalese	sinhala_language	first_name	Jhita	Jhita	지타	vanilla_equal	1
+sinhalese	sinhala_language	first_name	Jhotisena	Jhotisena	조제세나	added	1
+sinhalese	sinhala_language	first_name	Nuga	Nuga	노가	added	1
+sinhalese	sinhala_language	first_name	Parakramabahu	Parakramabahu	파라갈라마파후	added	1
+sinhalese	sinhala_language	first_name	Rajhita	Rajhita	나지타	added	1
+sinhalese	sinhala_language	first_name	Savera	Savera	사배라	added	1
+sinhalese	sinhala_language	first_name	Sigaratissa	Sigaratissa	시가라제사	added	1
+sinhalese	sinhala_language	first_name	Sumanadevi	Sumanadevi	수마나제비	added	1
+sinhalese	sinhala_language	first_name	Surakita	Surakita	수라길타	added	1
+swahili_culture	swahili_language	dynasty	ambositra	ambositra		geographic_or_unresolved_dynasty_deferred	1
+swahili_culture	swahili_language	dynasty	soalara	soalara		geographic_or_unresolved_dynasty_deferred	2
+swahili_culture	swahili_language	first_name	Kinsala	Kinsala	길인사라	added	1
+swahili_culture	swahili_language	first_name	Malukisa	Malukisa	마류길사	added	1
+swahili_culture	swahili_language	first_name	Mwinyi	Mwinyi	무이니	added	1
+tagalog_culture	tagalog_language	dynasty	camarag	camarag		geographic_or_unresolved_dynasty_deferred	4
+tagalog_culture	tagalog_language	dynasty	kalapang	kalapang		geographic_or_unresolved_dynasty_deferred	3
+tagalog_culture	tagalog_language	dynasty	pudtol	pudtol		geographic_or_unresolved_dynasty_deferred	7
+tagalog_culture	tagalog_language	dynasty	pulilan	pulilan		geographic_or_unresolved_dynasty_deferred	8
+tagalog_culture	tagalog_language	dynasty	samtoy_province	samtoy_province		geographic_or_unresolved_dynasty_deferred	1
+tagalog_culture	tagalog_language	first_name	Alon	Alon	아논	added	1
+tagalog_culture	tagalog_language	first_name	Ayo	Ayo	아요	vanilla_equal	1
+tagalog_culture	tagalog_language	first_name	Bagwis	Bagwis	파길위사	added	4
+tagalog_culture	tagalog_language	first_name	Bongbong	Bongbong	방방	added	1
+tagalog_culture	tagalog_language	first_name	Buhawi	Buhawi	부하위	vanilla_equal	1
+tagalog_culture	tagalog_language	first_name	Dalisay	Dalisay	다리사이	added	1
+tagalog_culture	tagalog_language	first_name	Dani	Dani	다니	vanilla_equal	2
+tagalog_culture	tagalog_language	first_name	Datu	Datu	다도	added	1
+tagalog_culture	tagalog_language	first_name	Himig	Himig	희미극	added	2
+tagalog_culture	tagalog_language	first_name	Hiwaga	Hiwaga	희화가	added	1
+tagalog_culture	tagalog_language	first_name	Kinang	Kinang	길남	added	1
+tagalog_culture	tagalog_language	first_name	Liwanag	Liwanag	이화남	added	1
+tagalog_culture	tagalog_language	first_name	Luntian	Luntian	윤제안	added	1
+tagalog_culture	tagalog_language	first_name	Magtanggol	Magtanggol	마극당골	added	2
+tagalog_culture	tagalog_language	first_name	Makiling	Makiling	마길령	added	3
+tagalog_culture	tagalog_language	first_name	Malaki	Malaki	마라길	added	1
+tagalog_culture	tagalog_language	first_name	Ulan	Ulan	우란	shared_with_other_target	1
+tagalog_culture	tagalog_language	first_name	Yumi	Yumi	유미	protected_korean_shared	1
+tagalog_culture	tagalog_language	last_name	Bongbong	Bongbong	방방	added	1
+tagalog_culture	tagalog_language	last_name	Malaki	Malaki	마라길	added	1
+tagalog_culture	tagalog_language	last_name	Malambing	Malambing	마란빙	added	1
+tandroy_culture	malagasy_language	dynasty	andevoranto	andevoranto		geographic_or_unresolved_dynasty_deferred	2
+tandroy_culture	malagasy_language	dynasty	antalaha	antalaha		geographic_or_unresolved_dynasty_deferred	9
+tandroy_culture	malagasy_language	dynasty	mahaela	mahaela		geographic_or_unresolved_dynasty_deferred	4
+tandroy_culture	malagasy_language	dynasty	sandrakatsy	sandrakatsy		geographic_or_unresolved_dynasty_deferred	3
+tandroy_culture	malagasy_language	dynasty	vatomandry	vatomandry		geographic_or_unresolved_dynasty_deferred	9
+tandroy_culture	malagasy_language	dynasty	vohipeno	vohipeno		geographic_or_unresolved_dynasty_deferred	1
+tandroy_culture	malagasy_language	first_name	Baovola	Baovola	파오부라	added	1
+tandroy_culture	malagasy_language	first_name	Hamisoa	Hamisoa	하미소아	added	1
+tandroy_culture	malagasy_language	first_name	Hantsa	Hantsa	한찰	added	1
+tandroy_culture	malagasy_language	first_name	Hasiniaina	Hasiniaina	하시니아이나	added	1
+tandroy_culture	malagasy_language	first_name	Herimalala	Herimalala	혜리마라라	added	1
+tandroy_culture	malagasy_language	first_name	Herinantenaina	Herinantenaina	혜리남제내나	added	1
+tandroy_culture	malagasy_language	first_name	Herisoa	Herisoa	혜리소아	added	1
+tandroy_culture	malagasy_language	first_name	Heritanjona	Heritanjona	혜리단조나	added	1
+tandroy_culture	malagasy_language	first_name	Holisoa	Holisoa	홀리소아	added	1
+tandroy_culture	malagasy_language	first_name	Lalaina	Lalaina	나라이나	added	1
+tandroy_culture	malagasy_language	first_name	Landivola	Landivola	난지부라	added	1
+tandroy_culture	malagasy_language	first_name	Liantsoa	Liantsoa	이안초아	added	1
+tandroy_culture	malagasy_language	first_name	Lofo	Lofo	유부	added	1
+tandroy_culture	malagasy_language	first_name	Mamihaja	Mamihaja	마미하자	vanilla_equal	1
+tandroy_culture	malagasy_language	first_name	Mbolanirina	Mbolanirina	무패라니리나	added	1
+tandroy_culture	malagasy_language	first_name	Mbolasoa	Mbolasoa	무패라소아	added	1
+tandroy_culture	malagasy_language	first_name	Miadana	Miadana	미아다나	vanilla_equal	1
+tandroy_culture	malagasy_language	first_name	Miandrasoa	Miandrasoa	미안다라소아	added	1
+tandroy_culture	malagasy_language	first_name	Mihobisoa	Mihobisoa	미호비소아	added	1
+tandroy_culture	malagasy_language	first_name	Mirija	Mirija	미리자	vanilla_equal	1
+tandroy_culture	malagasy_language	first_name	Narindra	Narindra	나림다라	added	1
+tandroy_culture	malagasy_language	first_name	Olinirina	Olinirina	오리니리나	added	1
+tandroy_culture	malagasy_language	first_name	Ombana	Ombana	온파나	added	1
+tandroy_culture	malagasy_language	first_name	Takalo	Takalo	다가로	added	1
+tandroy_culture	malagasy_language	first_name	Tongasoa	Tongasoa	통가소아	added	1
+tandroy_culture	malagasy_language	first_name	Tsiory	Tsiory	치오리	added	1
+tandroy_culture	malagasy_language	first_name	Vakoka	Vakoka	파구가	added	1
+tandroy_culture	malagasy_language	first_name	Vimbina	Vimbina	비무비나	added	1
+totorame_culture	corachol_language	first_name	Xiwtekuhtli	Xiwtekuhtli	시우제구특리	added	1
+totorame_culture	corachol_language	last_name	Esquia	Esquia	이사길아	added	1
+tougoku_culture	japanese_language	dynasty	ashida	ashida		geographic_or_unresolved_dynasty_deferred	6
+tougoku_culture	japanese_language	dynasty	hanseong_province	hanseong_province		geographic_or_unresolved_dynasty_deferred	4
+tougoku_culture	japanese_language	dynasty	inoue	inoue	정상	previous_mod	1
+tougoku_culture	japanese_language	dynasty	morishita	morishita	삼하	previous_mod	1
+tougoku_culture	japanese_language	dynasty	nikaidou_dynasty	nikaidou_dynasty	이계당	previous_mod	4
+tougoku_culture	japanese_language	dynasty	oogo_dynasty	oogo_dynasty	대호	previous_mod	1
+tougoku_culture	japanese_language	dynasty	takeda_dynasty	takeda_dynasty	무전	previous_mod	1
+tougoku_culture	japanese_language	dynasty	yamana_dynasty	yamana_dynasty	산명	previous_mod	2
+tougoku_culture	japanese_language	first_name	Aki	Aki	추	previous_mod	1
+tougoku_culture	japanese_language	first_name	Ayane	Ayane	채음	previous_mod	2
+tougoku_culture	japanese_language	first_name	Hidetada	Hidetada	수충	previous_mod	1
+tougoku_culture	japanese_language	first_name	Izumi	Izumi	천	previous_mod	1
+tougoku_culture	japanese_language	first_name	Kaede	Kaede	풍	previous_mod	1
+tougoku_culture	japanese_language	first_name	Kazuko	Kazuko	화자	previous_mod	1
+tougoku_culture	japanese_language	first_name	Keiki	Keiki	경희	previous_mod	1
+tougoku_culture	japanese_language	first_name	Kiyohide	Kiyohide	청수	previous_mod	1
+tougoku_culture	japanese_language	first_name	Masayasu	Masayasu	정강	previous_mod	1
+tougoku_culture	japanese_language	first_name	Miu	Miu	미우	vanilla_equal	1
+tougoku_culture	japanese_language	first_name	Moriyata	Moriyata	성강	previous_mod	1
+tougoku_culture	japanese_language	first_name	Noriko	Noriko	법자	previous_mod	1
+tougoku_culture	japanese_language	first_name	Shigenaga	Shigenaga	중장	previous_mod	1
+tougoku_culture	japanese_language	first_name	name_masaie	name_masaie	아가	previous_mod	1
+tougoku_culture	japanese_language	first_name	name_sadayori	name_sadayori	정뢰	previous_mod	1
+tougoku_culture	japanese_language	first_name	name_shigezane	name_shigezane	중실	previous_mod	1
+tougoku_culture	japanese_language	first_name	name_sukenaga	name_sukenaga	우장	previous_mod	1
+tougoku_culture	japanese_language	first_name	name_takanobu	name_takanobu	고신	previous_mod	1
+tougoku_culture	japanese_language	first_name	name_toshitsune	name_toshitsune	준경	previous_mod	1
+touhoku_culture	japanese_language	dynasty	sakamoto	sakamoto	판본	previous_mod	4
+touhoku_culture	japanese_language	first_name	Harukage	Harukage	청경	previous_mod	1
+touhoku_culture	japanese_language	first_name	Momoko	Momoko	도자	previous_mod	1
+touhoku_culture	japanese_language	first_name	Naomasa	Naomasa	직정	previous_mod	1
+touhoku_culture	japanese_language	first_name	Wakana	Wakana	약채	previous_mod	1
+zafiraminia_culture	malagasy_language	dynasty	ambovontany	ambovontany		geographic_or_unresolved_dynasty_deferred	1
+zafiraminia_culture	malagasy_language	dynasty	toamasina	toamasina		geographic_or_unresolved_dynasty_deferred	2
+zafiraminia_culture	malagasy_language	first_name	Lalaina	Lalaina	나라이나	added	1
+zafiraminia_culture	malagasy_language	first_name	Mamonjisoa	Mamonjisoa	마문지소아	added	1
+zafiraminia_culture	malagasy_language	first_name	Manjaka	Manjaka	만자가	added	1
+zafiraminia_culture	malagasy_language	last_name	Be	Be	배	added	1

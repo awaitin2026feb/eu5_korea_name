@@ -22,6 +22,7 @@
  name_ankan: "안한" # 安閑
  name_arimitsu: "유광" # 有光
  name_arinao: "유직" # 有直
+ name_ariq.mongolian_language: "아리극" # 阿里克
  name_arisuke: "유자" # 有資
  name_aritsugu: "유차" # 有次
  name_aritsuna: "유강" # 有綱
@@ -288,6 +289,7 @@
  name_kiyouji: "청씨" # 清氏
  name_kiyozumi: "청순" # 清純
  name_ko.ryukyu_language: "호" # 灝
+ name_koke.mongolian_language: "활활" # 闊闊
  name_koreaki: "유장" # 惟章
  name_korechiyo: "유기" # 維幾
  name_korehira: "유형" # 維衡
@@ -469,6 +471,7 @@
  name_mochihira: "용평" # 用平
  name_mochimoto: "지간" # 持幹
  name_mochishige: "무중" # 茂重
+ name_mongke.mongolian_language: "몽가" # 蒙哥
  name_monmu: "문무" # 文武
  name_moriakira: "성명" # 盛明
  name_morifusa: "성방" # 盛房
@@ -723,8 +726,10 @@
  name_okihito: "흥인" # 興仁
  name_okisada: "거정" # 居貞
  name_okiyoshi: "흥량" # 興良
+ name_oljetei.mongolian_language: "완자태" # 完者台
  name_ootomo: "대반" # 大伴
  name_ootomo.japanese_language: "대우" # 大友
+ name_orug.mongolian_language: "알로극" # 斡魯克
  name_osauji: "장씨" # 長氏
  name_oshisaka: "압판" # 押坂
  name_otokawa: "제하" # 弟河
@@ -803,6 +808,7 @@
  name_saneyuki: "실행" # 実行
  name_sanjou: "삼조" # 三条
  name_sanjou.japanese_language: "삼조" # 三条
+ name_sartaq.mongolian_language: "살아탑극" # 撒兒塔克
  name_sazuke: "수" # 授
  name_sen.japanese_language: "천" # 千
  name_senka: "선화" # 宣化
@@ -1073,6 +1079,7 @@
  name_taneyuki: "윤행" # 胤行
  name_taneyuki_alternative: "종행" # 種幸
  name_taruhito: "선인" # 善仁
+ name_temur.mongolian_language: "첩목아" # 帖木兒
  name_tenji: "천지" # 天智
  name_tenmu: "천무" # 天武
  name_teruhide: "조수" # 照秀
@@ -1311,6 +1318,7 @@
  name_yasutsuna: "태강" # 泰綱
  name_yasuuji: "태씨" # 泰氏
  name_yasuyoshi: "태의" # 泰義
+ name_yesun.mongolian_language: "야손" # 也孫
  name_yohito: "세인" # 世仁
  name_yoichi: "여일" # 与一
  name_yoriaki: "뇌장" # 頼章

@@ -107,3 +107,9 @@ Windows에서 저장소를 복제한 뒤 저장소 폴더의 PowerShell에서 `.
 기존 지명 661개를 포함한 전체 로컬라이제이션 키는 3,281개. 한국어 언어 풀과 공유되는 대상 키는 발견되지 않았지만 대상 외 언어 공유 키 29개 중 28개가 실제 변경된다. 다우르의 공용 몽골어 전체 인명 풀은 별도 범위로 남겼다. 게임 실행 및 기존 세이브는 미검증이다.
 
 [3차 보고서](docs/northern_names_2026-12-12.md) · [전수 대조표](data/northern_names_audit.tsv) · [변경 내역](data/northern_names_revision.tsv) · [공유 키](data/northern_names_shared_keys.tsv).
+
+## 2026-12-12 고려식 인명 4차 — 몽골 및 기존 세이브 누락 인명
+
+몽골어 생성 목록 179개 및 현존 인명의 이름형 가문 1개를 포함한 180개 키를 검토했다. 1542-09-11 세이브에서 선정한 토착 문화 인물 461명의 이름·성씨·가문을 대조해 총 286개 신규 override(몽골 174개, 기타 112개)를 추가했다. 기존 인명 2,620개는 보존한다. 인명 2,906개 + 지명 661개 = 총 3,567개 키. 지명형 가문 100개 키는 보류하고 한국어 공유 키 및 기존 표기를 보호했다. 원본 세이브 및 개별 인물 기록은 커밋하지 않는다. 게임 실행·세이브 적용과 개별 사료 고증은 미검증이다.
+
+[4차 작업 보고서](docs/mongol_names_2026-12-12.md) · [인명 대조표](data/mongol_names_audit.tsv) · [추가 내역](data/mongol_names_revision.tsv) · [공유 키](data/mongol_names_shared_keys.tsv) · [세이브 인명 집계](data/save_native_names_audit.tsv).

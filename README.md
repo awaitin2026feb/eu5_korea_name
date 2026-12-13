@@ -4,6 +4,9 @@ Europa Universalis V의 고려 및 한국어권 국가를 위한 동적 지명 �
 
 대상 버전: EU5 1.4.9 Río Salado / 한국어.
 
+> **1.4.10 시험 결과 · 조건부 사용 가능**
+> 기존 모드 26개를 뺀 상태에서 1.4.9 캠페인 복사본을 불러오자 게임이 종료됐다. 기존 캠페인은 저장 당시 모드 구성을 복원한 뒤 복사본으로 먼저 확인한다. [Phase 11-B~E 검증 보고서](PHASE_11_RUNTIME_VALIDATION.md)
+
 ## 구현
 
 기존 `rename_location` 자동 개명 대신 게임의 언어별 동적 지명을 사용한다.
@@ -15,7 +18,7 @@ l_korean:
  namgyeong.korean_language: "한양부"
 ```
 
-게임용 파일은 `main_menu/localization/korean/location_names/goryeo_dynamic_names_l_korean.yml` (UTF-8 BOM)이다. 게임의 지점 이름 언어 설정은 '소유국'을 기준으로 한다. 고려뿐 아니라 한국어를 사용하는 국가에도 적용된다. 바닐라의 기본 키와 타 언어 키를 수정하지 않으며, 자동 개명 스크립트 및 시험용 GUI를 포함하지 않는다.
+게임용 파일은 `main_menu/localization/korean/location_names/goryeo_dynamic_names_l_korean.yml` (UTF-8 BOM)이다. 게임의 지점 이름 언어 설정은 '소유국'을 기준으로 한다. 고려뿐 아니라 한국어를 사용하는 국가에도 적용된다. 동적 지명 파일은 한국어 접미 키만 추가한다. 다만 인명 파일이 지명과 공유하는 기본 키를 덮어써 아시카가 소유 지점 5곳의 이름도 바뀌었다. [지명 비교표](data/phase11_runtime_locations.tsv)에서 확인할 수 있다. 배포물에는 자동 개명 스크립트와 시험용 GUI가 없다.
 
 ## 지명 데이터
 

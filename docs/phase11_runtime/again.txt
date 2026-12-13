@@ -1,0 +1,163 @@
+debug_log = "PH11|RELOAD-BEGIN"
+c:KOR = { every_character = {
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|KOR|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+} }
+debug_log = "PH11|LOOK|1|[GetCharacter('ph11_test_01').GetName]"
+debug_log = "PH11|LOOK|2|[GetCharacter('ph11_test_02').GetName]"
+debug_log = "PH11|LOOK|3|[GetCharacter('ph11_test_03').GetName]"
+debug_log = "PH11|LOOK|4|[GetCharacter('ph11_test_04').GetName]"
+debug_log = "PH11|LOOK|5|[GetCharacter('ph11_test_05').GetName]"
+debug_log = "PH11|LOOK|6|[GetCharacter('ph11_test_06').GetName]"
+debug_log = "PH11|LOOK|7|[GetCharacter('ph11_test_07').GetName]"
+debug_log = "PH11|LOOK|8|[GetCharacter('ph11_test_08').GetName]"
+debug_log = "PH11|LOOK|9|[GetCharacter('ph11_test_09').GetName]"
+debug_log = "PH11|LOOK|10|[GetCharacter('ph11_test_10').GetName]"
+debug_log = "PH11|LOOK|11|[GetCharacter('ph11_test_11').GetName]"
+debug_log = "PH11|LOOK|12|[GetCharacter('ph11_test_12').GetName]"
+debug_log = "PH11|LOOK|13|[GetCharacter('ph11_test_13').GetName]"
+debug_log = "PH11|LOOK|14|[GetCharacter('ph11_test_14').GetName]"
+debug_log = "PH11|LOOK|15|[GetCharacter('ph11_test_15').GetName]"
+debug_log = "PH11|LOOK|16|[GetCharacter('ph11_test_16').GetName]"
+debug_log = "PH11|LOOK|17|[GetCharacter('ph11_test_17').GetName]"
+debug_log = "PH11|LOOK|18|[GetCharacter('ph11_test_18').GetName]"
+debug_log = "PH11|LOOK|19|[GetCharacter('ph11_test_19').GetName]"
+debug_log = "PH11|LOOK|20|[GetCharacter('ph11_test_20').GetName]"
+debug_log = "PH11|LOOK|21|[GetCharacter('ph11_test_21').GetName]"
+debug_log = "PH11|LOOK|22|[GetCharacter('ph11_test_22').GetName]"
+debug_log = "PH11|LOOK|23|[GetCharacter('ph11_test_23').GetName]"
+debug_log = "PH11|LOOK|24|[GetCharacter('ph11_test_24').GetName]"
+debug_log = "PH11|LOOK|25|[GetCharacter('ph11_test_25').GetName]"
+debug_log = "PH11|LOOK|26|[GetCharacter('ph11_test_26').GetName]"
+debug_log = "PH11|LOOK|27|[GetCharacter('ph11_test_27').GetName]"
+debug_log = "PH11|LOOK|28|[GetCharacter('ph11_test_28').GetName]"
+debug_log = "PH11|LOOK|29|[GetCharacter('ph11_test_29').GetName]"
+debug_log = "PH11|LOOK|30|[GetCharacter('ph11_test_30').GetName]"
+debug_log = "PH11|LOOK|31|[GetCharacter('ph11_test_31').GetName]"
+debug_log = "PH11|LOOK|32|[GetCharacter('ph11_test_32').GetName]"
+debug_log = "PH11|LOOK|33|[GetCharacter('ph11_test_33').GetName]"
+debug_log = "PH11|LOOK|34|[GetCharacter('ph11_test_34').GetName]"
+debug_log = "PH11|LOOK|35|[GetCharacter('ph11_test_35').GetName]"
+debug_log = "PH11|LOOK|36|[GetCharacter('ph11_test_36').GetName]"
+debug_log = "PH11|LOOK|37|[GetCharacter('ph11_test_37').GetName]"
+debug_log = "PH11|LOOK|38|[GetCharacter('ph11_test_38').GetName]"
+debug_log = "PH11|LOOK|39|[GetCharacter('ph11_test_39').GetName]"
+debug_log = "PH11|LOOK|40|[GetCharacter('ph11_test_40').GetName]"
+debug_log = "PH11|LOOK|41|[GetCharacter('ph11_test_41').GetName]"
+debug_log = "PH11|LOOK|42|[GetCharacter('ph11_test_42').GetName]"
+debug_log = "PH11|LOOK|43|[GetCharacter('ph11_test_43').GetName]"
+debug_log = "PH11|LOOK|44|[GetCharacter('ph11_test_44').GetName]"
+debug_log = "PH11|LOOK|45|[GetCharacter('ph11_test_45').GetName]"
+debug_log = "PH11|RELOAD-END"
+debug_log = "PH11|PRE-BEGIN"
+debug_log = "PH11|KEY|[Localize('Fisin')]|[Localize('name_nobunaga')]|[Localize('name_jin.mandarin_language')]|[Localize('miyagi')]|[Localize('name_pelin.formosan_language')]"
+debug_log = "PH11|HIST|kor_chunghye|[GetCharacter('kor_chunghye').GetName]|[GetCharacter('kor_chunghye').GetID]"
+debug_log = "PH11|HIST|kor_gongmin|[GetCharacter('kor_gongmin').GetName]|[GetCharacter('kor_gongmin').GetID]"
+debug_log = "PH11|HIST|jap_nanbu_nobunaga|[GetCharacter('jap_nanbu_nobunaga').GetName]|[GetCharacter('jap_nanbu_nobunaga').GetID]"
+debug_log = "PH11|HIST|mma_hkan_hpa|[GetCharacter('mma_hkan_hpa').GetName]|[GetCharacter('mma_hkan_hpa').GetID]"
+debug_log = "PH11|LOC|kaesong|[GetLocationByKey('kaesong').GetName]|[GetLocationByKey('kaesong').GetOwner.GetName]"
+debug_log = "PH11|LOC|namgyeong|[GetLocationByKey('namgyeong').GetName]|[GetLocationByKey('namgyeong').GetOwner.GetName]"
+debug_log = "PH11|LOC|shenyang|[GetLocationByKey('shenyang').GetName]|[GetLocationByKey('shenyang').GetOwner.GetName]"
+debug_log = "PH11|LOC|haizhou_liaoyang|[GetLocationByKey('haizhou_liaoyang').GetName]|[GetLocationByKey('haizhou_liaoyang').GetOwner.GetName]"
+debug_log = "PH11|LOC|iwai|[GetLocationByKey('iwai').GetName]|[GetLocationByKey('iwai').GetOwner.GetName]"
+debug_log = "PH11|LOC|miyagi|[GetLocationByKey('miyagi').GetName]|[GetLocationByKey('miyagi').GetOwner.GetName]"
+debug_log = "PH11|LOC|miyazaki|[GetLocationByKey('miyazaki').GetName]|[GetLocationByKey('miyazaki').GetOwner.GetName]"
+debug_log = "PH11|LOC|takata|[GetLocationByKey('takata').GetName]|[GetLocationByKey('takata').GetOwner.GetName]"
+debug_log = "PH11|LOC|yamamoto|[GetLocationByKey('yamamoto').GetName]|[GetLocationByKey('yamamoto').GetOwner.GetName]"
+c:KOR = { every_character = {
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|KOR|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+} }
+c:NBU = { every_character = {
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|NBU|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+} }
+c:YMT = { every_character = {
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|YMT|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+} }
+c:SNC = { every_character = {
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|SNC|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+} }
+c:JHT = { every_character = {
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|JHT|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+} }
+c:WEJ = { every_character = {
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|WEJ|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+} }
+c:NLG = { every_character = {
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|NLG|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+} }
+c:SLD = { every_character = {
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|SLD|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+} }
+c:MNZ = { every_character = {
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|MNZ|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+} }
+c:DDI = { every_character = {
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|DDI|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+} }
+c:TIB = { every_character = {
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|TIB|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+} }
+c:OAH = { every_character = {
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|OAH|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+} }
+c:MYI = { every_character = {
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|MYI|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+} }
+c:VEZ = { every_character = {
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|VEZ|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+} }
+c:MAJ = { every_character = {
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|MAJ|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+} }
+c:PCO = { every_character = {
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|PCO|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+} }
+c:YKG = { every_character = {
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|YKG|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+} }
+c:POS = { every_character = {
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|POS|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+} }
+c:ENG = { every_character = {
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|ENG|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+} }
+debug_log = "PH11|PRE-END"

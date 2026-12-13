@@ -1,0 +1,46 @@
+id	tag	culture	sex	script	method	prior_key_count	first_name	last_name	dynasty	estimated_key	mod_given	expected_given	on	off	family_match	given_result
+16785016	KOR	korean_culture	M	ph11_test_01	AUTO	0	Se-young	Myung-shin	Kwak	Se-young	0	세영	곽 세영	곽 세영		PASS
+16785048	KOR	korean_culture	F	ph11_test_02	AUTO	0	Mi-yeon	Tong-jeon		Mi-yeon	0	미연	통전 미연	통전 미연		PASS
+16785061	KOR	saigoku_culture	M	ph11_test_03	AUTO	3	Takaakira	morita		Takaakira	1	고명	삼전 고명	모리타 타카아키라	last	PASS
+16785114	KOR	saigoku_culture	F	ph11_test_04	AUTO	12	Kotone	nakata_surname	nakai	Kotone	1	금음	중정 금음	나카이 코토네	dynasty	PASS
+16789089	KOR	jurchen_culture	M	ph11_test_05	AUTO	11	Yinreng	Wehe		Yinreng	1	윤잉	윤잉 왜화	인렁 웨허	last	PASS
+16789094	KOR	jurchen_culture	F	ph11_test_06	AUTO	54	name_fen	Ayan		name_fen.jurchen_language	1	분	분 아안	펀 아얀	last	PASS
+16789114	KOR	mongolian_culture	M	ph11_test_07	AUTO	14	Temuulen	Khasar	uiseong	Temuulen	1	첩목올륜	의성 첩목올륜	의성 테무울렌		PASS
+16789463	KOR	mongolian_culture	F	ph11_test_08	AUTO	7	Bajgalmaa	Duulga	jinjam	Bajgalmaa	1	파지갈늑마	진잠 파지갈늑마	진잠 바이갈마		PASS
+16789475	KOR	jilu_culture	M	ph11_test_09	AUTO	0	name_rong2	name_lin		name_rong2.northern_mandarin_dialect	1	영	임 영	린 룽	last	PASS
+16789478	KOR	jilu_culture	F	ph11_test_10	AUTO	0	name_ju	name_yao		name_ju.northern_mandarin_dialect	1	국	요 국	야오 쥐	last	PASS
+16789482	KOR	utsang_culture	M	ph11_test_11	AUTO	9	Chogori	Jigme		Chogori	0	초고리	초고리 직매	초고리 직메	last	PASS
+16789496	KOR	utsang_culture	F	ph11_test_12	AUTO	9	Drolkar	Passang		Drolkar	1	달가	달가 파상	될카 파상		PASS
+16789497	KOR	dai_culture	M	ph11_test_13	AUTO	2	Yai	Chaiya	hanseong_province	Yai	0	야이	야이 한성	야이 한성		PASS
+16789794	KOR	dai_culture	F	ph11_test_14	AUTO	4	Anothai	Kritsana	gimje	Anothai	1	아노다이	아노다이 김제	아노타이 김제		PASS
+16789805	KOR	kanaka_maoli_culture	M	ph11_test_15	AUTO	6	Manaia	Kupe		Manaia	1	마내야	마내야 구배	마나이아 쿠페	last	PASS
+16789974	KOR	kanaka_maoli_culture	F	ph11_test_16	AUTO	9	Tuhikura	Ritua		Tuhikura	1	도비구라	도비구라 이도아	투히쿠라 리투아	last	PASS
+16790074	KOR	formosan_culture	M	ph11_test_17	AUTO	0	Walis	Takalang	jindo	Walis	1	와력사	와력사 진도	왈리스 진도		PASS
+16790167	KOR	formosan_culture	F	ph11_test_18	AUTO	0	Bidai	name_pelin		Bidai	0	비다이	비다이 패림	비다이 펠린	last	PASS
+16790170	KOR	tagalog_culture	M	ph11_test_19	AUTO	4	Hiwaga	Bing	naju	Hiwaga	1	희화가	희화가 나주	히와가 나주		PASS
+16790182	KOR	tagalog_culture	F	ph11_test_20	AUTO	4	Maharlika	Diwa	yeongdeok	Maharlika	1	마하늑리가	마하늑리가 영덕	마할리카 영덕		PASS
+16790251	KOR	vezo_culture	M	ph11_test_21	AUTO	0	Tanjona	Raharisoa		Tanjona	0	탄주나	탄주나 나하리수아	탄주나 라하리수아	last	PASS
+40027	KOR	vezo_culture	F	ph11_test_22	AUTO	0	Herintahina	Be	Andrianahilitsy	Herintahina	1	해린타희나	해린타희나 안지리아나희리치	헤린타히나 안드리아나힐리치	dynasty	PASS
+40028	KOR	javanese_culture	M	ph11_test_23	AUTO	0	Prasetyo	Suyanto	jeonju	Prasetyo	1	보라세특요	보라세특요 전주	프라세티요 전주		PASS
+40029	KOR	javanese_culture	F	ph11_test_24	AUTO	0	Larasati	Basuki		Larasati	1	나라사치	나라사치 파수기	라라사티 바수키	last	PASS
+40030	KOR	wari_culture	M	ph11_test_25	AUTO	11	name_cusi	Nina		name_cusi	0	쿠시	쿠시 이나	쿠시 니나	last	PASS
+40031	KOR	wari_culture	F	ph11_test_26	AUTO	3	Tucuycuyche	Chipana		Tucuycuyche	0	투쿠이쿠이체	투쿠이쿠이체 치파나	투쿠이쿠이체 치파나		PASS
+40032	KOR	amarak_culture	M	ph11_test_27	AUTO	0	Jarli	Yarran		Jarli	1	자렬리	자렬리 야란	자를리 야란		PASS
+40033	KOR	amarak_culture	F	ph11_test_28	AUTO	0	Karri	Omeo	Tewg	Karri	1	가리	가리 투괴	카리 튜그	dynasty	PASS
+40034	KOR	kolyms_culture	M	ph11_test_29	AUTO	1	Cheyvynkev	Omrytagyn		Cheyvynkev	1	체이부인개부	체이부인개부 온리이다근	체이브인케브 옴르이타긴	last	PASS
+40035	KOR	kolyms_culture	F	ph11_test_30	AUTO	0	Vinevyt	Tyngagyrgyn		Vinevyt	1	비내비특	비내비특 등가기리근	비네비트 팅가기르긴	last	PASS
+40036	KOR	biak_culture	M	ph11_test_31	AUTO	1	Apri	Taplo		Apri	0	아프리	아프리 탑로	아프리 탑로		PASS
+40037	KOR	biak_culture	F	ph11_test_32	AUTO	8	name_sara	Sani		name_sara	0	사라	사라 사니	사라 사니		PASS
+40038	KOR	english	M	ph11_test_33	AUTO	101	name_hugh	Burman	yeonggwang	name_hugh.english_language	0	휴	귀족 휴 오브 영광	귀족 휴 오브 영광		PASS
+40039	KOR	english	F	ph11_test_34	AUTO	2	name_hannah	Forten		name_hannah	0	한나	한나 포튼	한나 포튼		PASS
+40040	KOR	dai_culture	M	ph11_test_35	FAMILY	1	Hso_Kyem_Hpa		hso_dynasty	Hso_Kyem_Hpa	1	사겸법	사겸법 사	쏘 쳄 파 쇼	dynasty	PASS
+40041	KOR	saigoku_culture	M	ph11_test_36	FIXED	12	name_nobunaga	kinomoto		name_nobunaga	1	신장	목지본 신장	키노모토 노부나가	last	PASS
+40042	KOR	jurchen_culture	M	ph11_test_37	FIXED	14	Fisin	Mujin		Fisin	1	비신	비신 목금	피신 무진	last	PASS
+40043	KOR	jilu_culture	M	ph11_test_38	FIXED	2	name_jin	name_liang2	name_chang2	name_jin.northern_mandarin_dialect	1	금	상 금	창 진	dynasty	PASS
+40044	KOR	jilu_culture	M	ph11_test_39	FIXED	0	name_yi1.name_ming	name_lai		name_yi1.northern_mandarin_dialect + name_ming.northern_mandarin_dialect	1	일 명	뇌 일 명	라이 이 밍	last	PASS
+40045	KOR	formosan_culture	M	ph11_test_40	FIXED	0	name_pelin	name_pelin	jeonju_province	name_pelin.formosan_language	1	패림	패림 전주	펠린 전주		PASS
+40046	KOR	amarak_culture	M	ph11_test_41	FIXED	0	Balun	Balun		Balun	1	발륜	발륜 발륜	발룬 발룬		PASS
+40047	KOR	biak_culture	M	ph11_test_42	FIXED	2	Wamoka	Wamoka	seonsan	Wamoka	1	와모가	와모가 선산	와모카 선산		PASS
+40048	KOR	kolyms_culture	M	ph11_test_43	FIXED	0	Nutenli	Kmol		Nutenli	1	누태밀리	누태밀리 괴말	누테늘리 크몰	last	PASS
+40049	KOR	dai_culture	M	ph11_test_44	FIXED	0	Hso_Long_Hpa		hso_dynasty	Hso_Long_Hpa	1	사륜발	사륜발 사	쏘 롱 파 쇼	dynasty	PASS
+40050	KOR	english	M	ph11_test_45	FIXED	448	name_john	Ramsey		name_john.english_language	0	존	존 램지	존 램지		PASS

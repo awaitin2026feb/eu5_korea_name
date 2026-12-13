@@ -1,0 +1,317 @@
+debug_log = "PH11|GEN-BEGIN"
+create_character = { age = 24 female = no culture = culture:korean_culture  script = ph11_test_01 save_scope_as = ph11_test_01 }
+scope:ph11_test_01 = { move_country = c:KOR
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|ph11_test_01|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+}
+debug_log = "PH11|GEN|ph11_test_01|AUTO|korean_culture|M|[GetCharacter('ph11_test_01').GetName]|[GetCharacter('ph11_test_01').GetID]"
+create_character = { age = 24 female = yes culture = culture:korean_culture  script = ph11_test_02 save_scope_as = ph11_test_02 }
+scope:ph11_test_02 = { move_country = c:KOR
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|ph11_test_02|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+}
+debug_log = "PH11|GEN|ph11_test_02|AUTO|korean_culture|F|[GetCharacter('ph11_test_02').GetName]|[GetCharacter('ph11_test_02').GetID]"
+create_character = { age = 24 female = no culture = culture:saigoku_culture  script = ph11_test_03 save_scope_as = ph11_test_03 }
+scope:ph11_test_03 = { move_country = c:KOR
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|ph11_test_03|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+}
+debug_log = "PH11|GEN|ph11_test_03|AUTO|saigoku_culture|M|[GetCharacter('ph11_test_03').GetName]|[GetCharacter('ph11_test_03').GetID]"
+create_character = { age = 24 female = yes culture = culture:saigoku_culture  script = ph11_test_04 save_scope_as = ph11_test_04 }
+scope:ph11_test_04 = { move_country = c:KOR
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|ph11_test_04|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+}
+debug_log = "PH11|GEN|ph11_test_04|AUTO|saigoku_culture|F|[GetCharacter('ph11_test_04').GetName]|[GetCharacter('ph11_test_04').GetID]"
+create_character = { age = 24 female = no culture = culture:jurchen_culture  script = ph11_test_05 save_scope_as = ph11_test_05 }
+scope:ph11_test_05 = { move_country = c:KOR
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|ph11_test_05|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+}
+debug_log = "PH11|GEN|ph11_test_05|AUTO|jurchen_culture|M|[GetCharacter('ph11_test_05').GetName]|[GetCharacter('ph11_test_05').GetID]"
+create_character = { age = 24 female = yes culture = culture:jurchen_culture  script = ph11_test_06 save_scope_as = ph11_test_06 }
+scope:ph11_test_06 = { move_country = c:KOR
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|ph11_test_06|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+}
+debug_log = "PH11|GEN|ph11_test_06|AUTO|jurchen_culture|F|[GetCharacter('ph11_test_06').GetName]|[GetCharacter('ph11_test_06').GetID]"
+create_character = { age = 24 female = no culture = culture:mongolian_culture  script = ph11_test_07 save_scope_as = ph11_test_07 }
+scope:ph11_test_07 = { move_country = c:KOR
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|ph11_test_07|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+}
+debug_log = "PH11|GEN|ph11_test_07|AUTO|mongolian_culture|M|[GetCharacter('ph11_test_07').GetName]|[GetCharacter('ph11_test_07').GetID]"
+create_character = { age = 24 female = yes culture = culture:mongolian_culture  script = ph11_test_08 save_scope_as = ph11_test_08 }
+scope:ph11_test_08 = { move_country = c:KOR
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|ph11_test_08|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+}
+debug_log = "PH11|GEN|ph11_test_08|AUTO|mongolian_culture|F|[GetCharacter('ph11_test_08').GetName]|[GetCharacter('ph11_test_08').GetID]"
+create_character = { age = 24 female = no culture = culture:jilu_culture  script = ph11_test_09 save_scope_as = ph11_test_09 }
+scope:ph11_test_09 = { move_country = c:KOR
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|ph11_test_09|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+}
+debug_log = "PH11|GEN|ph11_test_09|AUTO|jilu_culture|M|[GetCharacter('ph11_test_09').GetName]|[GetCharacter('ph11_test_09').GetID]"
+create_character = { age = 24 female = yes culture = culture:jilu_culture  script = ph11_test_10 save_scope_as = ph11_test_10 }
+scope:ph11_test_10 = { move_country = c:KOR
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|ph11_test_10|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+}
+debug_log = "PH11|GEN|ph11_test_10|AUTO|jilu_culture|F|[GetCharacter('ph11_test_10').GetName]|[GetCharacter('ph11_test_10').GetID]"
+create_character = { age = 24 female = no culture = culture:utsang_culture  script = ph11_test_11 save_scope_as = ph11_test_11 }
+scope:ph11_test_11 = { move_country = c:KOR
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|ph11_test_11|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+}
+debug_log = "PH11|GEN|ph11_test_11|AUTO|utsang_culture|M|[GetCharacter('ph11_test_11').GetName]|[GetCharacter('ph11_test_11').GetID]"
+create_character = { age = 24 female = yes culture = culture:utsang_culture  script = ph11_test_12 save_scope_as = ph11_test_12 }
+scope:ph11_test_12 = { move_country = c:KOR
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|ph11_test_12|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+}
+debug_log = "PH11|GEN|ph11_test_12|AUTO|utsang_culture|F|[GetCharacter('ph11_test_12').GetName]|[GetCharacter('ph11_test_12').GetID]"
+create_character = { age = 24 female = no culture = culture:dai_culture  script = ph11_test_13 save_scope_as = ph11_test_13 }
+scope:ph11_test_13 = { move_country = c:KOR
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|ph11_test_13|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+}
+debug_log = "PH11|GEN|ph11_test_13|AUTO|dai_culture|M|[GetCharacter('ph11_test_13').GetName]|[GetCharacter('ph11_test_13').GetID]"
+create_character = { age = 24 female = yes culture = culture:dai_culture  script = ph11_test_14 save_scope_as = ph11_test_14 }
+scope:ph11_test_14 = { move_country = c:KOR
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|ph11_test_14|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+}
+debug_log = "PH11|GEN|ph11_test_14|AUTO|dai_culture|F|[GetCharacter('ph11_test_14').GetName]|[GetCharacter('ph11_test_14').GetID]"
+create_character = { age = 24 female = no culture = culture:kanaka_maoli_culture  script = ph11_test_15 save_scope_as = ph11_test_15 }
+scope:ph11_test_15 = { move_country = c:KOR
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|ph11_test_15|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+}
+debug_log = "PH11|GEN|ph11_test_15|AUTO|kanaka_maoli_culture|M|[GetCharacter('ph11_test_15').GetName]|[GetCharacter('ph11_test_15').GetID]"
+create_character = { age = 24 female = yes culture = culture:kanaka_maoli_culture  script = ph11_test_16 save_scope_as = ph11_test_16 }
+scope:ph11_test_16 = { move_country = c:KOR
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|ph11_test_16|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+}
+debug_log = "PH11|GEN|ph11_test_16|AUTO|kanaka_maoli_culture|F|[GetCharacter('ph11_test_16').GetName]|[GetCharacter('ph11_test_16').GetID]"
+create_character = { age = 24 female = no culture = culture:formosan_culture  script = ph11_test_17 save_scope_as = ph11_test_17 }
+scope:ph11_test_17 = { move_country = c:KOR
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|ph11_test_17|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+}
+debug_log = "PH11|GEN|ph11_test_17|AUTO|formosan_culture|M|[GetCharacter('ph11_test_17').GetName]|[GetCharacter('ph11_test_17').GetID]"
+create_character = { age = 24 female = yes culture = culture:formosan_culture  script = ph11_test_18 save_scope_as = ph11_test_18 }
+scope:ph11_test_18 = { move_country = c:KOR
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|ph11_test_18|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+}
+debug_log = "PH11|GEN|ph11_test_18|AUTO|formosan_culture|F|[GetCharacter('ph11_test_18').GetName]|[GetCharacter('ph11_test_18').GetID]"
+create_character = { age = 24 female = no culture = culture:tagalog_culture  script = ph11_test_19 save_scope_as = ph11_test_19 }
+scope:ph11_test_19 = { move_country = c:KOR
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|ph11_test_19|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+}
+debug_log = "PH11|GEN|ph11_test_19|AUTO|tagalog_culture|M|[GetCharacter('ph11_test_19').GetName]|[GetCharacter('ph11_test_19').GetID]"
+create_character = { age = 24 female = yes culture = culture:tagalog_culture  script = ph11_test_20 save_scope_as = ph11_test_20 }
+scope:ph11_test_20 = { move_country = c:KOR
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|ph11_test_20|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+}
+debug_log = "PH11|GEN|ph11_test_20|AUTO|tagalog_culture|F|[GetCharacter('ph11_test_20').GetName]|[GetCharacter('ph11_test_20').GetID]"
+create_character = { age = 24 female = no culture = culture:vezo_culture  script = ph11_test_21 save_scope_as = ph11_test_21 }
+scope:ph11_test_21 = { move_country = c:KOR
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|ph11_test_21|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+}
+debug_log = "PH11|GEN|ph11_test_21|AUTO|vezo_culture|M|[GetCharacter('ph11_test_21').GetName]|[GetCharacter('ph11_test_21').GetID]"
+create_character = { age = 24 female = yes culture = culture:vezo_culture  script = ph11_test_22 save_scope_as = ph11_test_22 }
+scope:ph11_test_22 = { move_country = c:KOR
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|ph11_test_22|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+}
+debug_log = "PH11|GEN|ph11_test_22|AUTO|vezo_culture|F|[GetCharacter('ph11_test_22').GetName]|[GetCharacter('ph11_test_22').GetID]"
+create_character = { age = 24 female = no culture = culture:javanese_culture  script = ph11_test_23 save_scope_as = ph11_test_23 }
+scope:ph11_test_23 = { move_country = c:KOR
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|ph11_test_23|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+}
+debug_log = "PH11|GEN|ph11_test_23|AUTO|javanese_culture|M|[GetCharacter('ph11_test_23').GetName]|[GetCharacter('ph11_test_23').GetID]"
+create_character = { age = 24 female = yes culture = culture:javanese_culture  script = ph11_test_24 save_scope_as = ph11_test_24 }
+scope:ph11_test_24 = { move_country = c:KOR
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|ph11_test_24|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+}
+debug_log = "PH11|GEN|ph11_test_24|AUTO|javanese_culture|F|[GetCharacter('ph11_test_24').GetName]|[GetCharacter('ph11_test_24').GetID]"
+create_character = { age = 24 female = no culture = culture:wari_culture  script = ph11_test_25 save_scope_as = ph11_test_25 }
+scope:ph11_test_25 = { move_country = c:KOR
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|ph11_test_25|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+}
+debug_log = "PH11|GEN|ph11_test_25|AUTO|wari_culture|M|[GetCharacter('ph11_test_25').GetName]|[GetCharacter('ph11_test_25').GetID]"
+create_character = { age = 24 female = yes culture = culture:wari_culture  script = ph11_test_26 save_scope_as = ph11_test_26 }
+scope:ph11_test_26 = { move_country = c:KOR
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|ph11_test_26|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+}
+debug_log = "PH11|GEN|ph11_test_26|AUTO|wari_culture|F|[GetCharacter('ph11_test_26').GetName]|[GetCharacter('ph11_test_26').GetID]"
+create_character = { age = 24 female = no culture = culture:amarak_culture  script = ph11_test_27 save_scope_as = ph11_test_27 }
+scope:ph11_test_27 = { move_country = c:KOR
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|ph11_test_27|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+}
+debug_log = "PH11|GEN|ph11_test_27|AUTO|amarak_culture|M|[GetCharacter('ph11_test_27').GetName]|[GetCharacter('ph11_test_27').GetID]"
+create_character = { age = 24 female = yes culture = culture:amarak_culture  script = ph11_test_28 save_scope_as = ph11_test_28 }
+scope:ph11_test_28 = { move_country = c:KOR
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|ph11_test_28|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+}
+debug_log = "PH11|GEN|ph11_test_28|AUTO|amarak_culture|F|[GetCharacter('ph11_test_28').GetName]|[GetCharacter('ph11_test_28').GetID]"
+create_character = { age = 24 female = no culture = culture:kolyms_culture  script = ph11_test_29 save_scope_as = ph11_test_29 }
+scope:ph11_test_29 = { move_country = c:KOR
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|ph11_test_29|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+}
+debug_log = "PH11|GEN|ph11_test_29|AUTO|kolyms_culture|M|[GetCharacter('ph11_test_29').GetName]|[GetCharacter('ph11_test_29').GetID]"
+create_character = { age = 24 female = yes culture = culture:kolyms_culture  script = ph11_test_30 save_scope_as = ph11_test_30 }
+scope:ph11_test_30 = { move_country = c:KOR
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|ph11_test_30|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+}
+debug_log = "PH11|GEN|ph11_test_30|AUTO|kolyms_culture|F|[GetCharacter('ph11_test_30').GetName]|[GetCharacter('ph11_test_30').GetID]"
+create_character = { age = 24 female = no culture = culture:biak_culture  script = ph11_test_31 save_scope_as = ph11_test_31 }
+scope:ph11_test_31 = { move_country = c:KOR
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|ph11_test_31|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+}
+debug_log = "PH11|GEN|ph11_test_31|AUTO|biak_culture|M|[GetCharacter('ph11_test_31').GetName]|[GetCharacter('ph11_test_31').GetID]"
+create_character = { age = 24 female = yes culture = culture:biak_culture  script = ph11_test_32 save_scope_as = ph11_test_32 }
+scope:ph11_test_32 = { move_country = c:KOR
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|ph11_test_32|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+}
+debug_log = "PH11|GEN|ph11_test_32|AUTO|biak_culture|F|[GetCharacter('ph11_test_32').GetName]|[GetCharacter('ph11_test_32').GetID]"
+create_character = { age = 24 female = no culture = culture:english  script = ph11_test_33 save_scope_as = ph11_test_33 }
+scope:ph11_test_33 = { move_country = c:KOR
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|ph11_test_33|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+}
+debug_log = "PH11|GEN|ph11_test_33|AUTO|english|M|[GetCharacter('ph11_test_33').GetName]|[GetCharacter('ph11_test_33').GetID]"
+create_character = { age = 24 female = yes culture = culture:english  script = ph11_test_34 save_scope_as = ph11_test_34 }
+scope:ph11_test_34 = { move_country = c:KOR
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|ph11_test_34|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+}
+debug_log = "PH11|GEN|ph11_test_34|AUTO|english|F|[GetCharacter('ph11_test_34').GetName]|[GetCharacter('ph11_test_34').GetID]"
+create_character = { age = 24 female = no culture = culture:dai_culture dynasty = dynasty:hso_dynasty script = ph11_test_35 save_scope_as = ph11_test_35 }
+scope:ph11_test_35 = { move_country = c:KOR
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|ph11_test_35|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+}
+debug_log = "PH11|GEN|ph11_test_35|FAMILY|dai_culture|M|[GetCharacter('ph11_test_35').GetName]|[GetCharacter('ph11_test_35').GetID]"
+create_character = { age = 24 female = no culture = culture:saigoku_culture first_name = name_nobunaga last_name = kinomoto script = ph11_test_36 save_scope_as = ph11_test_36 }
+scope:ph11_test_36 = { move_country = c:KOR
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|ph11_test_36|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+}
+debug_log = "PH11|GEN|ph11_test_36|FIXED_name_nobunaga|saigoku_culture|M|[GetCharacter('ph11_test_36').GetName]|[GetCharacter('ph11_test_36').GetID]"
+create_character = { age = 24 female = no culture = culture:jurchen_culture first_name = Fisin script = ph11_test_37 save_scope_as = ph11_test_37 }
+scope:ph11_test_37 = { move_country = c:KOR
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|ph11_test_37|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+}
+debug_log = "PH11|GEN|ph11_test_37|FIXED_Fisin|jurchen_culture|M|[GetCharacter('ph11_test_37').GetName]|[GetCharacter('ph11_test_37').GetID]"
+create_character = { age = 24 female = no culture = culture:jilu_culture first_name = name_jin script = ph11_test_38 save_scope_as = ph11_test_38 }
+scope:ph11_test_38 = { move_country = c:KOR
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|ph11_test_38|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+}
+debug_log = "PH11|GEN|ph11_test_38|FIXED_name_jin|jilu_culture|M|[GetCharacter('ph11_test_38').GetName]|[GetCharacter('ph11_test_38').GetID]"
+create_character = { age = 24 female = no culture = culture:jilu_culture first_name = name_yi1.name_ming script = ph11_test_39 save_scope_as = ph11_test_39 }
+scope:ph11_test_39 = { move_country = c:KOR
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|ph11_test_39|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+}
+debug_log = "PH11|GEN|ph11_test_39|FIXED_name_yi1.name_ming|jilu_culture|M|[GetCharacter('ph11_test_39').GetName]|[GetCharacter('ph11_test_39').GetID]"
+create_character = { age = 24 female = no culture = culture:formosan_culture first_name = name_pelin script = ph11_test_40 save_scope_as = ph11_test_40 }
+scope:ph11_test_40 = { move_country = c:KOR
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|ph11_test_40|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+}
+debug_log = "PH11|GEN|ph11_test_40|FIXED_name_pelin|formosan_culture|M|[GetCharacter('ph11_test_40').GetName]|[GetCharacter('ph11_test_40').GetID]"
+create_character = { age = 24 female = no culture = culture:amarak_culture first_name = Balun script = ph11_test_41 save_scope_as = ph11_test_41 }
+scope:ph11_test_41 = { move_country = c:KOR
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|ph11_test_41|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+}
+debug_log = "PH11|GEN|ph11_test_41|FIXED_Balun|amarak_culture|M|[GetCharacter('ph11_test_41').GetName]|[GetCharacter('ph11_test_41').GetID]"
+create_character = { age = 24 female = no culture = culture:biak_culture first_name = Wamoka script = ph11_test_42 save_scope_as = ph11_test_42 }
+scope:ph11_test_42 = { move_country = c:KOR
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|ph11_test_42|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+}
+debug_log = "PH11|GEN|ph11_test_42|FIXED_Wamoka|biak_culture|M|[GetCharacter('ph11_test_42').GetName]|[GetCharacter('ph11_test_42').GetID]"
+create_character = { age = 24 female = no culture = culture:kolyms_culture first_name = Nutenli script = ph11_test_43 save_scope_as = ph11_test_43 }
+scope:ph11_test_43 = { move_country = c:KOR
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|ph11_test_43|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+}
+debug_log = "PH11|GEN|ph11_test_43|FIXED_Nutenli|kolyms_culture|M|[GetCharacter('ph11_test_43').GetName]|[GetCharacter('ph11_test_43').GetID]"
+create_character = { age = 24 female = no culture = culture:dai_culture first_name = Hso_Long_Hpa dynasty = dynasty:hso_dynasty script = ph11_test_44 save_scope_as = ph11_test_44 }
+scope:ph11_test_44 = { move_country = c:KOR
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|ph11_test_44|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+}
+debug_log = "PH11|GEN|ph11_test_44|FIXED_Hso_Long_Hpa|dai_culture|M|[GetCharacter('ph11_test_44').GetName]|[GetCharacter('ph11_test_44').GetID]"
+create_character = { age = 24 female = no culture = culture:english first_name = name_john script = ph11_test_45 save_scope_as = ph11_test_45 }
+scope:ph11_test_45 = { move_country = c:KOR
+set_global_variable = { name = ph11_probe_31f4a3f value = this }
+debug_log = "PH11|ph11_test_45|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetName]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetID]|[GetGlobalVariable('ph11_probe_31f4a3f').GetCharacter.GetCulture.GetName]"
+remove_global_variable = ph11_probe_31f4a3f
+}
+debug_log = "PH11|GEN|ph11_test_45|FIXED_name_john|english|M|[GetCharacter('ph11_test_45').GetName]|[GetCharacter('ph11_test_45').GetID]"
+debug_log = "PH11|GEN-END"

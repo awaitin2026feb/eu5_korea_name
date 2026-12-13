@@ -1,0 +1,481 @@
+id	tag	culture	sex	first_name	last_name	dynasty	estimated_key	mod_given	expected_given	on	off	family_match	given_result
+3662	KOR	korean_culture	F	Gongwon	Hong		Gongwon	0	공원	홍 공원	홍 공원		PASS
+3663	KOR	korean_culture	M	Chunghye		wang_dynasty	Chunghye	0	충혜	문종 왕 정	문종 왕 정		UNVERIFIED
+3664	KOR	mongolian_culture	F	Deoknyeong		borjigin_dynasty	Deoknyeong	0	덕녕	배우자 패아지근 덕녕	배우자 보르지긴 덕녕	dynasty	PASS
+3665	KOR	korean_culture	M	Gongmin		wang_dynasty	Gongmin	0	공민	왕 전	왕 전		UNVERIFIED
+3670	KOR	korean_culture	M	name_sosaeng		name_zhao	name_sosaeng	0	소생	조 소생	조 소생		PASS
+3671	KOR	korean_culture	M	name_don		name_zhao	name_don	0	돈	조 돈	조 돈		PASS
+3672	KOR	korean_culture	M	name_inbyeok		name_zhao	name_inbyeok	0	인벽	조 인벽	조 인벽		PASS
+7788	KOR	korean_culture	F	So-yi	Geon	Gye	So-yi	0	소이	계 소이	계 소이		PASS
+7789	KOR	korean_culture	F	Ga-young	Munsu	Shin	Ga-young	0	가영	신 가영	신 가영		PASS
+13333	KOR	korean_culture	M	name_yun	Yeong-sil		name_yun	0	윈	영실 윈	영실 윈		PASS
+13334	KOR	korean_culture	M	Sukju	Honghi		Sukju	0	숙주	홍희 숙주	홍희 숙주		PASS
+13335	KOR	korean_culture	M	Hwon	Yul		Hwon	0	훤	율 훤	율 훤		PASS
+22013	KOR	korean_culture	M	Im	name_yu		Im	0	임	위 임	위 임		PASS
+22100	KOR	korean_culture	M	San	Gam-chan		San	0	산	감찬 산	감찬 산		PASS
+22674	KOR	mongolian_culture	F	Zaufishan	Markorgis	yande	Zaufishan	1	좌부비산	옌더 좌부비산	옌더 자우피샨		PASS
+24299	KOR	korean_culture	M	Mok		name_zhao	Mok	0	목	조 목	조 목		PASS
+16797156	KOR	korean_culture	M	Dae-yong		wang_dynasty	Dae-yong	0	대용	세자 왕 대용	세자 왕 대용		PASS
+27275	KOR	mongolian_culture	M	name_sartaq	Alkhbaatar	kaesong	name_sartaq.mongolian_language	1	살아탑극	개성 살아탑극	개성 사르타크		PASS
+27276	KOR	mongolian_culture	M	Monkh_Erdene	Tumen	imsil	Monkh_Erdene	1	몽극액이덕니	임실 몽극액이덕니	임실 뭉흐에르덴		PASS
+27277	KOR	mongolian_culture	M	Ankhbaatar	Toq	dongnae_province	Ankhbaatar	1	안홀팔도아	동래 안홀팔도아	동래 앙흐바타르		PASS
+27278	KOR	mongolian_culture	M	Altanbaatar	Otgonbayar	gokseong	Altanbaatar	1	아늑탄팔도아	곡성 아늑탄팔도아	곡성 알탄바타르		PASS
+27280	KOR	mongolian_culture	M	Qayshan	Biligtu	cheorwon_province	Qayshan	1	해산	철원 해산	철원 카이샨		PASS
+29668	KOR	korean_culture	F	Min-hee		wang_dynasty	Min-hee	0	민희	왕 민희	왕 민희		PASS
+32616	KOR	korean_culture	F	Min-seo		wang_dynasty	Min-seo	0	민서	왕 민서	왕 민서		PASS
+34612	KOR	korean_culture	M	Hongdo	Myeongbok	name_min	Hongdo	0	홍도	민 홍도	민 홍도		PASS
+16812081	KOR	korean_culture	M	Yakyong	Ho		Yakyong	0	약용	호 약용	호 약용		PASS
+16797374	KOR	mongolian_culture	M	Agbarjin		kaesong	Agbarjin	1	아갈파이제	개성 아갈파이제	개성 아그바르진		PASS
+16798536	KOR	korean_culture	F	Eun-ji		wang_dynasty	Eun-ji	0	은지	왕 은지	왕 은지		PASS
+16802128	KOR	jurchen_culture	M	Fisin	Fuman	dancheon	Fisin	1	비신	비신 단천	피신 단천		PASS
+4367	NBU	tougoku_culture	M	name_moroyuki		nanbu_dynasty	name_moroyuki	1	사행	남부 사행	난부 모로유키	dynasty	PASS
+4368	NBU	tougoku_culture	M	name_masanaga		nanbu_dynasty	name_masanaga	1	정장	남부 정장	난부 마사나가	dynasty	PASS
+4369	NBU	tougoku_culture	M	name_nobumasa		nanbu_dynasty	name_nobumasa	1	신정	남부 신정	난부 노부마사	dynasty	PASS
+4377	NBU	touhoku_culture	M	name_nobunaga		nanbu_dynasty	name_nobunaga	1	신장	영주 남부 신장	영주 난부 노부나가	dynasty	PASS
+4378	NBU	touhoku_culture	M	name_masayuki		nanbu_dynasty	name_masayuki	1	정행	후계자 남부 정행	후계자 난부 마사유키	dynasty	PASS
+4379	NBU	touhoku_culture	M	name_tameshige		nanbu_dynasty	name_tameshige	1	위중	남부 위중	난부 타메시게	dynasty	PASS
+4380	NBU	touhoku_culture	M	name_sukenaga		nanbu_dynasty	name_sukenaga	1	우장	남부 우장	난부 스케나가	dynasty	PASS
+4381	NBU	touhoku_culture	M	name_nobuyuki_alternative		nanbu_dynasty	name_nobuyuki_alternative	1	신행	남부 신행	난부 노부유키	dynasty	PASS
+4384	NBU	tougoku_culture	M	name_nagatsugu		nanbu_dynasty	name_nagatsugu	1	장계	남부 장계	난부 나가츠구	dynasty	PASS
+4385	NBU	tougoku_culture	M	name_munetsugu		nanbu_dynasty	name_munetsugu	1	종계	남부 종계	난부 무네츠구	dynasty	PASS
+7881	NBU	tougoku_culture	F	Asuka	nishimura	hasegawa	Asuka	1	비조	장곡천 비조	하세가와 아스카	dynasty	PASS
+7882	NBU	tougoku_culture	F	Junko	nakata_surname	wada	Junko	1	순자	화전 순자	와다 준코	dynasty	PASS
+7885	NBU	touhoku_culture	F	Shiori	hattori	iwamoto	Shiori	1	시직	배우자 암본 시직	배우자 이와모토 시오리	dynasty	PASS
+7886	NBU	touhoku_culture	F	Akiko	koyama	hattori	Akiko	1	추자	복부 추자	핫토리 아키코	dynasty	PASS
+7887	NBU	touhoku_culture	F	Minato	murata	miyamoto	Minato	1	주	궁본 주	미야모토 미나토	dynasty	PASS
+7888	NBU	touhoku_culture	F	Tsubaki	matsushita	sano	Tsubaki	1	춘	좌야 춘	사노 츠바키	dynasty	PASS
+7889	NBU	tougoku_culture	F	Aoi	ishizaki	murata	Aoi	1	규	촌전 규	무라타 아오이	dynasty	PASS
+23355	NBU	tougoku_culture	M	Sadakatsu		nanbu_dynasty	Sadakatsu	1	정승	남부 정승	난부 사다카츠	dynasty	PASS
+24837	NBU	touhoku_culture	M	Michiharu		nanbu_dynasty	Michiharu	1	통치	남부 통치	난부 미치하루	dynasty	PASS
+25220	NBU	touhoku_culture	M	Naotsune		nanbu_dynasty	Naotsune	1	직경	남부 직경	난부 나오츠네	dynasty	PASS
+28127	NBU	touhoku_culture	F	Rio		nanbu_dynasty	Rio	1	이앙	남부 이앙	난부 리오	dynasty	PASS
+32076	NBU	touhoku_culture	M	name_yasumasa	ishiyama		name_yasumasa	1	태정	석산 태정	이시야마 야스마사	last	PASS
+32077	NBU	touhoku_culture	M	name_mototsuna	kiyama	nukanobu	name_mototsuna	1	기강	누카노부 기강	누카노부 모토츠나		PASS
+38136	NBU	saigoku_culture	M	Tadakiyo	shimada		Tadakiyo	1	충청	도전 충청	시마다 타다키요	last	PASS
+3751	YMT	saigoku_culture	M	name_tomihito		yamato_dynasty	name_tomihito	1	부인	대화 하나조노 천황	야마토 하나조노 천황	dynasty	UNVERIFIED
+3779	YMT	saigoku_culture	F	name_hideko		oogimachisanjou_dynasty	name_hideko	1	수자	정친정삼조 수자	오기마치산조 히데코	dynasty	PASS
+3780	YMT	saigoku_culture	M	name_kazuhito		yamato_dynasty	name_kazuhito	1	양인	대화 코곤 천황	야마토 코곤 천황	dynasty	UNVERIFIED
+3781	YMT	saigoku_culture	M	name_yutahito		yamato_dynasty	name_yutahito	1	풍인	대화 풍인 천황	야마토 유타히토 천황	dynasty	PASS
+3782	YMT	saigoku_culture	M	name_okihito		yamato_dynasty	name_okihito	1	흥인	대화 흥인 친왕	야마토 오키히토 친왕	dynasty	PASS
+7791	YMT	saigoku_culture	F	Tsubaki	matsushita		Tsubaki	1	춘	송하 춘	마츠시타 츠바키	last	PASS
+13356	YMT	saigoku_culture	M	Tadayo	nakata_surname	kyoto	Tadayo	1	충세	교토 충세	교토 타다요		PASS
+13357	YMT	saigoku_culture	F	Airi	maruyama		Airi	1	애리	환산 애리	마루야마 아이리	last	PASS
+13358	YMT	saigoku_culture	F	Aki		kyoto	Aki	1	추	교토 추	교토 아키		PASS
+23413	YMT	saigoku_culture	F	Michi		kyoto	Michi	1	도	교토 도	교토 미치		PASS
+16793562	YMT	saigoku_culture	M	Kanetsugu	morita	takashima	Kanetsugu	1	겸속	타카시마 겸속	타카시마 카네츠구		PASS
+16793419	YMT	saigoku_culture	F	Yuina	koyama		Yuina	1	유채	소산 유채	코야마 유이나	last	PASS
+33570381	YMT	saigoku_culture	F	Ayane		takashima	Ayane	1	채음	타카시마 채음	타카시마 아야네		PASS
+28297	YMT	saigoku_culture	M	name_tsunenaga	takahashi	kyoto	name_tsunenaga	1	상장	교토 상장	교토 츠네나가		PASS
+28298	YMT	saigoku_culture	F	Kiku	okamoto		Kiku	1	국	강본 국	오카모토 키쿠	last	PASS
+28299	YMT	saigoku_culture	F	Mariko		kyoto	Mariko	1	진리자	교토 진리자 황후	교토 마리코 황후		PASS
+29712	YMT	tougoku_culture	M	Torozaemon	satou	gujou	Torozaemon	1	호좌위문	구조 호좌위문	구조 토로자에몬		PASS
+30080	YMT	saigoku_culture	F	Atsuko		yamato_dynasty	Atsuko	1	독자	대화 독자 황태녀	야마토 아츠코 황태녀	dynasty	PASS
+30505	YMT	saigoku_culture	F	Miyako		takashima	Miyako	1	도	타카시마 도	타카시마 미야코		PASS
+33388	YMT	saigoku_culture	M	name_yoshinobu		takashima	name_yoshinobu	1	길신	타카시마 길신	타카시마 요시노부		PASS
+35187	YMT	tougoku_culture	M	Nobuyasu	ishizaki	gujou	Nobuyasu	1	신강	구조 신강	구조 노부야스		PASS
+33587071	YMT	saigoku_culture	M	Motochika	matsumoto		Motochika	1	원친	송본 원친	마츠모토 모토치카	last	PASS
+9999	SNC	haixi_culture	M	name_dodo	Zhongchun	boduna	name_dodo.jurchen_language	1	다탁	족장 다탁 보두나	족장 도도 보두나		PASS
+10000	SNC	haixi_culture	F	Zhuangjing	Mujin		Zhuangjing	1	장정	배우자 장정 목금	배우자 장징 무진	last	PASS
+10003	SNC	haixi_culture	M	Hooge		boduna	Hooge	1	호격	후계자 호격 보두나	후계자 호오거 보두나		PASS
+14743	SNC	haixi_culture	M	Zhonghu	Muduri		Zhonghu	1	중호	중호 목로적	중후 무루디	last	PASS
+14744	SNC	haixi_culture	M	Zhongxian	Yongyi		Zhongxian	1	중헌	중헌 영일	중셴 용이	last	PASS
+14745	SNC	haixi_culture	M	Fisin	Encehen		Fisin	1	비신	비신 은자신	피신 언츠헌	last	PASS
+14746	SNC	haixi_culture	F	name_jian	Zhenghu		name_jian.jurchen_language	1	간	간 정호	젠 정후	last	PASS
+22353	SNC	haixi_culture	F	name_fen	Yinzhi		name_fen.jurchen_language	1	분	분 윤지	펀 인치	last	PASS
+25588	SNC	haixi_culture	F	Zhuangjing	Zhenghu		Zhuangjing	1	장정	장정 정호	장징 정후	last	PASS
+25646	SNC	haixi_culture	F	Bumbutai		boduna	Bumbutai	1	포목포태	포목포태 보두나	붐부타이 보두나		PASS
+25720	SNC	haixi_culture	F	Abahai	Fulin		Abahai	1	아파해	아파해 복림	아바하이 풀린	last	PASS
+25907	SNC	haixi_culture	M	Yongqi		boduna	Yongqi	1	영기	영기 보두나	용키 보두나		PASS
+26002	SNC	haixi_culture	M	Yinxiang		boduna	Yinxiang	1	윤상	윤상 보두나	인샹 보두나		PASS
+28318	SNC	haixi_culture	M	Talman		boduna	Talman	1	탑륵만	탑륵만 보두나	탈만 보두나		PASS
+28655	SNC	haixi_culture	M	Wehe		boduna	Wehe	1	왜화	왜화 보두나	웨허 보두나		PASS
+16803386	SNC	haixi_culture	F	Abahai		boduna	Abahai	1	아파해	아파해 보두나	아바하이 보두나		PASS
+16797901	SNC	haixi_culture	M	Hongzhou	Zhonghu	upper_non_province	Hongzhou	1	홍주	홍주 상논	훙저우 상논		PASS
+16797819	SNC	haixi_culture	F	Hexiao	Zhengrong		Hexiao	1	화효	화효 정영	허샤오 정롱	last	PASS
+16806915	SNC	haixi_culture	M	Yinzhi		boduna	Yinzhi	1	윤지	윤지 보두나	인치 보두나		PASS
+33156	SNC	haixi_culture	F	Zhuangjing		upper_non_province	Zhuangjing	1	장정	장정 상논	장징 상논		PASS
+38259	SNC	haixi_culture	M	Chengjun		boduna	Chengjun	1	승균	승균 보두나	청쥔 보두나		PASS
+9935	JHT	jurchen_culture	M	Ajige	Eje	Udige	Ajige	1	아제격	족장 아제격 올적합	족장 아지거 우디거	dynasty	PASS
+9936	JHT	jurchen_culture	F	name_fen	Yong_Yan		name_fen.jurchen_language	1	분	배우자 분 옹염	배우자 펀 용 얀	last	PASS
+9937	JHT	jurchen_culture	M	Tolo		Udige	Tolo	1	타라	후계자 타라 올적합	후계자 톨로 우디거	dynasty	PASS
+9938	JHT	jurchen_culture	M	Hoogle		Udige	Hoogle	1	호격이	호격이 올적합	호오글러 우디거	dynasty	PASS
+14702	JHT	jurchen_culture	F	Zhuangjing	Talman		Zhuangjing	1	장정	장정 탑륵만	장징 탈만	last	PASS
+21505	JHT	jurchen_culture	M	Wehe	Muduri	juru_hoton	Wehe	1	왜화	왜화 주루 호톤	웨허 주루 호톤		PASS
+21506	JHT	jurchen_culture	F	name_jian	Cungsan		name_jian.jurchen_language	1	간	간 충선	젠 충샨	last	PASS
+21508	JHT	jurchen_culture	M	Eje	Oori	suifun_province	Eje	1	액철	액철 수이푼	어저 수이푼		PASS
+21509	JHT	jurchen_culture	F	name_jian	Hurong		name_jian.jurchen_language	1	간	간 호용	젠 후롱	last	PASS
+21511	JHT	jurchen_culture	M	Jabsan	Mujin	lalin_province	Jabsan	1	찰포선	찰포선 라린	잡산 라린		PASS
+21512	JHT	jurchen_culture	F	Zhuangjing	Radi		Zhuangjing	1	장정	장정 랄적	장징 라디	last	PASS
+23108	JHT	jurchen_culture	F	name_fen	Yelu		name_fen.jurchen_language	1	분	분 야로	펀 예루	last	PASS
+23629	JHT	jurchen_culture	F	Hexiao		Udige	Hexiao	1	화효	화효 올적합	허샤오 우디거	dynasty	PASS
+24251	JHT	jurchen_culture	F	Abahai	Fulu		Abahai	1	아파해	아파해 부록	아바하이 푸루	last	PASS
+16785266	JHT	jurchen_culture	F	Ulhichun		juru_hoton	Ulhichun	1	오랍희춘	오랍희춘 주루 호톤	울히춘 주루 호톤		PASS
+24896	JHT	jurchen_culture	F	Hejia		lalin_province	Hejia	1	화가	화가 라린	허자 라린		PASS
+25350	JHT	jurchen_culture	F	name_jian		Udige	name_jian.jurchen_language	1	간	간 올적합	젠 우디거	dynasty	PASS
+25711	JHT	jurchen_culture	F	name_jian	Yinti		name_jian.jurchen_language	1	간	간 윤제	젠 인티	last	PASS
+26345	JHT	jurchen_culture	M	Hongshi		lalin_province	Hongshi	0	홍시	홍시 라린	홍시 라린		PASS
+26396	JHT	jurchen_culture	M	Fisin		Udige	Fisin	1	비신	비신 올적합	피신 우디거	dynasty	PASS
+14665	JHT	jurchen_culture	M	Fanca	Yong_Yan		Fanca	1	범찰	범찰 옹염	판차 용 얀	last	PASS
+29053	JHT	jurchen_culture	F	Hejia		Udige	Hejia	1	화가	화가 올적합	허자 우디거	dynasty	PASS
+29586	JHT	jurchen_culture	F	Bumbutai		Udige	Bumbutai	1	포목포태	포목포태 올적합	붐부타이 우디거	dynasty	PASS
+30392	JHT	jurchen_culture	F	Hejing		juru_hoton	Hejing	1	화경	화경 주루 호톤	허징 주루 호톤		PASS
+30796	JHT	jurchen_culture	F	Hejing		suifun_province	Hejing	1	화경	화경 수이푼	허징 수이푼		PASS
+31152	JHT	jurchen_culture	M	Taksi	Zhanhung		Taksi	1	탑극세	탑극세 장격	탁시 잔훙	last	PASS
+31505	JHT	jurchen_culture	F	Ulhichun		Udige	Ulhichun	1	오랍희춘	오랍희춘 올적합	울히춘 우디거	dynasty	PASS
+21473	JHT	jurchen_culture	F	Hejia		sunggari	Hejia	1	화가	화가 숭가리	허자 숭가리		PASS
+32672	JHT	jurchen_culture	M	Muduri		juru_hoton	Muduri	1	목로적	목로적 주루 호톤	무루디 주루 호톤		PASS
+32846	JHT	jurchen_culture	F	name_jian		Udige	name_jian.jurchen_language	1	간	간 올적합	젠 우디거	dynasty	PASS
+16808290	JHT	jurchen_culture	F	name_wen		Udige	name_wen.jurchen_language	1	문	문 올적합	원 우디거	dynasty	PASS
+28470	JHT	hurga_culture	F	Naryiaana		nemptu	Naryiaana	1	나리야안나	나리야안나 넴프투	나리안나 넴프투		PASS
+37053	JHT	hurga_culture	F	Uleken	Tolluman		Uleken	1	우륵건	우륵건 도류만	울레켄 톨루만	last	PASS
+37764	JHT	jurchen_culture	F	name_fen		Udige	name_fen.jurchen_language	1	분	분 올적합	펀 우디거	dynasty	PASS
+39326	JHT	jurchen_culture	M	Abatai		Udige	Abatai	1	아파태	아파태 올적합	아바타이 우디거	dynasty	PASS
+10027	WEJ	haixi_culture	M	Taksi	Zongqian	hailun	Taksi	1	탑극세	족장 탑극세 하이룬	족장 탁시 하이룬		PASS
+10028	WEJ	haixi_culture	F	Hejing	Akjan		Hejing	1	화경	배우자 화경 아극점	배우자 허징 악잔	last	PASS
+10029	WEJ	haixi_culture	M	Hongshi		hailun	Hongshi	0	홍시	후계자 홍시 하이룬	후계자 홍시 하이룬		PASS
+10031	WEJ	haixi_culture	M	Bukuri_Yongson		hailun	Bukuri_Yongson	1	포고리옹순	포고리옹순 하이룬	부쿠리 용숀 하이룬		PASS
+14759	WEJ	haixi_culture	M	Yinti	Yinsi		Yinti	1	윤제	윤제 윤사	인티 인스	last	PASS
+14760	WEJ	haixi_culture	M	In_Jen	Yinzhi		In_Jen	1	윤진	윤진 윤지	인 젠 인치	last	PASS
+14761	WEJ	haixi_culture	M	Zhanhung	Yinsi		Zhanhung	1	장격	장격 윤사	잔훙 인스	last	PASS
+14762	WEJ	haixi_culture	F	name_jian	Zhongyu		name_jian.jurchen_language	1	간	간 중육	젠 중우	last	PASS
+22358	WEJ	haixi_culture	F	name_wen	Ajige		name_wen.jurchen_language	1	문	문 아제격	원 아지거	last	PASS
+24073	WEJ	haixi_culture	F	Hejing	Daisan		Hejing	1	화경	화경 대선	허징 다이산	last	PASS
+24436	WEJ	haixi_culture	M	Hoogle		hailun	Hoogle	1	호격이	호격이 하이룬	호오글러 하이룬		PASS
+25196	WEJ	haixi_culture	F	name_fen		hailun	name_fen.jurchen_language	1	분	분 하이룬	펀 하이룬		PASS
+25488	WEJ	haixi_culture	F	Bumbutai		hailun	Bumbutai	1	포목포태	포목포태 하이룬	붐부타이 하이룬		PASS
+16792536	WEJ	haixi_culture	F	Hejia	Zhengrong		Hejia	1	화가	화가 정영	허자 정롱	last	PASS
+27450	WEJ	haixi_culture	M	Yinsi		hailun	Yinsi	1	윤사	윤사 하이룬	인스 하이룬		PASS
+29048	WEJ	haixi_culture	F	name_wen		hailun	name_wen.jurchen_language	1	문	문 하이룬	원 하이룬		PASS
+9872	WEJ	haixi_culture	F	Zhuangjing		Sartul	Zhuangjing	1	장정	장정 살이도륵	장징 사르툴	dynasty	PASS
+31286	WEJ	hurga_culture	F	Kydaana	Kharyskhan		Kydaana	1	길다안나	길다안나 하리사한	키다아나 하리스한	last	PASS
+16807808	WEJ	haixi_culture	M	Taksi		hailun	Taksi	1	탑극세	탑극세 하이룬	탁시 하이룬		PASS
+31952	WEJ	haixi_culture	M	Fisin		hailun	Fisin	1	비신	비신 하이룬	피신 하이룬		PASS
+32629	WEJ	haixi_culture	M	Zhongxian		hailun	Zhongxian	1	중헌	중헌 하이룬	중셴 하이룬		PASS
+9933	WEJ	jurchen_culture	F	Hexiao		Magiya_Hala	Hexiao	1	화효	화효 마가	허샤오 마기야 할라	dynasty	PASS
+34060	WEJ	haixi_culture	M	Fulin		hailun	Fulin	1	복림	복림 하이룬	풀린 하이룬		PASS
+34630	WEJ	haixi_culture	F	name_fen		hailun	name_fen.jurchen_language	1	분	분 하이룬	펀 하이룬		PASS
+35555	WEJ	haixi_culture	M	Zhongchun		hailun	Zhongchun	1	중순	중순 하이룬	중춘 하이룬		PASS
+34951	WEJ	jurchen_culture	F	Abahai	Encehen		Abahai	1	아파해	아파해 은자신	아바하이 언츠헌	last	PASS
+35910	WEJ	haixi_culture	F	Hejing		hailun	Hejing	1	화경	화경 하이룬	허징 하이룬		PASS
+37192	WEJ	haixi_culture	M	Ayan		hailun	Ayan	1	아안	아안 하이룬	아얀 하이룬		PASS
+39655	WEJ	haixi_culture	F	Ulhichun		hailun	Ulhichun	1	오랍희춘	오랍희춘 하이룬	울히춘 하이룬		PASS
+39751	WEJ	haixi_culture	F	Hexiao		hailun	Hexiao	1	화효	화효 하이룬	허샤오 하이룬		PASS
+9606	NLG	zhuang_culture	M	Aphisit	Aphichat	zhenfeng	Aphisit	1	아피식	차오 아피식 전펑	차오 아피싯 전펑		PASS
+14367	NLG	mongolian_culture	M	Eljigidei	Elbeg		Eljigidei	1	야리지길대	액늑백극 야리지길대	엘벡 엘지게데이	last	PASS
+14368	NLG	mongolian_culture	M	Tayisung	Kublai		Tayisung	1	태송	홀필렬 태송	쿠빌라이 타이순	last	PASS
+14369	NLG	mongolian_culture	M	Agbarjin	Erdene		Agbarjin	1	아갈파이제	액이덕니 아갈파이제	에르데네 아그바르진	last	PASS
+22554	NLG	zhuang_culture	M	Anan	Anuthat	ceheng	Anan	0	아난	아난 처헝	아난 처헝		PASS
+22555	NLG	zhuang_culture	F	Salisa	Prasop		Salisa	0	살리사	살리사 부라속	살리사 프라솝	last	PASS
+22556	NLG	zhuang_culture	F	Nittaya		ceheng	Nittaya	1	입다야	배우자 입다야 처헝	배우자 닛타야 처헝		PASS
+33221	NLG	zhuang_culture	M	Sarathoon	Arthit	wuyuan_nanning	Sarathoon	1	사라둔	사라둔 우위안	사라툰 우위안		PASS
+33222	NLG	zhuang_culture	F	Surang	Wichai		Surang	0	수랑	수랑 위차이	수랑 위차이		PASS
+33223	NLG	zhuang_culture	F	Apson		wuyuan_nanning	Apson	0	압손	압손 우위안	압손 우위안		PASS
+34290	NLG	zhuang_culture	M	Charun		wuyuan_nanning	Charun	1	차륜	차륜 우위안	차룬 우위안		PASS
+34628	NLG	zhuang_culture	M	Anan		zhenfeng	Anan	0	아난	후계자 아난 전펑	후계자 아난 전펑		PASS
+16790524	NLG	zhuang_culture	M	Suwan		wuyuan_nanning	Suwan	0	수완	수완 우위안	수완 우위안		PASS
+16810766	NLG	zhuang_culture	M	Samat		zhenfeng	Samat	1	사낙	사낙 전펑	사맛 전펑		PASS
+37947	NLG	zhuang_culture	M	Channarong		wuyuan_nanning	Channarong	1	찬나농	찬나농 우위안	찬나롱 우위안		PASS
+38403	NLG	zhuang_culture	M	Phaisit	Chatri		Phaisit	1	파이식	파이식 차특리	파이싯 차트리	last	PASS
+38814	NLG	hmong_culture	M	Tsheej	Yeej	zhiziluo	Tsheej	1	제애	즈쯔뤄 제애	즈쯔뤄 쩨에		PASS
+27907	NLG	zhuang_culture	F	Kanlayani		anhua_huanjiang	Kanlayani	1	간라야니	간라야니 안화	칸라야니 안화		PASS
+39829	NLG	hmong_culture	F	Pajntaub		zhiziluo	Pajntaub	1	파응다오	즈쯔뤄 파응다오	즈쯔뤄 빠응따오		PASS
+11215	SLD	mongolian_culture	M	Nergui	Suddhipala	Kereyid	Nergui	1	내아귀	겁렬 내아귀 베그	케레이트 네르귀 베그	dynasty	PASS
+11216	SLD	tajik_culture	F	Jahanara	Sam_persian		Jahanara	0	자하나라	배우자 자하나라 삼	배우자 자하나라 삼		PASS
+11217	SLD	mongolian_culture	M	Sharkhuu		Kereyid	Sharkhuu	1	사아홀	후계자 겁렬 사아홀	후계자 케레이트 샤르후	dynasty	PASS
+11218	SLD	mongolian_culture	M	Gun		Kereyid	Gun	1	곤	겁렬 곤	케레이트 귄	dynasty	PASS
+11219	SLD	mongolian_culture	M	Arigaba		Kereyid	Arigaba	1	아랄길팔	겁렬 아랄길팔	케레이트 아리가바	dynasty	PASS
+18461	SLD	tajik_culture	M	Davud	Anushirvan		Davud	0	다부드	다부드 아누시르반자데	다부드 아누시르반자데		PASS
+18462	SLD	tajik_culture	M	Hormazd	Nader		Hormazd	0	호르마즈드	호르마즈드 나데르자데	호르마즈드 나데르자데		PASS
+18463	SLD	tajik_culture	F	name_shadi	Ayeshah		name_shadi	0	샤디	샤디 아이샤	샤디 아이샤		PASS
+20375	SLD	mongolian_culture	M	name_sartaq	Tomorbaatar		name_sartaq.mongolian_language	1	살아탑극	철목아팔도아 살아탑극	텀르바타르 사르타크	last	PASS
+22741	SLD	mongolian_culture	F	Ho_elun	name_ariq		Ho_elun	1	가액륜	아리극 가액륜	아리크 호엘룬	last	PASS
+24015	SLD	mongolian_culture	M	Adai		Kereyid	Adai	1	아대	겁렬 아대	케레이트 아다이	dynasty	PASS
+22742	SLD	mongolian_culture	F	Buyantsetseg	name_temur		Buyantsetseg	1	복언찰찰극	첩목아 복언찰찰극	테무르 부얀체첵	last	PASS
+24736	SLD	tajik_culture	F	Neda	Noor_Ali		Neda	0	네다	네다 누르알리	네다 누르알리		PASS
+25909	SLD	mongolian_culture	M	Dolgoon		Kereyid	Dolgoon	1	도늑곤	겁렬 도늑곤	케레이트 돌곤	dynasty	PASS
+26245	SLD	tajik_culture	F	Afsoon	Djamasp		Afsoon	0	아프순	아프순 자마습	아프순 자마습		PASS
+27796	SLD	mongolian_culture	M	Arugtai		Kereyid	Arugtai	1	아로태	겁렬 아로태	케레이트 아르그타이	dynasty	PASS
+29257	SLD	mongolian_culture	M	Agbarjin		Kereyid	Agbarjin	1	아갈파이제	겁렬 아갈파이제	케레이트 아그바르진	dynasty	PASS
+31061	SLD	mongolian_culture	M	Enguun	Enguun		Enguun	1	은곤	은곤 은곤	엥군 엥군		PASS
+32335	SLD	khorasani_culture	M	Khashayar		herat	Khashayar	0	하샤야르	하샤야르 헤라트	하샤야르 헤라트		PASS
+32891	SLD	mongolian_culture	F	Mulan		Kereyid	Mulan	1	목란	겁렬 목란	케레이트 물란	dynasty	PASS
+33692	SLD	mongolian_culture	M	Chono		Kereyid	Chono	1	적나	겁렬 적나	케레이트 초노	dynasty	PASS
+35843	SLD	mongolian_culture	F	Chabi		Kereyid	Chabi	1	찰필	겁렬 찰필	케레이트 차비	dynasty	PASS
+9703	MNZ	qin_culture	M	name_zi3.name_hao	name_mo4	name_hong	name_zi3.northern_mandarin_dialect + name_hao.northern_mandarin_dialect	1	재 호	족장 홍 재 호	족장 훙 쯔 하오	dynasty	PASS
+9704	MNZ	qin_culture	F	name_jia12.name_li	name_ling21		name_jia12.northern_mandarin_dialect + name_li.northern_mandarin_dialect	1	가 여	배우자 영 가 여	배우자 링 자 리	last	PASS
+9707	MNZ	qin_culture	M	name_lin		name_hong	name_lin.northern_mandarin_dialect	1	임	후계자 홍 임	후계자 훙 린	dynasty	PASS
+14550	MNZ	qin_culture	M	name_ying3	name_hou		name_ying3.northern_mandarin_dialect	1	영	후 영	허우 잉	last	PASS
+14551	MNZ	qin_culture	M	name_liu	name_yi22		name_liu.northern_mandarin_dialect	1	유	의 유	이 류	last	PASS
+14552	MNZ	qin_culture	M	name_chao2	name_wu3		name_chao2.northern_mandarin_dialect	1	소	무 소	우 차오	last	PASS
+22284	MNZ	qin_culture	M	name_li2	name_wan		name_li2.northern_mandarin_dialect	1	여	만 여	완 리	last	PASS
+22315	MNZ	qin_culture	M	name_yang22.name_ming	name_zhao		name_yang22.northern_mandarin_dialect + name_ming.northern_mandarin_dialect	1	양 명	조 양 명	자오 양 밍	last	PASS
+16793628	MNZ	qin_culture	M	name_rong	name_zhao	name_hua	name_rong.northern_mandarin_dialect	1	융	화 융	화 룽	dynasty	PASS
+16793534	MNZ	qin_culture	F	name_shu	name_yan21		name_shu.northern_mandarin_dialect	1	숙	염 숙	옌 수	last	PASS
+16793058	MNZ	qin_culture	F	name_yin		name_hua	name_yin.northern_mandarin_dialect	1	음	화 음	화 인	dynasty	PASS
+28089	MNZ	qin_culture	M	name_cheng22		name_hua	name_cheng22.northern_mandarin_dialect	1	성	화 성	화 청	dynasty	PASS
+16806571	MNZ	qin_culture	M	name_jing		name_hua	name_jing.northern_mandarin_dialect	1	정	화 정	화 징	dynasty	PASS
+35392	MNZ	qin_culture	F	name_jia		name_hua	name_jia.northern_mandarin_dialect	1	가	화 가	화 자	dynasty	PASS
+12680	MNZ	newar_culture	M	Dhondup	Samten		Dhondup	1	돈주	돈주 삼탄	돈둡 삼텐	last	PASS
+23296	MNZ	amdowa_culture	F	Choden		amchok	Choden	1	초단	초단 암촉	초덴 암촉		PASS
+16796572	MNZ	qin_culture	M	name_wen.name_jun		name_hong	name_wen.northern_mandarin_dialect + name_jun.northern_mandarin_dialect	1	문 준	홍 문 준	훙 원 쥔	dynasty	PASS
+10088	DDI	dai_culture	F	Wanni	Wachira		Wanni	0	완니	완니 와치라	완니 와치라		PASS
+10091	DDI	dai_culture	F	Siriporn		Sukhothai	Siriporn	1	시리본	시리본 수고다이	시리폰 수코타이	dynasty	PASS
+14794	DDI	dai_culture	M	Phiraphon	Niran		Phiraphon	1	피라본	피라본 이란	피라폰 니란	last	PASS
+14795	DDI	dai_culture	M	Somyot	Supphachai		Somyot	1	송옥	송옥 수파차이	솜욧 수파차이		PASS
+14796	DDI	dai_culture	M	Prachak	Arawan		Prachak	1	부라착	부라착 아라완	프라착 아라완		PASS
+24321	DDI	dai_culture	F	Dokmai		Sukhothai	Dokmai	0	독마이	독마이 수고다이	독마이 수코타이	dynasty	PASS
+26409	DDI	dai_culture	F	Bannarasee		Sukhothai	Bannarasee	0	반나라시	반나라시 수고다이	반나라시 수코타이	dynasty	PASS
+30728	DDI	dai_culture	M	Nimit		Sukhothai	Nimit	1	이립	후계자 이립 수고다이	후계자 니밋 수코타이	dynasty	PASS
+11466	DDI	dai_culture	M	Thira	Manit	son_la	Thira	1	태라	차오 태라 선 라	차오 티라 선 라		PASS
+21856	DDI	dai_culture	M	Sansoen	Chai	muong_cha	Sansoen	1	산손	산손 므엉 짜	산쏜 므엉 짜		PASS
+21857	DDI	dai_culture	F	Buppha	Kokiat		Buppha	0	부파	부파 고기악	부파 코키앗	last	PASS
+21859	DDI	dai_culture	M	Athip	Sarut	lai_chau	Athip	1	아특	아특 라이 쩌우	아팁 라이 쩌우		PASS
+21860	DDI	dai_culture	F	Amphon	Bunmi		Amphon	1	암본	암본 분미	암폰 분미		PASS
+21862	DDI	dai_culture	M	Prasit	Praphat	quy_hoa	Prasit	1	부라식	부라식 꾸이 호아	프라싯 꾸이 호아		PASS
+21863	DDI	dai_culture	F	Saengduean	Chaisak		Saengduean	1	상두언	상두언 차이색	생두언 차이삭	last	PASS
+21864	DDI	dai_culture	F	Naiyana		quy_hoa	Naiyana	0	나이야나	나이야나 꾸이 호아	나이야나 꾸이 호아		PASS
+22986	DDI	dai_culture	M	Supphachai		quy_hoa	Supphachai	0	수파차이	수파차이 꾸이 호아	수파차이 꾸이 호아		PASS
+24990	DDI	dai_culture	M	Pongphon		muong_cha	Pongphon	1	봉본	봉본 므엉 짜	퐁폰 므엉 짜		PASS
+25013	DDI	dai_culture	F	Lalita		quy_hoa	Lalita	0	랄리타	랄리타 꾸이 호아	랄리타 꾸이 호아		PASS
+25664	DDI	dai_culture	F	Buppha		lai_chau	Buppha	0	부파	부파 라이 쩌우	부파 라이 쩌우		PASS
+28819	DDI	dai_culture	F	Sasithorn		quy_hoa	Sasithorn	1	사식돈	사식돈 꾸이 호아	사싯톤 꾸이 호아		PASS
+32111	DDI	dai_culture	M	Ekkaphon		quy_hoa	Ekkaphon	1	애가본	애가본 꾸이 호아	에까폰 꾸이 호아		PASS
+35931	DDI	dai_culture	M	Prasit		Sukhothai	Prasit	1	부라식	부라식 수고다이	프라싯 수코타이	dynasty	PASS
+36547	DDI	dai_culture	M	Athip		Sukhothai	Athip	1	아특	아특 수고다이	아팁 수코타이	dynasty	PASS
+7088	TIB	utsang_culture	M	Namkha_Lekpa		khon_dynasty	Namkha_Lekpa	1	남가력파	대사제 남가력파 관	대사제 남카 렉파 콘	dynasty	PASS
+14420	TIB	utsang_culture	F	name_yangchen		Sba	name_yangchen	0	양첸	배우자 양첸 파	배우자 양첸 바	dynasty	PASS
+14422	TIB	utsang_culture	M	Tenzin	Chophel		Tenzin	1	단증	단증 초팔	텐진 초펠	last	PASS
+23376	TIB	limbu_culture	F	Metog	Gyaltsen	sindhuli	Metog	1	매독	매독 신둘리	메톡 신둘리		PASS
+24097	TIB	utsang_culture	M	Shenpen		Sba	Shenpen	1	산팽	산팽 파	셴펜 바	dynasty	PASS
+27159	TIB	utsang_culture	M	Gyatso		khon_dynasty	Gyatso	1	가조	가조 관	갸초 콘	dynasty	PASS
+16804057	TIB	utsang_culture	F	Bhutila		khon_dynasty	Bhutila	1	부탈라	부탈라 관	부틸라 콘	dynasty	PASS
+32112	TIB	utsang_culture	F	Metog		khon_dynasty	Metog	1	매독	매독 관	메톡 콘	dynasty	PASS
+35258	TIB	utsang_culture	F	Dronma		khon_dynasty	Dronma	1	덕논마	덕논마 관	드론마 콘	dynasty	PASS
+36228	TIB	utsang_culture	M	Kyenpa	Gyatso	lhasa	Kyenpa	1	간파	간파 라사	켄파 라사		PASS
+36229	TIB	utsang_culture	F	Drolkar	Rgyasbyin		Drolkar	1	달가	달가 가신	될카 갸신	last	PASS
+36230	TIB	utsang_culture	F	Bini		lhasa	Bini	0	비니	비니 라사	비니 라사		PASS
+12677	TIB	newar_culture	F	Pema	Singye		Pema	0	페마	페마 승개	페마 싱게	last	PASS
+26495	TIB	newar_culture	M	Lungtong	Gonpo	kathmandu	Lungtong	1	윤통	윤통 카트만두	룽통 카트만두		PASS
+38142	TIB	utsang_culture	M	Karpo		lhasa	Karpo	1	가리포	가리포 라사	카르포 라사		PASS
+39580	TIB	utsang_culture	M	Tsewang	name_palden		Tsewang	0	체왕	계승자 체왕 팔덴	계승자 체왕 팔덴		PASS
+7741	OAH	kanaka_maoli_culture	F	name_hualani		wakea_dynasty	name_hualani	1	후아란니	여백작 후아란니 화개아	여백작 후아라니 와케아	dynasty	PASS
+21789	OAH	kanaka_maoli_culture	M	Tuahuriri	Aperahama	niue	Tuahuriri	1	도아후리리	도아후리리 니우에	투아후리리 니우에		PASS
+21791	OAH	kanaka_maoli_culture	F	Reretua		niue	Reretua	1	예례도아	예례도아 니우에	레레투아 니우에		PASS
+21792	OAH	kanaka_maoli_culture	M	Pahatea	Hare	rarotonga_atoll	Pahatea	1	파하제아	배우자 파하제아 라로통가 환초	배우자 파하테아 라로통가 환초		PASS
+21793	OAH	kanaka_maoli_culture	F	Whaitiri	Manaia		Whaitiri	1	화이제리	화이제리 마내야	파이티리 마나이아	last	PASS
+21794	OAH	kanaka_maoli_culture	F	Turikatuku		rarotonga_atoll	Turikatuku	1	도리가도구	도리가도구 라로통가 환초	투리카투쿠 라로통가 환초		PASS
+21795	OAH	kanaka_maoli_culture	M	Hongi	Whakarewa		Hongi	0	홍이	홍이 화가례화	홍이 파카레와	last	PASS
+28289	OAH	kanaka_maoli_culture	F	Ruiha		rarotonga_atoll	Ruiha	1	유이하	유이하 라로통가 환초	루이하 라로통가 환초		PASS
+29323	OAH	kanaka_maoli_culture	M	Hongi		rarotonga_atoll	Hongi	0	홍이	후계자 홍이 라로통가 환초	후계자 홍이 라로통가 환초		PASS
+31119	OAH	kanaka_maoli_culture	F	Mutanga		rarotonga_atoll	Mutanga	1	무다나	무다나 라로통가 환초	무탕가 라로통가 환초		PASS
+33172	OAH	kanaka_maoli_culture	M	Hare		rarotonga_atoll	Hare	0	하레	하레 라로통가 환초	하레 라로통가 환초		PASS
+10780	MYI	tagalog_culture	M	Aldir	Himig	kumintang	Aldir	1	아늑지리	백작 아늑지리 쿠민탕	백작 알디르 쿠민탕		PASS
+16395	MYI	tagalog_culture	M	Maharlika	Buhawi		Maharlika	1	마하늑리가	마하늑리가 부하위	마할리카 부하위		PASS
+16397	MYI	tagalog_culture	F	Lumi	Lunti		Lumi	1	누미	누미 윤제	루미 룬티	last	PASS
+16398	MYI	tagalog_culture	F	Kalinaw		bay	Kalinaw	1	가리나우	배우자 가리나우 베이	배우자 칼리나우 베이		PASS
+16399	MYI	tagalog_culture	M	Bagwis	Alon		Bagwis	1	파길위사	파길위사 알론	바그위스 알론		PASS
+16429	MYI	pangasinan_culture	M	Aldir	Sadire		Aldir	1	아늑지리	아늑지리 사지례	알디르 사디레	last	PASS
+25945	MYI	tagalog_culture	F	Ligaya		bay	Ligaya	1	이가야	이가야 베이	리가야 베이		PASS
+16457	MYI	tagalog_culture	F	Bong		mamburao	Bong	1	방	방 맘부라오	봉 맘부라오		PASS
+16458	MYI	tagalog_culture	M	Malambing	Makiling	mangarin	Malambing	1	마란빙	마란빙 망가린	말람빙 망가린		PASS
+16460	MYI	tagalog_culture	F	Bighani		mangarin	Bighani	0	비가니	비가니 망가린	비가니 망가린		PASS
+25812	MYI	tagalog_culture	F	Darisay		mamburao	Darisay	0	다리사이	다리사이 맘부라오	다리사이 맘부라오		PASS
+29286	MYI	tagalog_culture	F	Biyaya		bay	Biyaya	0	비야야	비야야 베이	비야야 베이		PASS
+34061	MYI	tagalog_culture	F	Mahinhin		kainta	Mahinhin	1	마흔흔	마흔흔 카인타	마힌힌 카인타		PASS
+37910	MYI	malay_culture	M	Asa	Sangramavijayottunggavarman		Asa	0	아사	아사 산극라마비자요특투응가파리만	아사 상그라마비자요퉁가바르만	last	PASS
+9506	VEZ	vezo_culture	M	Jaona	Fanomezantsoa	Andriananjavonana	Jaona	1	조나	족장 조나 안지리아나은자부나나	족장 자우나 안드리아난자부나나	dynasty	PASS
+9507	VEZ	vezo_culture	F	Nambinina	Rakotondrabe		Nambinina	1	나음비니나	배우자 나음비니나 나고도은자배	배우자 남비니나 라쿠툰드라베	last	PASS
+9508	VEZ	vezo_culture	M	Miandry		Andriananjavonana	Miandry	1	미안지	후계자 미안지 안지리아나은자부나나	후계자 미안드리 안드리아난자부나나	dynasty	PASS
+9509	VEZ	vezo_culture	F	Mitsiky		Andriananjavonana	Mitsiky	1	미치기	미치기 안지리아나은자부나나	미치키 안드리아난자부나나	dynasty	PASS
+9510	VEZ	vezo_culture	F	Fehizoro		Andriananjavonana	Fehizoro	1	패희주루	패희주루 안지리아나은자부나나	페히주루 안드리아난자부나나	dynasty	PASS
+13321	VEZ	vezo_culture	F	Falimampionona	Rakotozafy		Falimampionona	1	파리마음피우루나	파리마음피우루나 나고도자피	팔리맘피우누나 라쿠투자피	last	PASS
+13322	VEZ	vezo_culture	F	Onjalalaina		Andriamahatindriarivo	Onjalalaina	1	운자라라이나	운자라라이나 안지리아마하진지아리부	온잘랄라이나 안드리아마하틴드리아리부	dynasty	PASS
+13323	VEZ	vezo_culture	M	Laingo	Ratolojanahary	Andriampandramanenitra	Laingo	1	나이고	나이고 안지리아음반자마내니차	라잉우 안드리암판드라마네니트라	dynasty	PASS
+13324	VEZ	vezo_culture	F	Holy	Andrianarisoa		Holy	1	후리	후리 안지리아나리수아	훌리 안드리아나리수아	last	PASS
+13325	VEZ	vezo_culture	F	Feno		Andriampandramanenitra	Feno	1	패루	패루 안지리아음반자마내니차	페누 안드리암판드라마네니트라	dynasty	PASS
+24021	VEZ	vezo_culture	F	Herimino		Andriananjavonana	Herimino	1	해리미루	해리미루 안지리아나은자부나나	헤리미누 안드리아난자부나나	dynasty	PASS
+27482	VEZ	vezo_culture	M	Harenasoa		Andriampandramanenitra	Harenasoa	1	하래나수아	하래나수아 안지리아음반자마내니차	하레나수아 안드리암판드라마네니트라	dynasty	PASS
+27996	VEZ	vezo_culture	F	Mahitsy		Andriananjavonana	Mahitsy	1	마희치	마희치 안지리아나은자부나나	마히치 안드리아난자부나나	dynasty	PASS
+31123	VEZ	vezo_culture	M	Hajasoa	Randrianasolo		Hajasoa	0	하자수아	하자수아 란지아나수루	하자수아 란드리아나술루	last	PASS
+31358	VEZ	vezo_culture	F	Teza		Andriananjavonana	Teza	1	태자	태자 안지리아나은자부나나	테자 안드리아난자부나나	dynasty	PASS
+32060	VEZ	vezo_culture	M	Miharihasina		Andriampandramanenitra	Miharihasina	0	미하리하시나	미하리하시나 안지리아음반자마내니차	미하리하시나 안드리암판드라마네니트라	dynasty	PASS
+16797100	VEZ	vezo_culture	F	Bakoly		Andriampandramanenitra	Bakoly	1	파구리	파구리 안지리아음반자마내니차	바쿨리 안드리암판드라마네니트라	dynasty	PASS
+34446	VEZ	vezo_culture	F	Falimampionona		Andriananjavonana	Falimampionona	1	파리마음피우루나	파리마음피우루나 안지리아나은자부나나	팔리맘피우누나 안드리아난자부나나	dynasty	PASS
+34665	VEZ	vezo_culture	F	Herihira		Andriamahatindriarivo	Herihira	1	해리희라	해리희라 안지리아마하진지아리부	헤리히라 안드리아마하틴드리아리부	dynasty	PASS
+35549	VEZ	vezo_culture	M	Laingo		Andriananjavonana	Laingo	1	나이고	나이고 안지리아나은자부나나	라잉우 안드리아난자부나나	dynasty	PASS
+9491	VEZ	vazimba_culture	F	Embona		Andriandranolava	Embona	1	애음부나	애음부나 안지리아은자루라파	엠부나 안드리안드라눌라바	dynasty	PASS
+9504	VEZ	betsimisaraka_culture	F	Sahala		Andrianamboniarivo	Sahala	1	사하라	사하라 안지리아나음부니아리부	사할라 안드리아남부니아리부	dynasty	PASS
+39132	VEZ	vezo_culture	F	Tongasoa		Andriananjavonana	Tongasoa	1	통가소아	통가소아 안지리아나은자부나나	통가수아 안드리아난자부나나	dynasty	PASS
+16785295	VEZ	vezo_culture	M	Jaona		Andriananjavonana	Jaona	1	조나	조나 안지리아나은자부나나	자우나 안드리아난자부나나	dynasty	PASS
+39454	VEZ	vezo_culture	F	Holy		Andriananjavonana	Holy	1	후리	후리 안지리아나은자부나나	훌리 안드리아난자부나나	dynasty	PASS
+16794370	VEZ	vezo_culture	F	Nasaina		Andriananjavonana	Nasaina	0	나사이나	나사이나 안지리아나은자부나나	나사이나 안드리아난자부나나	dynasty	PASS
+7291	MAJ	javanese_culture	F	Tribhuwana		rajasa_dynasty	Tribhuwana	1	특리부화나	여왕 특리부화나 라자사	여왕 트리부와나 라자사		PASS
+7295	MAJ	javanese_culture	M	Cakradhara			Cakradhara	1	차극라다라	배우자 차극라다라	배우자 차크라다라		PASS
+7296	MAJ	javanese_culture	F	Rajadewi		rajasa_dynasty	Rajadewi	1	나자대위	왕태녀 나자대위 라자사	왕태녀 라자데위 라자사		PASS
+16164	MAJ	iban_culture	F	Intan	Asa		Intan	0	인탄	아왕 인탄 아사	아왕 인탄 아사		PASS
+32247	MAJ	iban_culture	F	Anindita		upper_kapuas_province	Anindita	1	아니은지타	아왕 아니은지타 상카푸아스	아왕 아닌디타 상카푸아스		PASS
+16797206	MAJ	javanese_culture	M	Andi	Joko	gresik	Andi	1	안지	안지 그레식	안디 그레식		PASS
+16797205	MAJ	javanese_culture	F	Kusumawardhani	Anggara		Kusumawardhani	1	구수마화리다니	구수마화리다니 앙가라	쿠수마와르다니 앙가라		PASS
+16797202	MAJ	javanese_culture	F	Bethari		gresik	Bethari	1	배타리	배타리 그레식	베타리 그레식		PASS
+34691	MAJ	javanese_culture	M	Wisnu	Suratno		Wisnu	1	위사루	위사루 수라특노	위스누 수라트노	last	PASS
+35678	MAJ	sundanese_culture	M	Ade	Dayat	cianjur	Ade	1	아대	백작 아대 치안주르	백작 아데 치안주르		PASS
+23193	MAJ	sundanese_culture	F	Inten		pulasari	Inten	1	인태은	인태은 풀라사리	인텐 풀라사리		PASS
+35671	MAJ	sundanese_culture	M	Nayaga	Bentang	cibadak	Nayaga	0	나야가	나야가 치바닥	나야가 치바닥		PASS
+16791378	MAJ	sumbawa_culture	M	Balik	Nyoman		Balik	1	파리극	파리극 노만	발리크 뇨만	last	PASS
+15830	MAJ	gond	M	Ramaraya	Dher		Ramaraya	0	라마라야	라마라야 데르	라마라야 데르		PASS
+38318	MAJ	javanese_culture	M	Krisno	Basuki	trowulan	Krisno	1	극리사노	구루 극리사노 트로울란	구루 크리스노 트로울란		PASS
+16796936	MAJ	javanese_culture	M	Joyo	Arga		Joyo	0	조요	구루 조요 아리가	구루 조요 아르가	last	PASS
+39601	MAJ	javanese_culture	M	Sudarmo	Suryono		Sudarmo	1	수다리모	수다리모 수리요노	수다르모 수리요노		PASS
+39927	MAJ	javanese_culture	F	Endah		gresik	Endah	1	연다하	연다하 그레식	엔다 그레식		PASS
+8289	PCO	wari_culture	M	Quillissacha	Roca	Condor	Quillissacha	0	키이스사차	아우키 키이스사차 곤도리	아우키 키이스사차 콘도르	dynasty	PASS
+12182	PCO	wari_culture	M	Guaritopa	Callanaupa	Orccosupa	Guaritopa	0	와리토파	와리토파 오리고수파	와리토파 오르코수파	dynasty	PASS
+12183	PCO	wari_culture	F	Chalcuchima	Huayhua		Chalcuchima	0	찰쿠치마	찰쿠치마 우아이우아	찰쿠치마 우아이우아		PASS
+12184	PCO	wari_culture	F	Parinango		Orccosupa	Parinango	0	파리낭고	파리낭고 오리고수파	파리낭고 오르코수파	dynasty	PASS
+12185	PCO	wari_culture	M	name_tiso	Achachau	Allauca	name_tiso	0	티소	티소 아야우가	티소 아야우카	dynasty	PASS
+12186	PCO	wari_culture	F	Apo	Quisuyupanqui		Apo	0	아포	아포 기수유방기	아포 키수유팡키	last	PASS
+12187	PCO	wari_culture	F	Quillissacha		Allauca	Quillissacha	0	키이스사차	배우자 키이스사차 아야우가	배우자 키이스사차 아야우카	dynasty	PASS
+12188	PCO	wari_culture	M	Maras	Colca	Chakana	Maras	0	마라스	마라스 차가나	마라스 차카나	dynasty	PASS
+12189	PCO	wari_culture	F	Puma	Condori		Puma	0	푸마	푸마 곤도리	푸마 콘도리	last	PASS
+12190	PCO	wari_culture	F	Guacra		Chakana	Guacra	0	와크라	와크라 차가나	와크라 차카나	dynasty	PASS
+24948	PCO	wari_culture	F	Pascac		Chakana	Pascac	0	파스칵	파스칵 차가나	파스칵 차카나	dynasty	PASS
+25738	PCO	wari_culture	F	Tituatauchi		Allauca	Tituatauchi	0	티투아타우치	티투아타우치 아야우가	티투아타우치 아야우카	dynasty	PASS
+26190	PCO	wari_culture	M	Pomaguala		Orccosupa	Pomaguala	0	포마구알라	포마구알라 오리고수파	포마구알라 오르코수파	dynasty	PASS
+22438	PCO	inka_culture	M	Curipaucar	Cancha	Cancha	Curipaucar	0	쿠리파우카르	쿠리파우카르 간차	쿠리파우카르 칸차	last+dynasty	PASS
+12172	PCO	wari_culture	F	Torinaseo		Chanca	Torinaseo	0	토리나세오	토리나세오 창가	토리나세오 창카	dynasty	PASS
+28340	PCO	wari_culture	F	Apo		Condor	Apo	0	아포	아포 곤도리	아포 콘도르	dynasty	PASS
+12060	PCO	ychsma_culture	M	Taipi	Mayhuasca		Taipi	0	타이피	타이피 마이우아사가	타이피 마이우아스카	last	PASS
+29155	PCO	wari_culture	M	Guacra	Cocha		Guacra	0	와크라	와크라 고차	와크라 코차	last	PASS
+29924	PCO	wari_culture	M	Tanqui		Condor	Tanqui	0	탄키	후계자 탄키 곤도리	후계자 탄키 콘도르	dynasty	PASS
+30753	PCO	wari_culture	F	Cusichaca		Condori	Cusichaca	0	쿠시차카	쿠시차카 곤도리	쿠시차카 콘도리	dynasty	PASS
+31327	PCO	wari_culture	M	Villacumu		Ccora	Villacumu	0	비약우무	비약우무 고라	비약우무 코라	dynasty	PASS
+31614	PCO	wari_culture	F	Inquill		Chakana	Inquill	0	잉킬	잉킬 차가나	잉킬 차카나	dynasty	PASS
+32191	PCO	wari_culture	F	Titucusi		Orccosupa	Titucusi	0	티투쿠시	티투쿠시 오리고수파	티투쿠시 오르코수파	dynasty	PASS
+12179	PCO	wari_culture	F	Paullu		name_inka	Paullu	0	파울루	파울루 잉카	파울루 잉카		PASS
+16795702	PCO	wari_culture	M	Atahualpa		Condor	Atahualpa	1	아다화팔파	아다화팔파 곤도리	아타우알파 콘도르	dynasty	PASS
+33188	PCO	wari_culture	F	Tupacamaru		Quisuyupanqui	Tupacamaru	0	투팍아마루	투팍아마루 기수유방기	투팍아마루 키수유팡키	dynasty	PASS
+34119	PCO	wari_culture	F	Atoc		Condor	Atoc	0	아톡	아톡 곤도리	아톡 콘도르	dynasty	PASS
+8286	PCO	wari_culture	F	Atahualpa		Michi	Atahualpa	1	아다화팔파	아다화팔파 도	아타우알파 미치	dynasty	PASS
+26675	PCO	wari_culture	M	Pumisopa		Carihuasari	Pumisopa	0	푸미소파	푸미소파 가리우아사리	푸미소파 카리우아사리	dynasty	PASS
+30639	PCO	wari_culture	M	Coyllas		Michi	Coyllas	0	코야스	코야스 도	코야스 미치	dynasty	PASS
+35761	PCO	wari_culture	M	Chiguantopa		Condor	Chiguantopa	0	치구안토파	치구안토파 곤도리	치구안토파 콘도르	dynasty	PASS
+35800	PCO	wari_culture	F	Ruminahui		Condori	Ruminahui	0	루미냐위	루미냐위 곤도리	루미냐위 콘도리	dynasty	PASS
+12199	PCO	wari_culture	M	Hualpa	Paricahua	Pari	Hualpa	0	우알파	우알파 파리	우알파 파리		PASS
+23518	PCO	wari_culture	M	Coyllas		Pari	Coyllas	0	코야스	코야스 파리	코야스 파리		PASS
+35353	PCO	wari_culture	F	Pomacapi		Huaricancha	Pomacapi	0	포마카피	포마카피 우아리간차	포마카피 우아리칸차	dynasty	PASS
+12143	PCO	wari_culture	M	Chiguantopa	Chum		Chiguantopa	0	치구안토파	치구안토파 춘	치구안토파 춤	last	PASS
+21167	PCO	wari_culture	F	Zambiza	name_cusi		Zambiza	0	삼비사	삼비사 쿠시	삼비사 쿠시		PASS
+35934	PCO	wari_culture	M	Ninancoro		Condor	Ninancoro	0	니난코로	니난코로 곤도리	니난코로 콘도르	dynasty	PASS
+36985	PCO	wari_culture	M	Guaritopa		Condor	Guaritopa	0	와리토파	와리토파 곤도리	와리토파 콘도르	dynasty	PASS
+37001	PCO	wari_culture	F	Taipi		Condori	Taipi	0	타이피	타이피 곤도리	타이피 콘도리	dynasty	PASS
+12076	PCO	wari_culture	F	Paucar	Condori		Paucar	0	파우카르	파우카르 곤도리	파우카르 콘도리	last	PASS
+12077	PCO	wari_culture	F	Ozcoc		Huancachuri	Ozcoc	0	오스코크	오스코크 우안가추리	오스코크 우안카추리	dynasty	PASS
+16801889	PCO	wari_culture	F	Paucar		Chum	Paucar	0	파우카르	파우카르 춘	파우카르 춤	dynasty	PASS
+16804887	PCO	wari_culture	M	Cusichaca		Chum	Cusichaca	0	쿠시차카	쿠시차카 춘	쿠시차카 춤	dynasty	PASS
+8285	PCO	wari_culture	F	Collatopa	Pinto		Collatopa	0	콜라토파	콜라토파 핀토	콜라토파 핀토		PASS
+16793083	PCO	wari_culture	F	Yupanqui		Condor	Yupanqui	0	유팡키	유팡키 곤도리	유팡키 콘도르	dynasty	PASS
+11423	YKG	kolyms_culture	M	Korave	Kmol	burkand_ya	Korave	1	고라배	족장 고라배 부르칸디이아	족장 코라베 부르칸디이아		PASS
+11424	YKG	kolyms_culture	F	Ankany	Leletke		Ankany	1	안가니	배우자 안가니 내락개	배우자 안카니 레렛케	last	PASS
+11425	YKG	kolyms_culture	F	Tinyl		burkand_ya	Tinyl	1	태밀	태밀 부르칸디이아	티닐 부르칸디이아		PASS
+11426	YKG	kolyms_culture	M	Umky		burkand_ya	Umky	1	운기	후계자 운기 부르칸디이아	후계자 움키 부르칸디이아		PASS
+11427	YKG	kolyms_culture	M	Cheyvynkev		burkand_ya	Cheyvynkev	1	체이부인개부	체이부인개부 부르칸디이아	체이브인케브 부르칸디이아		PASS
+22854	YKG	kolyms_culture	F	Kymytval		burkand_ya	Kymytval	1	기미특발	기미특발 부르칸디이아	키미트발 부르칸디이아		PASS
+78	POS	english	M	name_john		charlton_dynasty	name_john.english_language	0	존	영주 존 II 오브 찰턴	영주 존 II 오브 찰턴		PASS
+79	POS	english	M	name_john		charlton_dynasty	name_john.english_language	0	존	자작 존 오브 찰턴	자작 존 오브 찰턴		PASS
+91	POS	english	F	name_matilda		mortimer_dynasty	name_matilda	0	마틸다	배우자 마틸다 모티머	배우자 마틸다 모티머		PASS
+92	POS	english	F	name_joanna		mortimer_dynasty	name_joanna.english_language	0	조앤	귀부인 조앤 모티머	귀부인 조앤 모티머		PASS
+93	POS	english	F	name_agnes		mortimer_dynasty	name_agnes	0	애그니스	귀부인 애그니스 모티머	귀부인 애그니스 모티머		PASS
+12897	POS	english	F	Rosamund	Phillips		Rosamund	0	로저먼드	귀부인 로저먼드 필립스	귀부인 로저먼드 필립스		PASS
+21258	POS	english	F	name_anna	Pechell		name_anna.english_language	0	앤	귀부인 앤 페첼	귀부인 앤 페첼		PASS
+22870	POS	english	F	name_rosa		machynlleth	name_rosa.english_language	0	로즈	로즈 오브 마헌흘레스	로즈 오브 마헌흘레스		PASS
+23066	POS	english	M	name_milon		hastings	name_milon.english_language	0	마일스	마일스 오브 헤이스팅스	마일스 오브 헤이스팅스		PASS
+23683	POS	english	M	name_john		montgomery	name_john.english_language	0	존	존 오브 몬트고메리	존 오브 몬트고메리		PASS
+24374	POS	english	F	name_eve		charlton_dynasty	name_eve.english_language	0	이브	이브 오브 찰턴	이브 오브 찰턴		PASS
+25136	POS	english	F	name_lydia		hastings	name_lydia	0	리디아	리디아 오브 헤이스팅스	리디아 오브 헤이스팅스		PASS
+25173	POS	english	F	name_elizabeth		machynlleth	name_elizabeth	0	엘리자베스	엘리자베스 오브 마헌흘레스	엘리자베스 오브 마헌흘레스		PASS
+26394	POS	english	F	name_alice		charlton_dynasty	name_alice.english_language	0	앨리스	앨리스 오브 찰턴	앨리스 오브 찰턴		PASS
+27494	POS	english	M	name_benedict		hastings	name_benedict	0	베네딕트	베네딕트 오브 헤이스팅스	베네딕트 오브 헤이스팅스		PASS
+28957	POS	english	F	name_caroline		montgomery	name_caroline	0	카롤린	카롤린 오브 몬트고메리	카롤린 오브 몬트고메리		PASS
+31045	POS	english	F	name_elizabeth		charlton_dynasty	name_elizabeth	0	엘리자베스	엘리자베스 오브 찰턴	엘리자베스 오브 찰턴		PASS
+31639	POS	english	F	Ellen		hastings	Ellen	0	엘렌	엘렌 오브 헤이스팅스	엘렌 오브 헤이스팅스		PASS
+32190	POS	english	F	name_bridget		charlton_dynasty	name_bridget	0	브리짓	브리짓 오브 찰턴	브리짓 오브 찰턴		PASS
+32586	POS	english	M	name_roger		audley_dynasty	name_roger	0	로저	로저 오브 오들리	로저 오브 오들리		PASS
+33087	POS	english	F	Amy		montgomery	Amy	0	에이미	에이미 오브 몬트고메리	에이미 오브 몬트고메리		PASS
+33644	POS	english	F	name_cecile	Duke		name_cecile	0	세실	귀부인 세실 듀크	귀부인 세실 듀크		PASS
+33645	POS	english	F	name_margaret		powys_province	name_margaret	0	마거릿	귀부인 마거릿 오브 포이스	귀부인 마거릿 오브 포이스		PASS
+16797605	POS	irish	M	name_foley	name_healy	name_murtagh	name_foley.gaelic_language	0	폴라	귀족 폴라 오 미르허르타흐	귀족 폴라 오 미르허르타흐		PASS
+36589	POS	english	M	name_thomas		audley_dynasty	name_thomas.english_language	0	토머스	토머스 오브 오들리	토머스 오브 오들리		PASS
+12885	POS	english	F	Patience		le_Despenser	Patience	0	페이션스	귀부인 페이션스 르 데스펜서	귀부인 페이션스 르 데스펜서		PASS
+37562	POS	english	M	name_jocelyn	Steele	bristol	name_jocelyn	0	조슬린	귀족 조슬린 오브 브리스톨	귀족 조슬린 오브 브리스톨		PASS
+37563	POS	english	F	name_grace	Irvine		name_grace	0	그레이스	귀부인 그레이스 어바인	귀부인 그레이스 어바인		PASS
+37564	POS	english	F	name_matilda		bristol	name_matilda	0	마틸다	마틸다 오브 브리스톨	마틸다 오브 브리스톨		PASS
+37799	POS	english	M	name_reginald	Andrews	kilkenny	name_reginald	0	레지날드	귀족 레지날드 오브 킬케니	귀족 레지날드 오브 킬케니		PASS
+37800	POS	english	F	name_anna	Roskruge		name_anna.english_language	0	앤	귀부인 앤 로스크루지	귀부인 앤 로스크루지		PASS
+37801	POS	english	F	Lucy		kilkenny	Lucy	0	루시	루시 오브 킬케니	루시 오브 킬케니		PASS
+39721	POS	english	F	name_ruth		kilkenny	name_ruth	0	루스	루스 오브 킬케니	루스 오브 킬케니		PASS
+97	ENG	english	M	name_edward		plantagenet_dynasty	name_edward	0	에드워드	국왕 에드워드 III 플랜태저넷	국왕 에드워드 III 플랜태저넷		PASS
+100	ENG	english	F	name_elizabeth		plantagenet_dynasty	name_elizabeth	0	엘리자베스	귀부인 엘리자베스 플랜태저넷	귀부인 엘리자베스 플랜태저넷		PASS
+101	ENG	english	F	name_joanna		plantagenet_dynasty	name_joanna.english_language	0	조앤	귀부인 조앤 플랜태저넷	귀부인 조앤 플랜태저넷		PASS
+109	ENG	english	F	name_joanna		plantagenet_dynasty	name_joanna.english_language	0	조앤	귀부인 조앤 플랜태저넷	귀부인 조앤 플랜태저넷		PASS
+110	ENG	english	M	name_john		york_dynasty	name_john.english_language	0	존	귀족 존 오브 요크	귀족 존 오브 요크		PASS
+114	ENG	welsh	M	name_thomas		aberffraw_dynasty	name_thomas.brythonic_language	0	토모스	귀족 토모스 아베르프라우	귀족 토모스 아베르프라우		PASS
+115	ENG	welsh	M	name_eugene		aberffraw_dynasty	name_eugene.brythonic_language	0	오와인	귀족 오와인 라우고흐 아베르프라우	귀족 오와인 라우고흐 아베르프라우		PASS
+117	ENG	english	M	name_william		zouche_dynasty	name_william	0	윌리엄	귀족 윌리엄 드 라 주시	귀족 윌리엄 드 라 주시		PASS
+133	ENG	english	F	name_elizabeth		despenser_dynasty	name_elizabeth	0	엘리자베스	귀부인 엘리자베스 르 데스펜서	귀부인 엘리자베스 르 데스펜서		PASS
+134	ENG	english	M	name_edmond		fitzalan_dynasty	name_edmond.english_language	0	에드먼드	귀족 에드먼드 피츠앨런	귀족 에드먼드 피츠앨런		PASS
+135	ENG	english	F	name_avelina		fitzalan_dynasty	name_avelina.english_language	0	아벨린	귀부인 아벨린 피츠앨런	귀부인 아벨린 피츠앨런		PASS
+140	ENG	english	M	name_john		grey_dynasty	name_john.english_language	0	존	귀족 존 오브 그레이	귀족 존 오브 그레이		PASS
+141	ENG	english	F	name_ava	Marmion		name_ava.english_language	0	에이비스	귀부인 에이비스 마르미옹	귀부인 에이비스 마르미옹		PASS
+142	ENG	english	M	name_john		grey_dynasty	name_john.english_language	0	존	귀족 존 오브 그레이	귀족 존 오브 그레이		PASS
+143	ENG	english	M	name_john		grey_dynasty	name_john.english_language	0	존	귀족 존 오브 그레이	귀족 존 오브 그레이		PASS
+144	ENG	english	M	name_robert		grey_dynasty	name_robert	0	로버트	로버트 오브 그레이	로버트 오브 그레이		PASS
+150	ENG	northumbrian	M	name_henry		percy_dynasty	name_henry.english_language	0	헨리	귀족 헨리 퍼시	귀족 헨리 퍼시		PASS
+151	ENG	northumbrian	M	name_roger		percy_dynasty	name_roger	0	로저	귀족 로저 퍼시	귀족 로저 퍼시		PASS
+152	ENG	northumbrian	F	name_elizabeth		percy_dynasty	name_elizabeth	0	엘리자베스	귀부인 엘리자베스 퍼시	귀부인 엘리자베스 퍼시		PASS
+153	ENG	northumbrian	M	name_thomas		percy_dynasty	name_thomas.english_language	0	토머스	부친 토머스 퍼시	부친 토머스 퍼시		PASS
+154	ENG	northumbrian	F	name_matilda		percy_dynasty	name_matilda.northumbrian_dialect	0	모드	귀부인 모드 퍼시	귀부인 모드 퍼시		PASS
+155	ENG	northumbrian	F	name_eleanor		percy_dynasty	name_eleanor	0	엘리너	귀부인 엘리너 퍼시	귀부인 엘리너 퍼시		PASS
+158	ENG	northumbrian	M	name_milon		stapleton_dynasty	name_milon.english_language	0	마일스	귀족 마일스 스테이플턴	귀족 마일스 스테이플턴		PASS
+159	ENG	northumbrian	M	name_brian		stapleton_dynasty	name_brian.northumbrian_dialect	0	브라이언	귀족 브라이언 스테이플턴	귀족 브라이언 스테이플턴		PASS
+164	ENG	scottish	M	name_aimar		strathbogie_dynasty	name_aimar.scots_dialect	0	아도마르	귀족 아도마르 오브 스트라스보기	귀족 아도마르 오브 스트라스보기		PASS
+165	ENG	scottish	F	name_mary			name_mary.english_language	0	메리	귀부인 메리	귀부인 메리		PASS
+166	ENG	scottish	F	name_elizabeth		strathbogie_dynasty	name_elizabeth.scots_dialect	0	엘스페스	귀부인 엘스페스 오브 스트라스보기	귀부인 엘스페스 오브 스트라스보기		PASS
+167	ENG	scottish	F	name_mary		strathbogie_dynasty	name_mary.english_language	0	메리	귀부인 메리 오브 스트라스보기	귀부인 메리 오브 스트라스보기		PASS
+1457	ENG	northumbrian	F	name_elizabeth		beaumont_dynasty	name_elizabeth	0	엘리자베스	귀부인 엘리자베스 드 보몽	귀부인 엘리자베스 드 보몽		PASS
+6126	ENG	picard	F	name_philippa		avesnes_dynasty	name_philippa	0	필리파	배우자 필리파 드 아벤	배우자 필리파 드 아벤		PASS
+21011	ENG	english	M	name_roger	Forsyth		name_roger	0	로저	브라더 로저 포사이스	브라더 로저 포사이스		PASS
+22684	ENG	northumbrian	F	name_blanche		lancaster	name_blanche	0	블랑슈	블랑슈 오브 랭커스터	블랑슈 오브 랭커스터		PASS
+22976	ENG	english	F	name_blanche		plantagenet_dynasty	name_blanche	0	블랑슈	블랑슈 플랜태저넷	블랑슈 플랜태저넷		PASS
+23520	ENG	english	M	name_edward		fitzalan_dynasty	name_edward	0	에드워드	에드워드 피츠앨런	에드워드 피츠앨런		PASS
+23564	ENG	northumbrian	F	name_lucia		percy_dynasty	name_lucia.english_language	0	루시	루시 퍼시	루시 퍼시		PASS
+25523	ENG	english	F	name_elizabeth		grey_dynasty	name_elizabeth	0	엘리자베스	엘리자베스 오브 그레이	엘리자베스 오브 그레이		PASS
+25890	ENG	scottish	F	name_philippa		strathbogie_dynasty	name_philippa	0	필리파	필리파 오브 스트라스보기	필리파 오브 스트라스보기		PASS
+26117	ENG	english	M	name_william		plantagenet_dynasty	name_william	0	윌리엄	윌리엄 플랜태저넷	윌리엄 플랜태저넷		PASS
+233	ENG	english	M	name_gilbert		talbot_dynasty	name_gilbert	0	길버트	귀족 길버트 오브 탤벗	귀족 길버트 오브 탤벗		PASS
+1455	ENG	northumbrian	F	name_catherine		beaumont_dynasty	name_catherine.northumbrian_dialect	0	캐서린	귀부인 캐서린 드 보몽	귀부인 캐서린 드 보몽		PASS
+1456	ENG	northumbrian	M	name_john		beaumont_dynasty	name_john.english_language	0	존	귀족 존 드 보몽	귀족 존 드 보몽		PASS
+1459	ENG	northumbrian	M	name_thomas		beaumont_dynasty	name_thomas.english_language	0	토머스	귀족 토머스 드 보몽	귀족 토머스 드 보몽		PASS
+1460	ENG	northumbrian	F	name_elizabeth		beaumont_dynasty	name_elizabeth	0	엘리자베스	귀부인 엘리자베스 드 보몽	귀부인 엘리자베스 드 보몽		PASS
+1462	ENG	northumbrian	M	name_richard		beaumont_dynasty	name_richard.english_language	0	리처드	귀족 리처드 드 보몽	귀족 리처드 드 보몽		PASS
+1463	ENG	english	F	name_beatrix		beaumont_dynasty	name_beatrix	0	베아트릭스	귀부인 베아트릭스 드 보몽	귀부인 베아트릭스 드 보몽		PASS
+1464	ENG	english	F	name_agnes		beaumont_dynasty	name_agnes	0	애그니스	귀부인 애그니스 드 보몽	귀부인 애그니스 드 보몽		PASS
+27840	ENG	northumbrian	M	name_edward		lancaster	name_edward	0	에드워드	에드워드 오브 랭커스터	에드워드 오브 랭커스터		PASS
+28211	ENG	english	F	name_eleanor		plantagenet_dynasty	name_eleanor	0	엘리너	엘리너 플랜태저넷	엘리너 플랜태저넷		PASS
+28612	ENG	english	M	name_edmond		plantagenet_dynasty	name_edmond.english_language	0	에드먼드	에드먼드 플랜태저넷	에드먼드 플랜태저넷		PASS
+29531	ENG	northumbrian	M	name_blanche		lancaster	name_blanche	0	블랑슈	블랑슈 오브 랭커스터	블랑슈 오브 랭커스터		PASS
+29812	ENG	english	F	name_margaret		plantagenet_dynasty	name_margaret	0	마거릿	마거릿 플랜태저넷	마거릿 플랜태저넷		PASS
+33003	ENG	scottish	F	name_ada		balliol_dynasty	name_ada	0	에이다	에이다 드 발리올	에이다 드 발리올		PASS
+33369	ENG	scottish	M	name_john		strathbogie_dynasty	name_john.english_language	0	존	존 오브 스트라스보기	존 오브 스트라스보기		PASS
+34067	ENG	saxon	M	name_christopher	muller		name_christopher.german_language	0	크리스토프	페이터 크리스토프 뮐러	페이터 크리스토프 뮐러		PASS
+34363	ENG	english	F	name_mary		plantagenet_dynasty	name_mary.english_language	0	메리	메리 플랜태저넷	메리 플랜태저넷		PASS
+34780	ENG	english	M	name_bartholomew		grey_dynasty	name_bartholomew	0	바솔로뮤	바솔로뮤 오브 그레이	바솔로뮤 오브 그레이		PASS
+34852	ENG	northumbrian	M	name_thomas		lancaster	name_thomas.english_language	0	토머스	토머스 오브 랭커스터	토머스 오브 랭커스터		PASS
+36003	ENG	english	F	name_alice		fitzalan_dynasty	name_alice.english_language	0	앨리스	앨리스 피츠앨런	앨리스 피츠앨런		PASS
+119	ENG	english	M	name_william		montagu_dynasty	name_william	0	윌리엄	국왕 윌리엄 드 몬터규	국왕 윌리엄 드 몬터규		PASS
+120	ENG	english	F	name_catherine		montagu_dynasty	name_catherine	0	캐서린	귀부인 캐서린 드 몬터규	귀부인 캐서린 드 몬터규		PASS
+121	ENG	english	M	name_william		montagu_dynasty	name_william	0	윌리엄	귀족 윌리엄 드 몬터규	귀족 윌리엄 드 몬터규		PASS
+122	ENG	english	M	name_john		montagu_dynasty	name_john.english_language	0	존	귀족 존 드 몬터규	귀족 존 드 몬터규		PASS
+24451	ENG	english	M	name_hugh		montagu_dynasty	name_hugh.english_language	0	휴	휴 드 몬터규	휴 드 몬터규		PASS
+37294	ENG	english	F	name_catherine		montagu_dynasty	name_catherine	0	캐서린	캐서린 드 몬터규	캐서린 드 몬터규		PASS
+39115	ENG	scottish	M	name_david		strathbogie_dynasty	name_david	0	데이비드	데이비드 오브 스트라스보기	데이비드 오브 스트라스보기		PASS
+16812288	ENG	english	M	name_richard	Alleyn		name_richard.english_language	0	리처드	리처드 앨린	리처드 앨린		PASS
+5448	MMA	dai_culture	M	Hkan_Hpa		hso_dynasty	Hkan_Hpa	1	가법	차오 가법 사	차오 칸 파 쇼	dynasty	PASS
